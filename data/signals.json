@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T16:24:40+00:00",
+  "updated": "2026-11-28T22:35:34+00:00",
   "signals": [
     {
       "id": "src-feccc1682e0ec7c36a",
@@ -26,6 +26,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-fe37305d37fa7c1e5b",
+      "date": "2026-11-28",
+      "title": "W ważnym węglowym regionie spadło wydobycie czarnego złota",
+      "title_pl": "W ważnym węglowym regionie spadło wydobycie czarnego złota",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUhMcW5tZ1gzTi1nOUlaOEJhWXpILXl6SGtrQTg0d01GWi1aMTF6SDVueHl2LW5Ya2Z4RUNsc2JQaGppbFVBUzNVQmlEU01pZG51M01NOWVQZ0lVN2ZiUkdJV3pZWlA1SDM0ejJ3MldlanZHRktUTWVublZRbmxPM0ZTOWNiaUxzWTZLclBhTVlUWktkTnUyY3BpeWFiV0E?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -379,6 +408,35 @@
       "evidenceLevel": "official_metadata"
     },
     {
+      "id": "src-99554a67848e985469",
+      "date": "2026-11-28",
+      "title": "W kilka dni wydobywają więcej węgla niż my przez rok. „Jesteśmy ze swoim wydobyciem niezauważalni”",
+      "title_pl": "W kilka dni wydobywają więcej węgla niż my przez rok. „Jesteśmy ze swoim wydobyciem niezauważalni”",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWNHaVN2bF8ySGdpTEZNMWROY0RhMWp5cnl6MTV3dkFsRkdiRUpyU182bnl2b1pKZzNIN25aS3pfMlc2X2dXczROUVZtR0lHUW0tajNXSS1wTjFQRWdCNEpvLWpmVlQ1cnM0eExxQTNVd3ZuX2t0NjdBUEZxbzlBN1djQk9scU8tZjRoNXg1QUItTHVWR0paM19weFpBZlVJRmRnV2lsdF9qSzBxUzl5Q2Z4Y2lSRU9VT2diUmZCZ0dDQklXaXBEeHVzYUxPejAy?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-9289c949d3ed428fb2",
       "date": "2026-11-28",
       "title": "Gaz z USA dla Polski. Orlen rozpoczął realizację 20-letniej umowy",
@@ -406,6 +464,35 @@
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-8adea3081530617b06",
+      "date": "2026-11-28",
+      "title": "Kolejny atak Rosji na Ukrainę. Kijów i Biała Cerkiew pod ostrzałem",
+      "title_pl": "Kolejny atak Rosji na Ukrainę. Kijów i Biała Cerkiew pod ostrzałem",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "W wyniku rosyjskich ataków w Kijowie uszkodzone zostały infrastruktura krytyczna i budynek administracyjny, zginęła kobieta; w Białej Cerkwi uszkodzono obiekt energetyczny, a trzy osoby zostały ranne – podały w sobotę na Telegramie władze stolicy Ukrainy i obwodu kijowskiego.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/Kolejny-atak-Rosji-na-Ukraine-Kijow-i-Biala-Cerkiew-pod-ostrzalem-9236848.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
     },
     {
       "id": "src-8971c5ad59c12d9e09",
@@ -582,6 +669,64 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-6daad9230f1e657219",
+      "date": "2026-11-28",
+      "title": "Węgiel ratuje Niemcy, a w Indiach mamy węglowy paradoks",
+      "title_pl": "Węgiel ratuje Niemcy, a w Indiach mamy węglowy paradoks",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSTNhMTB1Q0lkb1IzYTIyR0dXbUhrbWo1Z3lPdncwaUFQLXNuU3VzZWtOaXYxM2ZYRXJzeDAxa1BkTDBEejB6UXl0QzNXUDRuVV9DY3ItUUpiSlY5R09oOFUwd1VoLTluZTJ2eHh3RVJjcTdYYU1jMlhkaVJxWXVQNDNVUkdGeUtrTzZLbC1YbU9SejFzZzZ6eGl3?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-5b797df2dc14e321df",
+      "date": "2026-11-28",
+      "title": "Trzy kopalnie węgla niebawem rozpoczną wydobycie",
+      "title_pl": "Trzy kopalnie węgla niebawem rozpoczną wydobycie",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTzVfVERaWkMxc2lCSndLclBVdFM2YkdEc2N5cVAzcUNkeEZHUnB0cTgzZ29wUmNiTWtsNXFVQzNDTzlLcnh0dTZGRHUzeHNkclI3TlVEc3p5UHhYS0dJY2Jab3hwT1laM2dxTUhtY0lPNmFDTTZIRlNndnJHdTE2VjFxdlJpcWs2a1NoUjJQM0RCdw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-598ff9389b98e60e23",
       "date": "2026-11-28",
       "title": "Podatek od CO2 uderza w Orlen. Wydobycie gazu może skończyć się 16 lat wcześniej",
@@ -589,11 +734,11 @@
       "lang": "pl",
       "translated": false,
       "translationStatus": "original_polish",
-      "summary": "Wyższe opłaty za emisję CO2 obniżają rentowność wydobycia ze złóż, w których udziały ma Orlen. Według przedstawionego w piątek raportu, przygotowanego na zlecenie rządu Norwegii, eksploatacja niektórych pól z koncesjami polskiego koncernu może zakończyć się nawet 16 lat wcześniej, niż planowano.",
+      "summary": "Polish original headline; English translation is not available.",
       "links": [
         {
-          "label": "Bankier.pl — source",
-          "url": "https://www.bankier.pl/wiadomosc/Podatek-od-CO2-uderza-w-Orlen-Wydobycie-gazu-moze-skonczyc-sie-16-lat-wczesniej-9236694.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOak1tMmtxQlRIeVBMWElva1VORlpqRGJRZm1CRHgzYTB3Tlc1cVhhUDBickN0ZEFzZ2pGdFZNZ1RKQTVySTROVDR3VHp0Zm52eEVNWGJOMkJIejNfVEQ1OXNYNGFlYVA0X1pFdVFVY1lEVmREVHlTQkdmTTRCVnhZZ2w5MGlqMnNlUFQyeXpnYWZ1MkduWEo5ZGtWa3VJV2NsMTFBTlhEdU40Szk3TFBDYWVnOHdkdkY0S3hxNHJDbDl1VXc?oc=5",
           "type": "press"
         }
       ],
@@ -603,6 +748,35 @@
       "publisher": "Bankier.pl",
       "publisherUrl": "https://www.bankier.pl",
       "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-4ac63df111e373546b",
+      "date": "2026-11-28",
+      "title": "PiS chce dogonić Niemcy do 2035 roku. Powstaje strategia „wielkiego celu”",
+      "title_pl": "PiS chce dogonić Niemcy do 2035 roku. Powstaje strategia „wielkiego celu”",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Różnice między pokoleniami są rzeczą zupełnie naturalną; połączenie doświadczenia i energii, idealizmu młodości to jest to, do czego powinniśmy dążyć - stwierdził w sobotę prezes PiS Jarosław Kaczyński, który uczestniczył w jubileuszu działalności Stowarzyszenia Odnowa RP.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/PiS-chce-dogonic-Niemcy-do-2035-roku-Powstaje-strategia-wielkiego-celu-9236849.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
       "reviewed": false,
       "sourceIds": [
         "27"
@@ -669,6 +843,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-1cef22fe415eae96c7",
+      "date": "2026-11-28",
+      "title": "Re: Columbus zatrudniał prezesa PSE.",
+      "title_pl": "Re: Columbus zatrudniał prezesa PSE.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUnlteUJkalhfdmsyZWF6T2E5SG5ZQnlBQ3hkb3hIOVJrcnNRWmZPSThtM29mMlZRbzVIYmZCWWdCaWNYNHpXX0xWSVl3QkZoZ2d4RnNtSzhIcXRTVUJNbDd4Nk1ldVFUUnRmZElaMlZhTE83VVEyc0otT1NoTXZtdnpQRjBiUlp2Sjl3?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-194394842ff6f50ee7",
       "date": "2026-11-28",
       "title": "Do Polski dotarła pierwsza dostawa LNG dla Orlenu z kontraktu z Plaquemines",
@@ -676,11 +879,11 @@
       "lang": "pl",
       "translated": false,
       "translationStatus": "original_polish",
-      "summary": "Do Polski dotarła z USA pierwsza dostawa LNG dla Orlenu, realizowana w ramach długoterminowego kontraktu z Venture Global Plaquemines LNG. Ładunek odpowiadający prawie 95 mln m sześc. gazu ziemnego po regazyfikacji dostarczył gazowiec „Święta Barbara” z floty koncernu - podał w sobotę Orlen.",
+      "summary": "Polish original headline; English translation is not available.",
       "links": [
         {
-          "label": "Bankier.pl — source",
-          "url": "https://www.bankier.pl/wiadomosc/Do-Polski-dotarla-pierwsza-dostawa-LNG-dla-Orlenu-z-kontraktu-z-Plaquemines-9236821.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbFlHVS1POXY1c3dmZlZraUlZLWNka1VseE5leGMta3JWakQ5SDFhXzRpdHZfWEFHYjBGTF9kcDNtM0JCN25zTzFUVV9DUHZyZ2dWbzVPNG9US1FrN2NicWxLSWtWSFhibjlZNE1Jak4taF9KeElnNEJyUVJuV1VsTDBPS3dwbi1NSTZEYXhUVFRrYTBZMnpyUFZpZVJqckFwTkMxY2dESndEU3pUZF9JM2pHUFZTU3NST0gwanpB?oc=5",
           "type": "press"
         }
       ],
@@ -694,8 +897,37 @@
       "sourceIds": [
         "27"
       ],
-      "discoveryMethod": "rss",
-      "evidenceLevel": "publisher_feed"
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-065753bde80f8e2158",
+      "date": "2026-11-28",
+      "title": "„Zielone złoto” Nepalu w cieniu zmian klimatu. Czy hydroenergetyka może zadomowić się w Himalajach?",
+      "title_pl": "„Zielone złoto” Nepalu w cieniu zmian klimatu. Czy hydroenergetyka może zadomowić się w Himalajach?",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUnlxa2tvVzZBS1N3UEt0cDlEOC1jYXBfeXA4Q0ZQcWNOazY1UEJpT0ItUHpwdlZ5YkttcEwyYWlpektVU2pwOHBaZFBWWDZkQnFEa3FRa1hHdHQwOTZ6OHFiS2pMZlIxZFh6NXpQX0VmbkV0V3RvVEtLbVp4Tml0OXNZVG1lM3FITTVMMmxOdTBVcGFGR0hST0szQVpvZDlLb01XWk5pZjhBZndpOGJ6aUJQTnFjZWx5Y2c4eTZWVnlKem5lZ1REV2JWaGxYUGkw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
     },
     {
       "id": "src-046c4ff25031b07fc7",
@@ -2550,6 +2782,35 @@
       "reviewed": false,
       "sourceIds": [
         "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-413be63966734e05b6",
+      "date": "2026-11-27",
+      "title": "Norwegia: Raport: opłaty za emisje CO2 obniżają rentowność wydobycia gazu ze złóż, w których udziały ma Orlen",
+      "title_pl": "Norwegia: Raport: opłaty za emisje CO2 obniżają rentowność wydobycia gazu ze złóż, w których udziały ma Orlen",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdkgzSE4xWlJIWVhtNmNhMHZjbHNiSUFRUlZxd2hIVm5NOW01bGUzNVluVDlBTzlPNTlhbk1ERkdWRXkwU213Y1hmUXVUMFljOU1hSGhJWHVHRW1ibFBUSmFOTGN2Mjl0bnV1Rm9iV3JObnFaX2MyaVk4eUZNWXFlem10TDdDZ3IyY0JIMS1WRld6X0lKQU9UWVZZemN3cktNVUpoblJJMmpjU2UyVThVVnZQakZrb0Z0WHVOUHl1Z3A4dXctLUl4a2tEdFY1YWIyVWIwSGVxNkJZZFVK?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -4669,6 +4930,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-88bdb0351530c38948",
+      "date": "2026-11-26",
+      "title": "Energa Obrót S.A., Author at WysokieNapiecie.pl",
+      "title_pl": "Energa Obrót S.A., Author at WysokieNapiecie.pl",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "WysokieNapiecie.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LZUZnWGVqSDlnSlNCd0RmWEVwOExOQXBJanlNZGdoWUlHb2Y3dnV3OHUxMTdkZTUzaG5jOG91Z2lscXBuVnhhdV82dkZvUmE0WjJWSjlxTUJYbUEzVldJ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ENERGA"
+      ],
+      "publisher": "WysokieNapiecie.pl",
+      "publisherUrl": "https://wysokienapiecie.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "19"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
