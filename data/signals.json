@@ -1,6 +1,35 @@
 {
-  "updated": "2026-11-29T12:31:08+00:00",
+  "updated": "2026-11-29T20:51:49+00:00",
   "signals": [
+    {
+      "id": "src-ec8a0de85369d45836",
+      "date": "2026-11-29",
+      "title": "Nowe umiejętności, nowe możliwości. ORLEN i edukacja łączą siły",
+      "title_pl": "Nowe umiejętności, nowe możliwości. ORLEN i edukacja łączą siły",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "ORLEN — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN1lUZFRBWW9MTnloTkZYMXRoQjBrMXhFSDVhZ3Rpam9od25XX0hQdldQM1d3azh1bjBza1BGVTBSMENsX05jSHZlbFBlZHYtekpPNERiM1RVem42SHl3N0k1VFU2Vl9TcDZhMmMwNG5ReVdoY0pBbGdBdm8xZS02LWhCRHh4RVJfOV9QUXNvcTl6VGxnbXk3cVhOY3FPcXBmZXFoNmtjUDJIbllnQjBN?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "ORLEN",
+      "publisherUrl": "https://www.orlen.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "53"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
     {
       "id": "src-da7bf9e7e3cd336c8d",
       "date": "2026-11-29",
@@ -60,6 +89,71 @@
       "evidenceLevel": "publisher_feed"
     },
     {
+      "id": "src-a875a923098ee2f2e8",
+      "date": "2026-11-29",
+      "title": "PSE podpisały porozumienie z brytyjskim National Energy System Operator (NESO)",
+      "title_pl": "PSE podpisały porozumienie z brytyjskim National Energy System Operator (NESO)",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQzcxU3hKdndOa2QwUGtfbVh0WGtWYTlMeGlmSFBvYUkwNWhlbUxiWk9JTTBWWjZWeGROc25MMjV3MTdkMjBCVEtiQTJYeU5IR2RJQXpscEtuVzg1TUxyVW0zTVpMcGZLRkJZbTZCRlZBcEJfNTVvbXJUUEZlbFk2ZGdHeGlBRllaSGNzX1JtYnlua1FHLUdBTzFGdGVUVVJQbnpYaEdVb0tYXy1xOVFGNXlYQk40RFk2M0dNUmtPRFNZWnBkRDRGZEJCbS1PZw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://www.cire.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-9a183487340e2e8d86",
+      "date": "2026-11-29",
+      "title": "Nieustająca miotła kadrowa w spółkach skarbu państwa",
+      "title_pl": "Nieustająca miotła kadrowa w spółkach skarbu państwa",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Członkowie zarządów w państwowych spółkach energetycznych byliby zapewne mistrzami w zawodach w quidditchu czyli akrobatycznym lataniu na miotłach z sagi o Harrym Potterze. 25.11 miotła pojawiła się Orlenie. Na mocy decyzji rady nadzorczej stanowiska wiceprezesów stracili Sławomir Jędrzejczyk i Marek Balawejder, odpowiedzialni za finanse oraz…",
+      "links": [
+        {
+          "label": "WysokieNapięcie.pl — source",
+          "url": "https://wysokienapiecie.pl/123129-nieustajaca-miotla-kadrowa-w-spolkach-skarbu-panstwa/",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE",
+        "ENEA",
+        "ORLEN",
+        "TAURON",
+        "ENGIE",
+        "EDPR",
+        "OCEANWINDS",
+        "EDF"
+      ],
+      "publisher": "WysokieNapięcie.pl",
+      "publisherUrl": "https://wysokienapiecie.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "19"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
       "id": "src-93ad24401de66ed7d1",
       "date": "2026-11-29",
       "title": "PSE zalecają oszczędzanie prądu. Jak czytać Energetyczny Kompas?",
@@ -100,7 +194,7 @@
       "links": [
         {
           "label": "Bankier.pl — Google News discovery",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObGpDdGNnV3JYX19heTdLb1paN2NaUExocVU4X1puWFJVZEdqMGt6SEhOV0dlVmROaTR4c0dhOVQtWHUzWDF0MW81dGdLdm44akNGT2V4Z0RQZ1FQaHBmMV9aMGJxMGNPYm5GTllfdVJUWHJ3OXVhZW50U2JzQkxkb1pn?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObjJfTUxoeDdkVnhWajA4Tl82RlFEbHBpZGp4cjV1R0FOR0VQTHJLcHQ3aXVFdmRhQmdTekh2SWw1blUtU3dKWF94ZzhwUXowcU9TVTZVRm5aUWxac2Q2QlNEeHlQMFhhTDZ5amt1aXZFUWZPR1pORTlPMm9iMGlqU193?oc=5",
           "type": "press"
         }
       ],
@@ -113,6 +207,93 @@
       "reviewed": false,
       "sourceIds": [
         "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-79c51e2c33aeb2144d",
+      "date": "2026-11-29",
+      "title": "Orlen rozpoczyna odbiór LNG z Plaquemines",
+      "title_pl": "Orlen rozpoczyna odbiór LNG z Plaquemines",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polski gigant energetyczny uruchamia 20-letni kontrakt z amerykańskim Venture Global i planuje otwarcie biura w Singapurze.",
+      "links": [
+        {
+          "label": "BiznesAlert.pl — source",
+          "url": "https://biznesalert.pl/orlen-rozpoczyna-odbior-lng-z-plaquemines/",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "BiznesAlert.pl",
+      "publisherUrl": "https://biznesalert.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "21"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-3feb2c125a82ef14a7",
+      "date": "2026-11-29",
+      "title": "Dyrektor grupy RMF robił dla Columbus Energy wrogie(...) - Forum",
+      "title_pl": "Dyrektor grupy RMF robił dla Columbus Energy wrogie(...) - Forum",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeGp3SnBLMzNTSDA1YW5mdzU2ZlhBMzZSMkZMVG9iRWU1TG8tdF9RQk45a1NBdmtoMW96OXVsZVZKZzhCVmFKdzVqa19QLVpzXzdmelFLY0lPTHNUQ0NUWkdxVWpwWEk1VnptWS12Q2c0YW9VNmcyRWNTZTFKWlBnTWlVaUpoa3RGcWxHX2JOTFFuUHY0QjVBYVlUSmZWWm1RMmtVM2duZjNuWDRTTVUyRUxUWkdISzZvUDdyRw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-2c8bc6de335cab1821",
+      "date": "2026-11-29",
+      "title": "COLUMBUS ENERGY SA (41/2026) Wprowadzenie zmian do porządku obrad Nadzwyczajnego Walnego Zgromadzenia zwołanego na 17 grudnia 2026 r. | Biznes PAP",
+      "title_pl": "COLUMBUS ENERGY SA (41/2026) Wprowadzenie zmian do porządku obrad Nadzwyczajnego Walnego Zgromadzenia zwołanego na 17 grudnia 2026 r. | Biznes PAP",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb1Yxa0M1MERrUWE2THM4VktlTzdjVENzRUI2V3pwWllUS1FFRzlkTy1QVE1EQk54b01Nb1RVSk9IWUVrdnJpUkJ6TFFRcVJOeUJUREUtZ2VkQmRDYk1HMnBXcVBVLUNKSDFfZGpGTmNadEVLcFI5V0xGblc5YW5IUmtnbURhY0toZWVSTmRudk95QnU0cGVSS19UUWdNRDJqeXF3emlLRWFEaHJSOS05QVAxN0Z6dDA?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -187,7 +368,7 @@
       "links": [
         {
           "label": "wnp.pl — Google News discovery",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2dWN3hjY3hhdFhKeXJwV1cxd3B5TFhyeWFLY0RWcU10S3BwT0VVYWxFMHBXaXFnZjhnTzZTTkJOTmdCSDNQb3lTVE9hSGpFdVNWbVFmZFdpajBvOVY4OTF4ZTdwR19BanFPTjhFSGhnSVFqM0tycDdzbDZoak1ld213MXhPazZveG5PbXZFeVctaTNad3lDWWRNb0lKVlpkU0hUYWFyakxfRldf?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUhMcW5tZ1gzTi1nOUlaOEJhWXpILXl6SGtrQTg0d01GWi1aMTF6SDVueHl2LW5Ya2Z4RUNsc2JQaGppbFVBUzNVQmlEU01pZG51M01NOWVQZ0lVN2ZiUkdJV3pZWlA1SDM0ejJ3MldlanZHRktUTWVublZRbmxPM0ZTOWNiaUxzWTZLclBhTVlUWktkTnUyY3BpeWFiV0E?oc=5",
           "type": "press"
         }
       ],
@@ -2376,6 +2557,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-7b42be1ab3f9ad94b4",
+      "date": "2026-11-27",
+      "title": "ENERGA OBRÓT - Najnowsze wiadomości – strona 3",
+      "title_pl": "ENERGA OBRÓT - Najnowsze wiadomości – strona 3",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uM0RGWEhCSENnVUR3ZmYzM2RWeDBnSEFielQ4RGwxX3ZxXzJGNFFGMWx0cGQtQjRjLS1vUUkzVXVqby02aEx4WldORDdlcmRfamZuM2RCSDhaTjdtaEdabEdvSXh1dkVJ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ENERGA"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
