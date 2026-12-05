@@ -1,6 +1,209 @@
 {
-  "updated": "2026-12-05T02:03:16+00:00",
+  "updated": "2026-12-05T10:35:15+00:00",
   "signals": [
+    {
+      "id": "src-ce31c76f984644d8f1",
+      "date": "2026-12-05",
+      "title": "Dostawa sprzętu elektroakustycznego",
+      "title_pl": "Dostawa sprzętu elektroakustycznego",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "TEATR STUDIO IM. STANISŁAWA IGNACEGO WITKIEWICZA",
+      "links": [
+        {
+          "label": "e-Zamówienia / BZP — source",
+          "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df52b5-90db-2c75-70de-230001fc3ea8",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "e-Zamówienia / BZP",
+      "publisherUrl": "https://ezamowienia.gov.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "45"
+      ],
+      "discoveryMethod": "bzp",
+      "evidenceLevel": "official_metadata"
+    },
+    {
+      "id": "src-bf45fb168b02c16d22",
+      "date": "2026-12-05",
+      "title": "Pompa ciepła czy grzałka do ciepłej wody? PORT PC policzył koszty i okres zwrotu",
+      "title_pl": "Pompa ciepła czy grzałka do ciepłej wody? PORT PC policzył koszty i okres zwrotu",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU3dLb0RwVW5XRndGQlRjNy15OGs5TnRVc3g5ZTh3bWNDQmxZLWlsTHFEZFhWcnN6Slg1V1IxUldRT0d5aGNUdWlvZ21nLXllbnRORlRoc19zQUZ2OUhjeVc2ZDFDUjNQRDN1ZFctMHhpdF9wRTRzdW02UDQwLXk1eXBZUVZKdFpGcWpMWDlXR0dzNjBTaUdCQkxJRlFhbkxSNWFJZXlEaDBMSzIwRURYY0dmOA?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-a6411ee97088e273fe",
+      "date": "2026-12-05",
+      "title": "Nietypowa technologia szansą dla magazynowania energii. 100 tys. cykli nie wykazało błędów",
+      "title_pl": "Nietypowa technologia szansą dla magazynowania energii. 100 tys. cykli nie wykazało błędów",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaW40VGtmdndMY3NrdS1zTzcwb1hRbmRMN0hWRGJYZnNVVFNOZmotX0VqZi1ZVUJiYlduNVQyWGx3aVZNZHl6Slp5OUx4SWxNWEtXOUlQREFrMUl4NWpMTzhqRElSQU80bmQ3eFJ2THdtNXFxaE9mUUlsbmNCZ21IbklaOWF0cHQ1UHJlMGNWLTFuT1BtYkRoWFlmYTBLOVNsVEgzd29HRHpkZWoyYUIyVUlXajJrS3dzVENiX0pjUzRpQURNOWszQ1hSZmVOSUJmTnk2S2hrYUJ0WlY0ZngxaQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-59c32928c488e2b27b",
+      "date": "2026-12-05",
+      "title": "Re: Gaz 78,225 -3,225 (-3,96%) siódemka z przodu - kibicujmy",
+      "title_pl": "Re: Gaz 78,225 -3,225 (-3,96%) siódemka z przodu - kibicujmy",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcFRuTEF2RVFpUl8xMXhKTUdGTGtrOVFrTlRlaHRnLXdjSWNJZGRFdERKcjhCdzNGN21pOXFhWGw1YnJCbHlnY1hOVUVkODdMaHNWSWVoMXB3bUVuSWlMS3BtX2VWOHJ5dUtDLTZZSzNlMGlNSzZSWG5qUGs5NE56elJYXzg1UVNEOFdEUVI0MTFZaE1zbzZlTmRPb2tHa0U?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-4d1fe186cd4bc51546",
+      "date": "2026-12-05",
+      "title": "Najdłuższe przywołanie w historii rynku mocy, unijny przemysł wzywa do kompromisu, a listopad bije rekordy ciepła. Zapraszamy na Energetyczny Przegląd!",
+      "title_pl": "Najdłuższe przywołanie w historii rynku mocy, unijny przemysł wzywa do kompromisu, a listopad bije rekordy ciepła. Zapraszamy na Energetyczny Przegląd!",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNYzc4WG8zUDZVV1NVa21NTXduYlRHV2I3YlpsNlpJUEtFRVRYRzlZQUM1dmlVbTc0MkNzU0VYZXFtT1Y4VjFxOEZrWDVKSExKQWpYWGxVWFhDVWhZQ3I3X1ROSkZia1BkSEt0dUdrTkYtQklmdVRidnMyMFpVNXVYeWFpcGxfRUZ1N090a3Y2SFZMOFZvQ1hsR2tsOUhBT3l1a0thY3g1ZmpMZmw2aTBlVFI3SVJYdFFaUFhhT29qVC16eU00TUVReXR0WDFUaE1temllakw0RTJ2UHZIbExMSk1kVzhlNE5Jd1dqWGhVLUZUXzVhQWhmV1dORFFTbmx0YmZyTllHdjFMdEdIS2NWWjV5N2E3M014d3hPcTNWRUR2WGRpZTQzOA?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-279b2762480567b664",
+      "date": "2026-12-05",
+      "title": "Hitachi Energy ogłasza nową inwestycję, za 168 mln zł powstanie nowa fabryka w Ciechanowie",
+      "title_pl": "Hitachi Energy ogłasza nową inwestycję, za 168 mln zł powstanie nowa fabryka w Ciechanowie",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLUV0MFhXNGtXbnBENHQ1NWdveVRoVTI3VUFtZ0RnRlJLY3VpaHpEaXhnbHBSY3N3a0JfTklPbnZBOXQtb2ROdGhmQUtyZHpPRHdqXzVsYVhsOGhqY2cwbWlSMExiV3oyZzk5Ymg5d1RSMXhFa3NrSWlOZjRzWU1TRXl0ek5OV2M1d2llU3FleWlDUVVqNUs3UVJ1MGR2VWRyYkdnRTU5bFdSZnB2c09lbGRWanMzazZYSkctaFZzUExZT0t5NXlrbE5EaUozRUdMUGVqbkVIbzBTSFVVeVoyZg?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://www.cire.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-11f0220414c28555b1",
+      "date": "2026-12-05",
+      "title": "Wielkie cmentarzysko łopat wiatrowych straszy mieszkańców. Właściciel musi zacząć działać",
+      "title_pl": "Wielkie cmentarzysko łopat wiatrowych straszy mieszkańców. Właściciel musi zacząć działać",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcHdYMWZPYUJvWERfRVZFRVNmV0VsNDY5ZGp2M0QzcnJWTzE4dzFzMGgzNGhYZVR4YmlzRXVZRGNRWVNqLWhJUF9kSmpoVDFCNjNqZ005TnA1T3R5Y25ZNVlJdURxWjRYaEFObHBXTzF4SzZWVGpBM0ZwWmFXN3RtTjJBZWM5V3REc0s1UXFKZ1ZiNVNjQzliT1AtTklIbzBNd1YwaDhZT2p2bHUwZkt3TklwZWFTeFpKdG1DaU9lb2tTOU8zMmIzOEkxRnJOOUZkZnpJdnZyNE9OQQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
     {
       "id": "src-ffc2423b64e9caa157",
       "date": "2026-12-04",
@@ -2440,35 +2643,6 @@
       "evidenceLevel": "indexed_headline"
     },
     {
-      "id": "src-fe677c5b76ede3068d",
-      "date": "2026-12-03",
-      "title": "POLENERGIA SA (38/2026) ZWOŁANIE NADZWYCZAJNEGO WALNEGO ZGROMADZENIA SPÓŁKI",
-      "title_pl": "POLENERGIA SA (38/2026) ZWOŁANIE NADZWYCZAJNEGO WALNEGO ZGROMADZENIA SPÓŁKI",
-      "lang": "pl",
-      "translated": false,
-      "translationStatus": "original_polish",
-      "summary": "Polish original headline; English translation is not available.",
-      "links": [
-        {
-          "label": "PAP Biznes — Google News discovery",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOei04aVlZZ2tBZXhmQjZBM1JTT3VaR0Y0d2pQdUs1bzROcWZDVkIzWDU1UTlYdU1rcUgwSnlMdGVzWWJwWVN2QUdiaGJvTk9sdGoyZzJMYVA5bjBia1psTjRNNTFyc1ZHZ1Fvem9YMlBzaFBBM0lEUDJhM0lZbFh0ekd3RDhIY2c4VkxPelhJaUN0cGgtVXVpSEROWWQtcFZib0VzX01FUHdjS094VjlyRg?oc=5",
-          "type": "press"
-        }
-      ],
-      "cos": [
-        "POLENERGIA"
-      ],
-      "publisher": "PAP Biznes",
-      "publisherUrl": "https://biznes.pap.pl",
-      "region": "Unspecified / Poland-focused source",
-      "reviewed": false,
-      "sourceIds": [
-        "25"
-      ],
-      "discoveryMethod": "google",
-      "evidenceLevel": "indexed_headline"
-    },
-    {
       "id": "src-fe16957db1d49e1719",
       "date": "2026-12-03",
       "title": "Prezes NBP: RPP nadal dostrzega ryzyko wzrostu inflacji w najbliższych kwartałach, ponieważ szok energetyczny nadal trwa. (PAP)",
@@ -2493,36 +2667,6 @@
       "reviewed": false,
       "sourceIds": [
         "18"
-      ],
-      "discoveryMethod": "google",
-      "evidenceLevel": "indexed_headline"
-    },
-    {
-      "id": "src-fcf82679008c987184",
-      "date": "2026-12-03",
-      "title": "Sejm uchwalił nowelę uszczelniającą system zapasów ropy i gazu",
-      "title_pl": "Sejm uchwalił nowelę uszczelniającą system zapasów ropy i gazu",
-      "lang": "pl",
-      "translated": false,
-      "translationStatus": "original_polish",
-      "summary": "Polish original headline; English translation is not available.",
-      "links": [
-        {
-          "label": "CIRE.pl — Google News discovery",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS1RJSlJZc0hab2lxbGtYZ3ZPZG95MUZWTHIwQUJWbmRBdUxtN1VmRDY3Z25TTTdQcjVUaUNILXJsSGdBc2w0QW1xRkZYT0FEWFIwYlBybi0xd1NVaGR0V0R5U1BIdmthd1A3Z05qSVlaX1dDT1FUOWhQOE9ibmY1bjltTmFrYjkwcHY0SjlKMC1ZZzhZRG4xckNxVVhPQzdyemFsY0NkdV9mckJhUzJHU2x0SDJCeXhOMDBV?oc=5",
-          "type": "press"
-        }
-      ],
-      "cos": [
-        "ALL"
-      ],
-      "publisher": "CIRE.pl",
-      "publisherUrl": "https://www.cire.pl",
-      "region": "Unspecified / Poland-focused source",
-      "reviewed": false,
-      "sourceIds": [
-        "23",
-        "25"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -3282,6 +3426,37 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-a9759a1781132b2204",
+      "date": "2026-12-03",
+      "title": "Sejm uchwalił nowelę uszczelniającą system zapasów ropy i gazu",
+      "title_pl": "Sejm uchwalił nowelę uszczelniającą system zapasów ropy i gazu",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Sejm uchwalił w czwartek nowelizację ustawy, która ma na celu uszczelnienie systemu zapasów ropy naftowej i gazu ziemnego oraz usprawnienie zarządzania zapasami interwencyjnymi.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/Sejm-uchwalil-nowele-uszczelniajaca-system-zapasow-ropy-i-gazu-9239831.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "23",
+        "25",
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
       "id": "src-a5a2490b99a1fcf275",
       "date": "2026-12-03",
       "title": "Strona 2614 z 2616 - Wiadomości z rynku energii odnawialnej",
@@ -3425,6 +3600,36 @@
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-9d54f5d032cdb3f060",
+      "date": "2026-12-03",
+      "title": "POLENERGIA SA (38/2026) ZWOŁANIE NADZWYCZAJNEGO WALNEGO ZGROMADZENIA SPÓŁKI",
+      "title_pl": "POLENERGIA SA (38/2026) ZWOŁANIE NADZWYCZAJNEGO WALNEGO ZGROMADZENIA SPÓŁKI",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Raport bieżący z plikiem 38/2026",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/POLENERGIA-SA-38-2026-ZWOLANIE-NADZWYCZAJNEGO-WALNEGO-ZGROMADZENIA-SPOLKI-9239684.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "POLENERGIA"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "25",
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
     },
     {
       "id": "src-9b87df914cf52cf963",
@@ -4007,35 +4212,6 @@
       "evidenceLevel": "publisher_feed"
     },
     {
-      "id": "src-647bd9b488e9f1dda6",
-      "date": "2026-12-03",
-      "title": "Posłowie za e-homologacją pojazdów i elektronicznymi dokumentami przy rejestracji",
-      "title_pl": "Posłowie za e-homologacją pojazdów i elektronicznymi dokumentami przy rejestracji",
-      "lang": "pl",
-      "translated": false,
-      "translationStatus": "original_polish",
-      "summary": "Polish original headline; English translation is not available.",
-      "links": [
-        {
-          "label": "wnp.pl — Google News discovery",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa0llMlRDNjhTR2dNNF9QaEx3bU9CVl9MR1hQTVB3Z0E2TTRCSDRacDllYWk3LWdUUjgtZGlXSTN2RlFLMW9kbm5LVWh3Y1RuV0I1RVVHNU94VWloVEtLbHJYY21IdUZmdkJfdEV3U0F4QklwbFl4RkdXRnFJYTgxY1drME4xR1VzZVlqZEMwNDd6T3ZpeTZuVko0MGFWYkhHVkdNT0p2anRkbGtUbmFrMXdjVXdWTGdocHFB?oc=5",
-          "type": "press"
-        }
-      ],
-      "cos": [
-        "ALL"
-      ],
-      "publisher": "wnp.pl",
-      "publisherUrl": "https://www.wnp.pl",
-      "region": "Unspecified / Poland-focused source",
-      "reviewed": false,
-      "sourceIds": [
-        "18"
-      ],
-      "discoveryMethod": "google",
-      "evidenceLevel": "indexed_headline"
-    },
-    {
       "id": "src-63323c1bed08abd657",
       "date": "2026-12-03",
       "title": "Dopłaty, leasing, raty. UE może pomóc uboższym przejść na pompy ciepła",
@@ -4355,6 +4531,35 @@
       "evidenceLevel": "publisher_feed"
     },
     {
+      "id": "src-464b276d685824e90b",
+      "date": "2026-12-03",
+      "title": "Sejm uchwalił ustawę ws. zasilania samolotów na lotniskach",
+      "title_pl": "Sejm uchwalił ustawę ws. zasilania samolotów na lotniskach",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Sejm uchwalił w czwartek ustawę, zgodnie z którą zarządzający lotniskami należącymi do transeuropejskiej sieci transportowej będą musieli zapewnić zasilanie energią elektryczną samolotów podczas postoju.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/Sejm-uchwalil-ustawe-ws-zasilania-samolotow-na-lotniskach-9239830.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
       "id": "src-45ddbc126f78d9ee84",
       "date": "2026-12-03",
       "title": "Sejm uchwalił ustawę, która zamraża ceny gazu ziemnego w 2027 r. dla odbiorców chronionych, w tym gospodarstw domowych. (PAP)",
@@ -4643,6 +4848,36 @@
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-1fa295ba4fca2e0ae0",
+      "date": "2026-12-03",
+      "title": "Posłowie za e-homologacją pojazdów i elektronicznymi dokumentami przy rejestracji",
+      "title_pl": "Posłowie za e-homologacją pojazdów i elektronicznymi dokumentami przy rejestracji",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Sejm uchwalił w czwartek nowelizację ustawy o systemach homologacji pojazdów oraz Prawa o ruchu drogowym, która wprowadza elektroniczne świadectwa zgodności pojazdów i ogranicza konieczność przedstawiania papierowych dokumentów przy rejestracji nowych aut.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/Poslowie-za-e-homologacja-pojazdow-i-elektronicznymi-dokumentami-przy-rejestracji-9239833.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18",
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
     },
     {
       "id": "src-1f81c40c98a19b1a7e",
