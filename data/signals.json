@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-05T18:56:54+00:00",
+  "updated": "2026-12-06T00:55:23+00:00",
   "signals": [
+    {
+      "id": "src-fd12263024fe4b1730",
+      "date": "2026-12-05",
+      "title": "QatarEnergy liczy straty i opóźnia rozbudowę pola North Field",
+      "title_pl": "QatarEnergy liczy straty i opóźnia rozbudowę pola North Field",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Zakłócenia żeglugi w cieśninie Ormuz kosztowały Katar miliardy dolarów. Opóźniły też budowę części projektu rozbudowy LNG na polu North Field. Powiedział o tym na Doha Forum Saad al-Kaabi, minister energii i prezes państwowego QatarEnergy.",
+      "links": [
+        {
+          "label": "BiznesAlert.pl — source",
+          "url": "https://biznesalert.pl/qatarenergy-liczy-straty-i-opoznia-rozbudowe-pola-north-field/",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "BiznesAlert.pl",
+      "publisherUrl": "https://biznesalert.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "21"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
     {
       "id": "src-f2ee95ab0c82b6710f",
       "date": "2026-12-05",
@@ -9,7 +38,7 @@
       "lang": "pl",
       "translated": false,
       "translationStatus": "original_polish",
-      "summary": "Złoże Rav to głównie gaz, leży w pobliżu istniejącej infrastruktury i wzmacnia norweską strategię spółki. Udział polskiego koncernu jest jednak skromny.",
+      "summary": "Złoże Rav to głównie gaz, leży w pobliżu istniejącej infrastruktury i wzmacnia norweską strategię Equinora ale też polskiego koncernu.",
       "links": [
         {
           "label": "BiznesAlert.pl — source",
@@ -18,7 +47,8 @@
         }
       ],
       "cos": [
-        "ORLEN"
+        "ORLEN",
+        "EQUINOR"
       ],
       "publisher": "BiznesAlert.pl",
       "publisherUrl": "https://biznesalert.pl",
@@ -216,7 +246,7 @@
       "links": [
         {
           "label": "wnp.pl — Google News discovery",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcTNqX0hQRlJWS2czVzUxNXRfSVRVODJGVk8xd3U3SHkzNy1Cem9XSWluQnd2MmJfcUJ3MzdWMFZXcElOY1NsY1RGQ0dZTFBYN196OThfRENnQnVmNEhEc2szZk03REd6SnpGRkZhczlTOGZ0Mmc3SkdETklQaXEyOWNkdS1mTzNXRk14c3VxUHU1S1dqNFQwLW5KeUE2QVRrTWhoZkZCYWs5VkpPcENMLWlfSzNtbjlkdVBNU3I4MFVvQzhmNkZjVk42WmphZw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdWkwQktCUEtUSGxrcEFEMm15MFo5dkhFN0FIcExHQ2RNenhLSW41cmp2TWV5dFBjenp1RE5McEtyTzJyUXBHOTV5aEUzcEZyZXIyZ3BmOF9JY011MmhkMFlIN0trZnFCeXQ3Z0VadUtzdWo0VFFrbmstZVg4bjZpUHJOVWtPQk9HdWdfRGhXSW1lQmVUcDd6VGtULU5QRFpxSVQzRzBFSXZqRzYwVUpIbHdyX1pLaUtnd0xwRHVSSFhsbjFlY2tPLQ?oc=5",
           "type": "press"
         }
       ],
@@ -229,6 +259,35 @@
       "reviewed": false,
       "sourceIds": [
         "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-a78b9b12e10598815f",
+      "date": "2026-12-05",
+      "title": "LG Energy Solution",
+      "title_pl": "LG Energy Solution",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "WysokieNapiecie.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16YnNzNmlWVXVYLWt3YnpKQkZGRVpFTlQ3RXNXajdib1BKVjYzZnU4MnI3dnJjQjBnMnJ5bGF1WHhRUTlYN2lOSlBYVjlKemZ0bGdSYXplcGk2SFNWZUpr?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "WysokieNapiecie.pl",
+      "publisherUrl": "https://wysokienapiecie.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "19"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -350,6 +409,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-933c22e71fa7322346",
+      "date": "2026-12-05",
+      "title": "Gospodarowanie Materiałem Ziemnym – Obszar Bocznicy Kolejowej (Część 1/23)",
+      "title_pl": "Gospodarowanie Materiałem Ziemnym – Obszar Bocznicy Kolejowej (Część 1/23)",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polskie Elektrownie Jądrowe sp. z o.o.",
+      "links": [
+        {
+          "label": "e-Zamówienia / BZP — source",
+          "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5318-a35d-ca94-70de-230001fc3f02",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "PEJ"
+      ],
+      "publisher": "e-Zamówienia / BZP",
+      "publisherUrl": "https://ezamowienia.gov.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "45"
+      ],
+      "discoveryMethod": "bzp",
+      "evidenceLevel": "official_metadata"
+    },
+    {
       "id": "src-922fd0a6fd5a203296",
       "date": "2026-12-05",
       "title": "Giganci uruchomili produkcję zielonego wodoru. Największa taka instalacja w Hiszpanii",
@@ -362,6 +450,35 @@
         {
           "label": "wnp.pl — Google News discovery",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZkVLcTdJTHpxbXhfLUVIWm9NTDJ6eHRZaUd4NFo3Y2NUdWpfeTBoZG9abjU3RUdSZ0V2RGlxNmstT1N3dWlwblBhTkd3a0lkbk13bTFSc2lGWk8tbUt3NXgxVFR6OHVTbmVvU1ZRMUJjWWl4SU1SR3RQYWpTQ21iMFpGZW9iOEhoRFhBNW8xU2E2bVlicWpCZ0t0d1ZHQzVhTVAzQWcxempUbmNpX2UzQVkzeHYtQk5yVGYzRzZGUEdEZw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-89fa2f5b23c8ae0069",
+      "date": "2026-12-05",
+      "title": "SMR - strona 25 - wiadomości i popularne artykuły na wnp.pl",
+      "title_pl": "SMR - strona 25 - wiadomości i popularne artykuły na wnp.pl",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FVGV5UHh3QzNQaFlLeVZLbVJvMjJGay1mZ2txNDlKSjlsdFFzRWpxZzVtYURaM3BrTENxc1AzTkhMWldGRzNBd2o4bDJ1WGtpMEtwRWRBSQ?oc=5",
           "type": "press"
         }
       ],
@@ -437,6 +554,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-668b17022f23741ae6",
+      "date": "2026-12-05",
+      "title": "Nietypowa technologia szansą dla magazynowania energii. 100 cykli nie wykazało błędów",
+      "title_pl": "Nietypowa technologia szansą dla magazynowania energii. 100 cykli nie wykazało błędów",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaW40VGtmdndMY3NrdS1zTzcwb1hRbmRMN0hWRGJYZnNVVFNOZmotX0VqZi1ZVUJiYlduNVQyWGx3aVZNZHl6Slp5OUx4SWxNWEtXOUlQREFrMUl4NWpMTzhqRElSQU80bmQ3eFJ2THdtNXFxaE9mUUlsbmNCZ21IbklaOWF0cHQ1UHJlMGNWLTFuT1BtYkRoWFlmYTBLOVNsVEgzd29HRHpkZWoyYUIyVUlXajJrS3dzVENiX0pjUzRpQURNOWszQ1hSZmVOSUJmTnk2S2hrYUJ0WlY0ZngxaQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-5e64150cb2d5013e91",
       "date": "2026-12-05",
       "title": "Gdańsk: W poniedziałek odbędzie się Forum Polskich Dostawców „Energia z Polski - Local First”",
@@ -493,6 +639,35 @@
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-574c677e7680692933",
+      "date": "2026-12-05",
+      "title": "Gospodarowanie Materiałem Ziemnym – Obszar Bocznicy Kolejowej (Część 2/23)",
+      "title_pl": "Gospodarowanie Materiałem Ziemnym – Obszar Bocznicy Kolejowej (Część 2/23)",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polskie Elektrownie Jądrowe sp. z o.o.",
+      "links": [
+        {
+          "label": "e-Zamówienia / BZP — source",
+          "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5319-aff8-3018-70de-230001fc3f05",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "PEJ"
+      ],
+      "publisher": "e-Zamówienia / BZP",
+      "publisherUrl": "https://ezamowienia.gov.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "45"
+      ],
+      "discoveryMethod": "bzp",
+      "evidenceLevel": "official_metadata"
     },
     {
       "id": "src-4d1fe186cd4bc51546",
@@ -611,6 +786,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-18c22202ef57874cc6",
+      "date": "2026-12-05",
+      "title": "Dostawa energii cieplnej na potrzeby Szkoły Podstawowej nr 46 w Bytomiu w latach 2025-2027",
+      "title_pl": "Dostawa energii cieplnej na potrzeby Szkoły Podstawowej nr 46 w Bytomiu w latach 2025-2027",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Gmina Bytom - Szkoła Podstawowa nr 46 im. Bractwa Kurkowego Grodu Bytomskiego w Bytomiu",
+      "links": [
+        {
+          "label": "e-Zamówienia / BZP — source",
+          "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5316-7dc7-f19e-70de-230001fc3efd",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "e-Zamówienia / BZP",
+      "publisherUrl": "https://ezamowienia.gov.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "45"
+      ],
+      "discoveryMethod": "bzp",
+      "evidenceLevel": "official_metadata"
+    },
+    {
       "id": "src-11f0220414c28555b1",
       "date": "2026-12-05",
       "title": "Wielkie cmentarzysko łopat wiatrowych straszy mieszkańców. Właściciel musi zacząć działać",
@@ -635,6 +839,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-0c6c8afe8925376a20",
+      "date": "2026-12-05",
+      "title": "EthosEnergy Poland - artykuły",
+      "title_pl": "EthosEnergy Poland - artykuły",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VRlVZbnp4NEwtczNJTmNFQWdwSWJWOEVXdC1KeEpVX0hrR3p1dF9Wa0FyWXRkbndQN0xVY1VLNDNZY2JHRzMtbGZrdTJsX2NaXzhFejJtVkVVYVhlR3ktWTByNk5EZw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -1563,6 +1796,35 @@
       "reviewed": false,
       "sourceIds": [
         "33"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-9fbb8645cbf2442243",
+      "date": "2026-12-04",
+      "title": "Energa picks Electrum to build hybrid RES plants with energy storage",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQnpTUWxTWVU1UkJ1UkpwWGJvN1lGTzEtR0hnMlFkVmV4S1hDNU1pbHQ5dURiUVdJSlpsNVk4aVBfeUxCU3I1YWtVaURFTno2M1NGdGozUlA1N2lyRmhkTDhqZVBheHVDSVBpSTFfYlRRWW9qX1N4T0VNT1I4SVJHdXBIbnpuUHo4bjJ1WmVNQzlTQ0dadjZ3U0N1NEpNTDha?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ENERGA"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
