@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-06T17:48:40+00:00",
+  "updated": "2026-12-07T00:07:39+00:00",
   "signals": [
+    {
+      "id": "src-1fa137576e4263ea3a",
+      "date": "2026-12-07",
+      "title": "DOSTAWA ENERGII ELEKTRYCZNEJ NA I KWARTAŁ 2027 ROKU W RAMACH GRUPY ZAKUPOWEJ",
+      "title_pl": "DOSTAWA ENERGII ELEKTRYCZNEJ NA I KWARTAŁ 2027 ROKU W RAMACH GRUPY ZAKUPOWEJ",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "GMINA KROBIA",
+      "links": [
+        {
+          "label": "e-Zamówienia / BZP — source",
+          "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df53f6-19fb-3f23-70de-230001fc3fe3",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "e-Zamówienia / BZP",
+      "publisherUrl": "https://ezamowienia.gov.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "45"
+      ],
+      "discoveryMethod": "bzp",
+      "evidenceLevel": "official_metadata"
+    },
     {
       "id": "src-fb61b17bf2a364734c",
       "date": "2026-12-06",
@@ -26,6 +55,64 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-c8ea0f4b4fd3832f3b",
+      "date": "2026-12-06",
+      "title": "Tauron podsumowuje wyniki za trzy kwartały 2026 r.",
+      "title_pl": "Tauron podsumowuje wyniki za trzy kwartały 2026 r.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNejY2aVYxTzdpZG51NXFZUDh0cktUT3JzVng4RlR3bzZ0ZFRLY1Rjd19xdTU0Z0xUNklZREthZDcwT1I3NVNMQTBGb2lJUVZXNDF0YlVLbUNqWHZMS0VtWjIyMzJQQzBXYkNkeUFSbG5DcWZrUXFoWlNuYWMtbS0wMXBRWDZ5UUQweGFaV0xhX2NaMUtobk1wN1JjY05ZNkZfVjh4cFFWNThPZw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "TAURON"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://www.cire.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-b1f1077bad970182a1",
+      "date": "2026-12-06",
+      "title": "Nawet 25 nowych elektrowni gazowych. Tak Polska może uniknąć braku prądu",
+      "title_pl": "Nawet 25 nowych elektrowni gazowych. Tak Polska może uniknąć braku prądu",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWl9iRTh3RmZqcnAzeDNUVjZHenFCVUNfa1FBX205LV9mSWpWODZLeTI5WWdhcjlPWkZVSllpQ1VMQ3NCaHp1bVVmQk14MlVETjF2WUxfTkkwZVROdWVuc3M1QXB4V2tuRl9KWEo3TVdRQlhmb3NQaFRjTUoxSHYtdkFkYTNmT01US1lBRHEzRE1acDJhZ3RQU3lNeThDMEVKX0Zyc0d3aTNTSVZrcFRPZXVyeU5ZTUNx?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -89,6 +176,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-96a583a6d97e737ce1",
+      "date": "2026-12-06",
+      "title": "Rząd chce zrobić porządek z hulajnogami elektrycznymi",
+      "title_pl": "Rząd chce zrobić porządek z hulajnogami elektrycznymi",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPam1keU9XSkxWOTRGMHpNd01lb2JwTVNSczhndWY3dWhvQkxaRktNSEJqOGprdW5WTG5SRmRBUndUSExETWlzTVVoT2ZYTUcxR1pFYVhMLUJtR0s4elZjTW42ODlnOEplS3NLNHI0NjNhN085aGwwaWd0RmctMVdjUmpHdTVHNHYwMWhxM0oyMlM1U0NSR3Rrcy0tUmpjd3U5bVlCdlh6RnRsRlhGSDBWRE85aHhZbl9TQ290RUM1TkRpUQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://elektromobilnosc.cire.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-8a1b7c83a78e150f92",
       "date": "2026-12-06",
       "title": "Energa signs major battery storage and solar portfolio deal",
@@ -147,6 +263,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-7c3e6880fb71c62e9b",
+      "date": "2026-12-06",
+      "title": "Bogdanka MA WYSOKIE PENSJE I Węgiel ENERGETYCZNY ______ - Forum",
+      "title_pl": "Bogdanka MA WYSOKIE PENSJE I Węgiel ENERGETYCZNY ______ - Forum",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaHA4UFR3aVRWMHRoYl80SHBGQUVLdm1QLXZhSUxiOHY4N3RMNTBRekpGVHN2NVFGTTEyNkV3VDBHb1pEZU85Q3o3bnMxenI4bWgyS2JmNjdsaWltUnNsbDNwcjJ1d3pyUVEwRm81MDFQcUhtTGUteVRDU3lPbW9QbHl3blJfWlRIUkFmZVlpczQ0VlVJTjAxODBfU1JTUQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-71b1901387ec92145c",
       "date": "2026-12-06",
       "title": "PKN Orlen Prezes zapowiada rewolucję w spółkach(...) - Forum",
@@ -200,6 +345,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-506a67a2545e8cd353",
+      "date": "2026-12-06",
+      "title": "Siła w niezależności. Kongres Odporności Energetycznej 2026",
+      "title_pl": "Siła w niezależności. Kongres Odporności Energetycznej 2026",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYkh3d2dBOGxPZ0p0VVVmeElzQ1lJRE5iTndYU1hVWGxtNE1YeWdUaDdpNmRVVzFhaVQycTZaREhmN2k2RWcwektUMUM1RXVKWmIwc3BRM2ZIS3M3Z25LLVBNOGpHb0p4ZWNtenZ3LUJsWnVJa0ltWUNlOUZicy1UandJRjQ5aW1MbHN2OTd3U1NYTFBHcUNKejc4LTN5ZUpzQ2xiTGVn?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -350,6 +524,35 @@
       ],
       "discoveryMethod": "rss",
       "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-25ec4b672c89217976",
+      "date": "2026-12-06",
+      "title": "Ekspresowe mrożenie cen gazu. „Orlen zapłaci miliardy, dwieście firm bez głosu”",
+      "title_pl": "Ekspresowe mrożenie cen gazu. „Orlen zapłaci miliardy, dwieście firm bez głosu”",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Rzeczpospolita — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVEZnVTlRcEdZUkEwTWEyaDR5MWkyLWxsaVhOZTRuQTNtRndNekdabWtHc2traXVuOFU2WWdiMnpKZkppMXRlZmVXSFIwVVJZS0hsQ25Jd2d0TjNpcUNFMmxzTkJkNkxTLTdTbW5UbVhZMWZyTGVwelltakMtYUJiT2VCRXVXdTNsVFpfVnFUQnY3c2RRZnJqRUg5THM4TXZoVk9WdGR3Yno0TDZwVnhHWjhhVWIxelVCSUtVQUNn?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Rzeczpospolita",
+      "publisherUrl": "https://energia.rp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "24"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
     },
     {
       "id": "src-1b1eb160de175d7ce7",
@@ -788,6 +991,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-a475cb2c1840592469",
+      "date": "2026-12-05",
+      "title": "Archiwa moduły fotowoltaiczne - Strona 41 z 41",
+      "title_pl": "Archiwa moduły fotowoltaiczne - Strona 41 z 41",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpTVNWNDN3Ry1zVGp3bEIyOFk3dlBDQVJFR0d3b0lOaFluSXhMV1pVdlN5ZkwtN0dIV0M5Z2dZRkFQWnRhYlhMeXBLQkxoS3cyZ1FvOTM4NmNUS3FIN1VKVktDRDBNd1dQbTBadTlzNS0?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-a3fbd4f3a1a862a418",
       "date": "2026-12-05",
       "title": "Eurowag otwiera pierwszą stację ładowania elektrycznych ciężarówek",
@@ -1080,8 +1312,8 @@
     {
       "id": "src-5e64150cb2d5013e91",
       "date": "2026-12-05",
-      "title": "Gdańsk: W poniedziałek odbędzie się Forum Polskich Dostawców „Energia z Polski - Local First”",
-      "title_pl": "Gdańsk: W poniedziałek odbędzie się Forum Polskich Dostawców „Energia z Polski - Local First”",
+      "title": "Gdańsk: w poniedziałek odbędzie się Forum Polskich Dostawców „Energia z Polski - Local First”",
+      "title_pl": "Gdańsk: w poniedziałek odbędzie się Forum Polskich Dostawców „Energia z Polski - Local First”",
       "lang": "pl",
       "translated": false,
       "translationStatus": "original_polish",
@@ -1089,7 +1321,7 @@
       "links": [
         {
           "label": "wnp.pl — Google News discovery",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMkI0aVpIQUZqeE1ycS02Z2xYOElCRTRXd0hGREh2YTlmY21EamFCVmo4TEY3MUlTSGQxeDdMOUhuVk4yY1RFZXUzdkNva3NlbHNQdUtpd0Z0N2kwR19RZk9jQk1MZURoRFlKQmVVMERnU0pncTI2YWFmNWpYc3BITmRRVERGcm9pbzQ5MEVoLTVTVVpGZ1hobTdzQlJSY3lWV0FSWHhyVGo5RmoxcEs0ZGtCQmJMMWxjODRtM0RKekFsMjVJ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUnQ2ckFCT3JLRmdvMW94bTdDYjlwN1pOdEllcWJ0cUN3R3g5ZmZSdFk3Z2JQR1hVdVR6dGJCRWd4Q0xVWENYVkY4VjZnd3ExTURTLUt6Nlh5VEEyaTJmZUpibjk5UHd2OVpldnhaSmY5MHY1QnYteUJEQVVOUTBKTTF6Y2YzYWFhU2RncXJ1X2ZrVjNSMVlPVkI3anpJTUlGQWdac1dOR3lRME1IUG9aOVBTN3l2Si1YU3QwTUZYV1FiSkdOV3RwRF8yZmVvUXNrZDJxRlFB?oc=5",
           "type": "press"
         }
       ],
@@ -2462,6 +2694,35 @@
       "publisher": "wnp.pl",
       "publisherUrl": "https://www.wnp.pl",
       "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-9837f212a990bd2723",
+      "date": "2026-12-04",
+      "title": "Polska kopalnia kończy wydobycie węgla po 46 latach. Chcą postawić na atom",
+      "title_pl": "Polska kopalnia kończy wydobycie węgla po 46 latach. Chcą postawić na atom",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObGdYT3FJa0QyZHBrZXk1c0VpVEVYNmZwNllENGxWSEtWeGVOUkl4WVV2ZUNNYVV4V1phcHJpUDBtdVlEVzBzemRZVkljbkRlcGJPVHZuNDhFdWI5eGpuNXZhWnVmXzlJU3hwVU1DUjMtS3FvTnNBQl9Sc1NPT3F6cnlwUldYelFBMXl5Y2NURGZpc3dvRnBxYlNmaEZxTi1DUDI1R3RqVUlJVFg5bzNUZWdsQQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
       "reviewed": false,
       "sourceIds": [
         "18"
@@ -3922,6 +4183,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-07361072c3154b5c0c",
+      "date": "2026-12-04",
+      "title": "Barbórka 2026/ Górnictwo węgla kamiennego odpowiada na rosnący popyt i lekki wzrost cen węgla (analiza)",
+      "title_pl": "Barbórka 2026/ Górnictwo węgla kamiennego odpowiada na rosnący popyt i lekki wzrost cen węgla (analiza)",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Po okresie najgorszych wyników finansowych w latach 2024-2025, tym roku polskie górnictwo węgla kamiennego odpowiada na rosnący popyt i lekkie wzrosty cen węgla. Spadają straty i rządowe dopłaty do sektora. Do wyjścia na prostą jest jednak wciąż daleko - wskazują przedstawiciele branży.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/Barborka-2026-Gornictwo-wegla-kamiennego-odpowiada-na-rosnacy-popyt-i-lekki-wzrost-cen-wegla-analiza-9239942.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
       "id": "src-0430ece8f145207d61",
       "date": "2026-12-04",
       "title": "1 Zarząd spółki pod firmą Polenergia S.A. z siedzibą w Warszawie ( „Spółka”), mając na względzie umieszczenie w por",
@@ -3949,6 +4239,35 @@
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-03596a1a3a74a6abc1",
+      "date": "2026-12-04",
+      "title": "W piątek maksymalne ceny benzyny na stacjach będą wyższe niż w czwartek, a diesla - niższe",
+      "title_pl": "W piątek maksymalne ceny benzyny na stacjach będą wyższe niż w czwartek, a diesla - niższe",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "W piątek litr benzyny 95 ma kosztować nie więcej niż 5,99 zł, benzyny 98 - 6,63 zł, a oleju napędowego - 7,28 zł – wynika z czwartkowego obwieszczenia Ministra Energii. Oznacza to, że maksymalne ceny obu benzyn są wyższe niż w czwartek, a diesla jest…",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/W-piatek-maksymalne-ceny-benzyny-na-stacjach-beda-wyzsze-niz-w-czwartek-a-diesla-nizsze-9239940.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
     },
     {
       "id": "src-ffb3977f3fd6377368",
