@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-17T19:56:15+00:00",
-  "lastSuccessfulCollectionAt": "2026-12-17T19:56:15+00:00",
-  "status": "partial",
-  "successfulSources": 66,
+  "checkedAt": "2026-12-17T23:33:48+00:00",
+  "lastSuccessfulCollectionAt": "2026-12-17T23:33:48+00:00",
+  "status": "success",
+  "successfulSources": 72,
   "totalSources": 72,
   "requestedWorkbookSources": 71,
-  "newItems": 32,
-  "retainedItems": 5388,
+  "newItems": 18,
+  "retainedItems": 5406,
   "retentionDropped": 0,
   "relevanceRemoved": 0,
   "latestPublicationDate": "2026-12-17",
-  "polishOriginals": 4947,
+  "polishOriginals": 4963,
   "sources": [
     {
       "id": "1",
@@ -35,8 +35,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -62,8 +62,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -100,8 +100,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -127,8 +127,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -137,8 +137,8 @@
       "group": "Government & legislation",
       "language": "PL",
       "url": "https://api.sejm.gov.pl",
-      "status": "error",
-      "coverage": "unavailable",
+      "status": "success",
+      "coverage": "direct",
       "matched": 0,
       "latestPublicationDate": null,
       "routes": [
@@ -146,13 +146,16 @@
           "method": "eli",
           "url": "https://api.sejm.gov.pl/eli/acts/search",
           "language": "PL",
-          "status": "error",
-          "error": "<urlopen error timed out>"
+          "status": "success",
+          "entriesRead": 9,
+          "matched": 0,
+          "coverage": "api_metadata",
+          "limited": false,
+          "note": "Latest API result window; not a full legal or procurement archive."
         }
       ],
-      "error": "<urlopen error timed out>",
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T15:20:37+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -161,29 +164,32 @@
       "group": "Government & legislation",
       "language": "PL",
       "url": "https://api.sejm.gov.pl",
-      "status": "error",
-      "coverage": "unavailable",
-      "matched": 0,
-      "latestPublicationDate": null,
+      "status": "success",
+      "coverage": "direct",
+      "matched": 6,
+      "latestPublicationDate": "2026-12-17",
       "routes": [
         {
           "method": "prints",
           "url": "https://api.sejm.gov.pl/sejm/term10/prints",
           "language": "PL",
-          "status": "error",
-          "error": "<urlopen error timed out>"
+          "status": "success",
+          "entriesRead": 3769,
+          "matched": 6,
+          "coverage": "api_metadata",
+          "limited": false,
+          "note": "Latest API result window; not a full legal or procurement archive."
         },
         {
           "method": "processes",
           "url": "https://api.sejm.gov.pl/sejm/term10/processes",
           "language": "PL",
           "status": "error",
-          "error": "<urlopen error timed out>"
+          "error": "HTTP Error 400: Bad Request"
         }
       ],
-      "error": "<urlopen error timed out>; <urlopen error timed out>",
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T15:20:37+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -192,8 +198,8 @@
       "group": "Government & legislation",
       "language": "PL",
       "url": "https://isap.sejm.gov.pl",
-      "status": "error",
-      "coverage": "unavailable",
+      "status": "success",
+      "coverage": "direct",
       "matched": 0,
       "latestPublicationDate": null,
       "routes": [
@@ -201,13 +207,16 @@
           "method": "eli",
           "url": "https://api.sejm.gov.pl/eli/acts/search",
           "language": "PL",
-          "status": "error",
-          "error": "<urlopen error timed out>"
+          "status": "success",
+          "entriesRead": 9,
+          "matched": 0,
+          "coverage": "api_metadata",
+          "limited": false,
+          "note": "Latest API result window; not a full legal or procurement archive."
         }
       ],
-      "error": "<urlopen error timed out>",
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T15:20:37+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -244,8 +253,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -282,8 +291,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -302,15 +311,15 @@
           "url": "https://news.google.com/rss/search?q=%28site%3Auokik.gov.pl%29+when%3A3d&hl=pl&gl=PL&ceid=PL%3Apl",
           "language": "PL",
           "status": "success",
-          "entriesRead": 19,
+          "entriesRead": 17,
           "matched": 0,
           "coverage": "indexed_discovery",
           "limited": false,
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -336,8 +345,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -346,22 +355,25 @@
       "group": "Regulators",
       "language": "EN",
       "url": "https://eur-lex.europa.eu",
-      "status": "error",
-      "coverage": "unavailable",
+      "status": "success",
+      "coverage": "indexed_discovery",
       "matched": 0,
       "latestPublicationDate": null,
       "routes": [
         {
           "method": "google",
-          "url": "(site:eur-lex.europa.eu) (Poland OR Polish OR Polska)",
+          "url": "https://news.google.com/rss/search?q=%28site%3Aeur-lex.europa.eu%29+%28Poland+OR+Polish+OR+Polska%29+when%3A3d&hl=en-GB&gl=PL&ceid=GB%3Aen",
           "language": "EN",
-          "status": "error",
-          "error": "HTTP Error 429: Too Many Requests"
+          "status": "success",
+          "entriesRead": 100,
+          "matched": 0,
+          "coverage": "indexed_discovery",
+          "limited": true,
+          "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "error": "HTTP Error 429: Too Many Requests",
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T15:20:37+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -386,8 +398,8 @@
           "note": "Market-data endpoint checked. This row is not a headline source; PSE news is monitored separately."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -398,7 +410,7 @@
       "url": "https://www.pse.pl",
       "status": "success",
       "coverage": "indexed_discovery",
-      "matched": 19,
+      "matched": 18,
       "latestPublicationDate": "2026-12-17",
       "routes": [
         {
@@ -406,15 +418,15 @@
           "url": "https://news.google.com/rss/search?q=%28site%3Apse.pl%29+when%3A3d&hl=pl&gl=PL&ceid=PL%3Apl",
           "language": "PL",
           "status": "success",
-          "entriesRead": 33,
-          "matched": 19,
+          "entriesRead": 35,
+          "matched": 18,
           "coverage": "indexed_discovery",
           "limited": false,
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -451,8 +463,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -471,15 +483,15 @@
           "url": "https://news.google.com/rss/search?q=%28site%3Apgedystrybucja.pl%29+when%3A3d&hl=pl&gl=PL&ceid=PL%3Apl",
           "language": "PL",
           "status": "success",
-          "entriesRead": 5,
+          "entriesRead": 4,
           "matched": 0,
           "coverage": "indexed_discovery",
           "limited": false,
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -505,8 +517,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -517,7 +529,7 @@
       "url": "https://www.wnp.pl/energia/",
       "status": "success",
       "coverage": "indexed_discovery",
-      "matched": 9,
+      "matched": 14,
       "latestPublicationDate": "2026-12-17",
       "routes": [
         {
@@ -526,14 +538,14 @@
           "language": "PL",
           "status": "success",
           "entriesRead": 100,
-          "matched": 9,
+          "matched": 15,
           "coverage": "indexed_discovery",
           "limited": true,
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -569,8 +581,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -596,8 +608,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -626,15 +638,15 @@
           "url": "https://news.google.com/rss/search?q=%28site%3Abiznesalert.pl%29+when%3A3d&hl=pl&gl=PL&ceid=PL%3Apl",
           "language": "PL",
           "status": "success",
-          "entriesRead": 15,
+          "entriesRead": 12,
           "matched": 3,
           "coverage": "indexed_discovery",
           "limited": false,
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -653,15 +665,15 @@
           "url": "https://news.google.com/rss/search?q=%28site%3Agramwzielone.pl%29+when%3A3d&hl=pl&gl=PL&ceid=PL%3Apl",
           "language": "PL",
           "status": "success",
-          "entriesRead": 84,
+          "entriesRead": 85,
           "matched": 54,
           "coverage": "indexed_discovery",
           "limited": false,
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -672,7 +684,7 @@
       "url": "https://www.cire.pl",
       "status": "success",
       "coverage": "indexed_discovery",
-      "matched": 27,
+      "matched": 28,
       "latestPublicationDate": "2026-12-17",
       "routes": [
         {
@@ -680,15 +692,15 @@
           "url": "https://news.google.com/rss/search?q=%28site%3Acire.pl%29+when%3A3d&hl=pl&gl=PL&ceid=PL%3Apl",
           "language": "PL",
           "status": "success",
-          "entriesRead": 56,
-          "matched": 27,
+          "entriesRead": 54,
+          "matched": 28,
           "coverage": "indexed_discovery",
           "limited": false,
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -714,8 +726,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -726,30 +738,34 @@
       "url": "https://biznes.pap.pl",
       "status": "success",
       "coverage": "indexed_discovery",
-      "matched": 0,
-      "latestPublicationDate": null,
+      "matched": 13,
+      "latestPublicationDate": "2026-12-17",
       "routes": [
         {
           "method": "google",
-          "url": "(site:biznes.pap.pl)",
+          "url": "https://news.google.com/rss/search?q=%28site%3Abiznes.pap.pl%29+when%3A3d&hl=pl&gl=PL&ceid=PL%3Apl",
           "language": "PL",
-          "status": "error",
-          "error": "HTTP Error 429: Too Many Requests"
+          "status": "success",
+          "entriesRead": 100,
+          "matched": 13,
+          "coverage": "indexed_discovery",
+          "limited": true,
+          "note": "Google News results; indexing delay and per-query result caps apply."
         },
         {
           "method": "google",
           "url": "https://news.google.com/rss/search?q=%28site%3Abiznes.pap.pl%29+when%3A3d&hl=en-GB&gl=PL&ceid=GB%3Aen",
           "language": "EN",
           "status": "success",
-          "entriesRead": 3,
-          "matched": 0,
+          "entriesRead": 5,
+          "matched": 1,
           "coverage": "indexed_discovery",
           "limited": false,
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -775,8 +791,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -787,7 +803,7 @@
       "url": "https://www.bankier.pl",
       "status": "success",
       "coverage": "direct_and_indexed",
-      "matched": 2,
+      "matched": 4,
       "latestPublicationDate": "2026-12-17",
       "routes": [
         {
@@ -806,14 +822,14 @@
           "language": "PL",
           "status": "success",
           "entriesRead": 100,
-          "matched": 2,
+          "matched": 4,
           "coverage": "indexed_discovery",
           "limited": true,
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -839,8 +855,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -866,8 +882,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -896,15 +912,15 @@
           "url": "https://news.google.com/rss/search?q=%28site%3Anotesfrompoland.com%29+when%3A3d&hl=en-GB&gl=PL&ceid=GB%3Aen",
           "language": "EN",
           "status": "success",
-          "entriesRead": 12,
+          "entriesRead": 13,
           "matched": 1,
           "coverage": "indexed_discovery",
           "limited": false,
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -923,15 +939,15 @@
           "url": "https://news.google.com/rss/search?q=site%3Areuters.com+%28Poland+OR+Polish%29+when%3A3d&hl=en-GB&gl=PL&ceid=GB%3Aen",
           "language": "EN",
           "status": "success",
-          "entriesRead": 100,
+          "entriesRead": 83,
           "matched": 3,
           "coverage": "indexed_discovery",
-          "limited": true,
+          "limited": false,
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -967,8 +983,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -987,15 +1003,15 @@
           "url": "https://news.google.com/rss/search?q=site%3Arenewablesnow.com+%28Poland+OR+Polish%29+when%3A3d&hl=en-GB&gl=PL&ceid=GB%3Aen",
           "language": "EN",
           "status": "success",
-          "entriesRead": 85,
+          "entriesRead": 87,
           "matched": 4,
           "coverage": "indexed_discovery",
           "limited": false,
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1021,8 +1037,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1055,8 +1071,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1092,8 +1108,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1129,8 +1145,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1159,15 +1175,15 @@
           "url": "https://news.google.com/rss/search?q=%28site%3Aenergy-storage.news%29+%28Poland+OR+Polish+OR+Polska%29+when%3A3d&hl=en-GB&gl=PL&ceid=GB%3Aen",
           "language": "EN",
           "status": "success",
-          "entriesRead": 3,
+          "entriesRead": 5,
           "matched": 2,
           "coverage": "indexed_discovery",
           "limited": false,
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1203,8 +1219,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1213,8 +1229,8 @@
       "group": "International media",
       "language": "Multi",
       "url": "https://api.gdeltproject.org",
-      "status": "error",
-      "coverage": "unavailable",
+      "status": "success",
+      "coverage": "direct",
       "matched": 0,
       "latestPublicationDate": null,
       "routes": [
@@ -1222,13 +1238,16 @@
           "method": "gdelt",
           "url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "language": "Multi",
-          "status": "error",
-          "error": "HTTP Error 429: Too Many Requests"
+          "status": "success",
+          "entriesRead": 74,
+          "matched": 0,
+          "coverage": "api_metadata",
+          "limited": false,
+          "note": "Latest API result window; not a full legal or procurement archive."
         }
       ],
-      "error": "HTTP Error 429: Too Many Requests",
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-15T03:29:50+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-13"
     },
     {
@@ -1247,15 +1266,15 @@
           "url": "https://news.google.com/rss/search?q=%28site%3Aeib.org%29+%28Poland+OR+Polish+OR+Polska%29+when%3A3d&hl=en-GB&gl=PL&ceid=GB%3Aen",
           "language": "EN",
           "status": "success",
-          "entriesRead": 12,
+          "entriesRead": 9,
           "matched": 0,
           "coverage": "indexed_discovery",
           "limited": false,
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1281,8 +1300,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1308,8 +1327,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1335,8 +1354,8 @@
           "note": "Latest API result window; not a full legal or procurement archive."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1362,8 +1381,8 @@
           "note": "Latest API result window; not a full legal or procurement archive."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1389,8 +1408,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1427,8 +1446,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1447,15 +1466,15 @@
           "url": "https://news.google.com/rss/search?q=%28site%3Adentons.com+OR+site%3Acms.law+OR+site%3Assw.solutions%29+%28Poland+OR+Polish+OR+Polska%29+when%3A3d&hl=en-GB&gl=PL&ceid=GB%3Aen",
           "language": "EN",
           "status": "success",
-          "entriesRead": 77,
+          "entriesRead": 79,
           "matched": 0,
           "coverage": "indexed_discovery",
           "limited": false,
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1474,7 +1493,7 @@
           "url": "https://news.google.com/rss/search?q=%28site%3Abiznes.pap.pl%2Fespi+OR+site%3Agpw.pl%2Fkomunikaty%29+when%3A3d&hl=pl&gl=PL&ceid=PL%3Apl",
           "language": "PL",
           "status": "success",
-          "entriesRead": 4,
+          "entriesRead": 5,
           "matched": 0,
           "coverage": "indexed_discovery",
           "limited": false,
@@ -1492,8 +1511,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1512,7 +1531,7 @@
           "url": "https://news.google.com/rss/search?q=%28site%3Agkpge.pl%29+when%3A3d&hl=pl&gl=PL&ceid=PL%3Apl",
           "language": "PL",
           "status": "success",
-          "entriesRead": 28,
+          "entriesRead": 27,
           "matched": 6,
           "coverage": "indexed_discovery",
           "limited": false,
@@ -1520,14 +1539,18 @@
         },
         {
           "method": "google",
-          "url": "(site:gkpge.pl)",
+          "url": "https://news.google.com/rss/search?q=%28site%3Agkpge.pl%29+when%3A3d&hl=en-GB&gl=PL&ceid=GB%3Aen",
           "language": "EN",
-          "status": "error",
-          "error": "HTTP Error 429: Too Many Requests"
+          "status": "success",
+          "entriesRead": 0,
+          "matched": 0,
+          "coverage": "indexed_discovery",
+          "limited": false,
+          "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1564,8 +1587,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1584,15 +1607,15 @@
           "url": "https://news.google.com/rss/search?q=%28site%3Amedia.energa.pl%29+when%3A3d&hl=pl&gl=PL&ceid=PL%3Apl",
           "language": "PL",
           "status": "success",
-          "entriesRead": 3,
+          "entriesRead": 4,
           "matched": 0,
           "coverage": "indexed_discovery",
           "limited": false,
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1611,7 +1634,7 @@
           "url": "https://news.google.com/rss/search?q=%28site%3Aorlen.pl%29+when%3A3d&hl=pl&gl=PL&ceid=PL%3Apl",
           "language": "PL",
           "status": "success",
-          "entriesRead": 19,
+          "entriesRead": 18,
           "matched": 2,
           "coverage": "indexed_discovery",
           "limited": false,
@@ -1619,14 +1642,18 @@
         },
         {
           "method": "google",
-          "url": "(site:orlen.pl)",
+          "url": "https://news.google.com/rss/search?q=%28site%3Aorlen.pl%29+when%3A3d&hl=en-GB&gl=PL&ceid=GB%3Aen",
           "language": "EN",
-          "status": "error",
-          "error": "HTTP Error 429: Too Many Requests"
+          "status": "success",
+          "entriesRead": 0,
+          "matched": 0,
+          "coverage": "indexed_discovery",
+          "limited": false,
+          "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1652,8 +1679,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1672,7 +1699,7 @@
           "url": "https://news.google.com/rss/search?q=%28site%3Ari.zepak.com.pl%29+when%3A3d&hl=pl&gl=PL&ceid=PL%3Apl",
           "language": "PL",
           "status": "success",
-          "entriesRead": 2,
+          "entriesRead": 1,
           "matched": 0,
           "coverage": "indexed_discovery",
           "limited": false,
@@ -1690,8 +1717,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1728,8 +1755,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1740,7 +1767,7 @@
       "url": "https://www.polenergia.pl",
       "status": "success",
       "coverage": "indexed_discovery",
-      "matched": 3,
+      "matched": 4,
       "latestPublicationDate": "2026-12-17",
       "routes": [
         {
@@ -1756,14 +1783,18 @@
         },
         {
           "method": "google",
-          "url": "(site:polenergia.pl)",
+          "url": "https://news.google.com/rss/search?q=%28site%3Apolenergia.pl%29+when%3A3d&hl=en-GB&gl=PL&ceid=GB%3Aen",
           "language": "EN",
-          "status": "error",
-          "error": "HTTP Error 429: Too Many Requests"
+          "status": "success",
+          "entriesRead": 1,
+          "matched": 1,
+          "coverage": "indexed_discovery",
+          "limited": false,
+          "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1789,8 +1820,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1816,8 +1847,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1854,8 +1885,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1864,22 +1895,25 @@
       "group": "International peers in Poland",
       "language": "EN/ES",
       "url": "https://www.iberdrolainternacional.com",
-      "status": "error",
-      "coverage": "unavailable",
+      "status": "success",
+      "coverage": "indexed_discovery",
       "matched": 0,
       "latestPublicationDate": null,
       "routes": [
         {
           "method": "google",
-          "url": "(site:iberdrolainternacional.com) (Poland OR Polish OR Polska)",
+          "url": "https://news.google.com/rss/search?q=%28site%3Aiberdrolainternacional.com%29+%28Poland+OR+Polish+OR+Polska%29+when%3A3d&hl=en-GB&gl=PL&ceid=GB%3Aen",
           "language": "EN",
-          "status": "error",
-          "error": "HTTP Error 429: Too Many Requests"
+          "status": "success",
+          "entriesRead": 0,
+          "matched": 0,
+          "coverage": "indexed_discovery",
+          "limited": false,
+          "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "error": "HTTP Error 429: Too Many Requests",
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T15:20:37+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1905,8 +1939,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1932,8 +1966,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1970,8 +2004,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -1997,8 +2031,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -2024,8 +2058,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -2055,15 +2089,15 @@
           "url": "https://news.google.com/rss/search?q=%28site%3Aaxpo.com%29+%28Poland+OR+Polish+OR+Polska%29+when%3A3d&hl=en-GB&gl=PL&ceid=GB%3Aen",
           "language": "EN",
           "status": "success",
-          "entriesRead": 2,
+          "entriesRead": 3,
           "matched": 0,
           "coverage": "indexed_discovery",
           "limited": false,
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -2100,8 +2134,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -2120,15 +2154,15 @@
           "url": "https://news.google.com/rss/search?q=%28site%3Abp.com%29+%28Poland+OR+Polish+OR+Polska%29+when%3A3d&hl=en-GB&gl=PL&ceid=GB%3Aen",
           "language": "EN",
           "status": "success",
-          "entriesRead": 7,
+          "entriesRead": 8,
           "matched": 0,
           "coverage": "indexed_discovery",
           "limited": false,
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -2154,8 +2188,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -2181,8 +2215,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     },
     {
@@ -2218,8 +2252,8 @@
           "note": "Google News results; indexing delay and per-query result caps apply."
         }
       ],
-      "checkedAt": "2026-12-17T19:56:15+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T19:56:15+00:00",
+      "checkedAt": "2026-12-17T23:33:48+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T23:33:48+00:00",
       "windowStart": "2026-12-15"
     }
   ],
