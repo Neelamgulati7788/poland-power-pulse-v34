@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:33:48+00:00",
+  "updated": "2026-12-18T02:41:41+00:00",
   "signals": [
     {
       "id": "src-fee7efbf91900013a3",
@@ -227,6 +227,35 @@
       "publisher": "Gramwzielone.pl",
       "publisherUrl": "https://www.gramwzielone.pl",
       "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-ed2761b4a1d5b27410",
+      "date": "2026-12-17",
+      "title": "Strona 2617 z 2627 - Wiadomości z rynku energii odnawialnej",
+      "title_pl": "Strona 2617 z 2627 - Wiadomości z rynku energii odnawialnej",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sc2lOVUdUY1Q4Y1l6WU9semRuZzliZzN0NkxoX0R1ZTFOSHJrYUZrSmlvaDFhMjJRRkVXY1dRS2tPdHNaWDI4ZUY5MlB4cE02SGtreVZxVk13bklzdjQxbg?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
       "reviewed": false,
       "sourceIds": [
         "22"
@@ -1045,6 +1074,35 @@
       "reviewed": false,
       "sourceIds": [
         "31"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-bc63b1a73ced97b0b0",
+      "date": "2026-12-17",
+      "title": "ORLEN - Najnowsze wiadomości – strona 124",
+      "title_pl": "ORLEN - Najnowsze wiadomości – strona 124",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lUWxGcUpzc29ZeDBqS3Z6dXFLTW4tRXJDUWJvbHE3V0FyNks4X0VVRnVZV1llcG5RZnZpRDg1ekh0c3BKUVB6MlpLNE5ZNEpyUWs3aktJT0t5Z2xuQlpING53?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -2079,7 +2137,7 @@
       "summary": "Polish original headline; English translation is not available.",
       "links": [
         {
-          "label": "WNP.PL — Google News discovery",
+          "label": "wnp.pl — Google News discovery",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWFg1YXVJb3VZVE5FcVFwcHNLc3RRS0pRRXdrXzBoNWxmSXlQRWlGRTFoS3JQMUZhZzZkTDU5ZFUzTU9uTzdCdnIwSTNQZzNNX2ZZLXhZNGI2Ny1Kckx3TmNHMEVaVV9HTC1YZ1MybXFaeUp5SW0wRkFCLXdxWDZVYXlvVVlsa0oyMjlJbW5xcVNZcXBYcEV0Sm5ycnV5SGZQTXdUSzkyOVZkMkNvbWM0?oc=5",
           "type": "press"
         }
@@ -2087,7 +2145,7 @@
       "cos": [
         "ALL"
       ],
-      "publisher": "WNP.PL",
+      "publisher": "wnp.pl",
       "publisherUrl": "https://www.wnp.pl",
       "region": "Unspecified / Poland-focused source",
       "reviewed": false,
@@ -2152,6 +2210,35 @@
       "reviewed": false,
       "sourceIds": [
         "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-74a32507b3c10325c2",
+      "date": "2026-12-17",
+      "title": "Kolejny cyberatak? Po Orlenie inny polski gigant informuje o incydencie",
+      "title_pl": "Kolejny cyberatak? Po Orlenie inny polski gigant informuje o incydencie",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUk9RSmZHZE1hOUJQZnhySE90REFTTENhN1I3QVNRa2NFOUt4Y19lZXpkN0xSWHlaang4cllqb2dHZ0ZXM25nY1dOT0paNG5aQWZ0Wi15TVJsOXF3WmdsdW5GNUZVRnNQRVYycGVOaGhNUFF2UGwyVE5MdGVyQlJZQlBNUlJsWWxCX3dwVWpfTGo4UWY2TzdzUE43eDNGdDZMT1RuczZHeFVGTnVYZ09FekhudGtCZEE?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -2419,6 +2506,35 @@
       "evidenceLevel": "official_metadata"
     },
     {
+      "id": "src-62b6f52c43da9c91ca",
+      "date": "2026-12-17",
+      "title": "Wystartowała nowa odsłona kampanii wizerunkowej Grupy Energa",
+      "title_pl": "Wystartowała nowa odsłona kampanii wizerunkowej Grupy Energa",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTnNmWm92RmhyX0ZpaG5ZdWwwdmJpQjhDS0F3N0lfS2xpR0lRRzVfX0ozZU1SaVp3VUdtZTNsMlZycmhuNjlXOENMWEI5TkU2c1RVN0lkZDRBdWlJT1pkcUNiOFBqem95NjdkUU0zWVgyODc1U0VzSGluTm01cHlXYU5HMlZpOWFKV3M5TEhUY1VhRXpkM1E1RWxvN0FnM2ZrZ0V6TUhzcGlGYlFVN1gxMkd3a01wZEFR?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ENERGA"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://www.cire.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-6222f1eebf6109fb6c",
       "date": "2026-12-17",
       "title": "Gaz jako stabilizator transformacji. Prezes PSG o strategii na najbliższe lata",
@@ -2681,6 +2797,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-4a7c731d4c29b0a698",
+      "date": "2026-12-17",
+      "title": "W wyniku cyberataku na Orlen zamknięte stacje paliw na Litwie i Słowacji, kłopoty z płatnościami w Polsce",
+      "title_pl": "W wyniku cyberataku na Orlen zamknięte stacje paliw na Litwie i Słowacji, kłopoty z płatnościami w Polsce",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN2hGbmE5UFBpZTBBM2NTSFRYNEk0d01nTVo4NkRlU3lOTUpKX3N5cWRJaDVBUEtxMXI1NTZNcGNONW1LTmx5WjZvZk4weGpvYmFJNTNnOUlJWG15ajM5SENxWEhPZEo1YU8zM29zbXpCMnNSZHZsLVJJUzh2b2xYTnM2Mm1tV0JxZnFIZUVFeGhPZnRHVWJkTXpiOE5mazFfNENFa0I0c3pDUGs2Umk3N3U5Rm9nM1NqVVVtTFE4QkNpdTZNZUNYMWpCR1J0ckVqMHRIaDJHVFZWZkpsc0p2VVBvXzk?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-49d62401adfe33c6df",
       "date": "2026-12-17",
       "title": "Tauron Polska Energia S.A.",
@@ -2826,6 +2971,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-3c005d198b56f41f9f",
+      "date": "2026-12-17",
+      "title": "Polenergia i Żabka mają kontrakt dotyczący różnicy w cenie energii elektrycznej (opis)",
+      "title_pl": "Polenergia i Żabka mają kontrakt dotyczący różnicy w cenie energii elektrycznej (opis)",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRHNoMV8tdWJMUVhWNXYyVjZJc0VqVUh6dTlBM28xSFhBUzFWY0NlVmZSeTlBLS1ZZkxJTk42bTdOUlFHRHM1MlZfZ0VpSUswR3hsWHh1cGZWZXh6MGtPZXkycFlwalZERTFrN3BaYlRiVE5UaUFabUVPazNZWVFWQ0U1NDlrZ0hEYlgzYmJjcFZhMXhNTTQ4cERyNE1QR0ZZOWYtNnR4WktvcjJMbEV2dVZNanZna2RXbWcxQw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "POLENERGIA"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-38ec1653b56902f69c",
       "date": "2026-12-17",
       "title": "Senacki projekt ustawy o zmianie ustawy o zużytym sprzęcie elektrycznym i elektronicznym.",
@@ -2853,6 +3027,35 @@
       ],
       "discoveryMethod": "prints",
       "evidenceLevel": "official_metadata"
+    },
+    {
+      "id": "src-3412894de3b2545b40",
+      "date": "2026-12-17",
+      "title": "Rafinerie i zakłady energetyczne Orlenu pracują dzięki działaniom po cyberataku; służby państwa wspierają spółkę",
+      "title_pl": "Rafinerie i zakłady energetyczne Orlenu pracują dzięki działaniom po cyberataku; służby państwa wspierają spółkę",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaFBKTzFSTklrdUktck1NU1JNbW1ESFVTdU9GbFE3aW5rOVRnYnEwbVo4LVZDMWJyckpHN3dCRUdKSXQ1LUtEWXdMWmZ5MjJtUkRBVUtYZHBJRWFoM3VYdm1qOTFROG90UHo2c0o5bWRweXdrRmdzM3lNUmhxcFpIcDVCWjNlMEJNblUxN1U1eEpJN1c4aG1hRVZ3MU9QQ0Iyd2d0TDJ2TmJaenpDS2ptQVJjbkoyZWQ0RWc?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
     },
     {
       "id": "src-333301cbad0a2cdf05",
@@ -3900,6 +4103,35 @@
       "reviewed": false,
       "sourceIds": [
         "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-e1d6a574d51ec6d5d9",
+      "date": "2026-12-16",
+      "title": "Sprzedam projekt farmy PV o mocy 1,2 MW, Małopolskie",
+      "title_pl": "Sprzedam projekt farmy PV o mocy 1,2 MW, Małopolskie",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT0FmaXMzbms5SzRZY3JoOTY0OE9leDlfWmtRb05NbHJCXzlZTjllVnp1WG9YcHZFbklNN2RyODJyNWY0N0ZKMHRaZmpnZ2VfSUZYNHhvOUVhMzE5aXUzS2p4Q2FlNTRwQ1hMT2tRT2E3QXVCNnpLNERxeHdvakQwaGdLUW8wNjI4dVpJQkN1bEJfMXJ0UFBDUTBBUHRyNVgtNFFtRVVvem5IS3c?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
