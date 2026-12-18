@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-18T20:28:39+00:00",
+  "updated": "2026-12-18T23:52:05+00:00",
   "signals": [
+    {
+      "id": "src-f9c769c8a7c9605203",
+      "date": "2026-12-18",
+      "title": "Firmówka PGE Dsytrybucja S.A. - Centrala",
+      "title_pl": "Firmówka PGE Dsytrybucja S.A. - Centrala",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "PGE Dystrybucja — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcVlxSF9pbTNsOG4tWXA3NTlMV295LVlkN09oT01JQ3BzdXF0LVEySXpXTF8yYTFQQWtVeW5iZ3NJS3VmbGVIVWJRUlhDSW1NMDFYZDgxbldTMTRqeFFkLUtaak9EUVppdTdtR0JJb3ZQMkZTN29lUC1aZHpHVW00SEVlUG1rQ3FUY0ZCY0dpLTA0ZEpqb1ZwT0swemtCcU9uMkpVZ2YyNWROVW1ERkVUU3lCQmV6TUtERzRDNWU3allZdVRtZ2ZEREhTa0ZxbU1uZEdIQWtBRWVwcHBCMkwwUzlmcWVTWGc0aHBhZVdqTDV4STM5bFZSXzNLWQ?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "PGE Dystrybucja",
+      "publisherUrl": "https://pgedystrybucja.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "16"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
     {
       "id": "src-f713300f94e5001235",
       "date": "2026-12-18",
@@ -230,6 +259,35 @@
       "reviewed": false,
       "sourceIds": [
         "50"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-e5cd2f8434335cac4e",
+      "date": "2026-12-18",
+      "title": "Zapis spotkania informacyjnego dotyczącego kształtowania parametrów pracy sieci przez magazyny energii elektrycznej - Aktualności",
+      "title_pl": "Zapis spotkania informacyjnego dotyczącego kształtowania parametrów pracy sieci przez magazyny energii elektrycznej - Aktualności",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Polskie Sieci Elektroenergetyczne S.A. — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPWE9FUGcybVg5UjhtWTFCcFpoU21qZWNFR2Yyd21SOHJHSlRDN0ZvQnViSEVnQ0dWT0lfM3g4TWpGSDlIRkZ2OHdxdFBsd2t5MkpoZGNJLVRiRWpMcHNjRlBKSjdDeUVya0dBdXlkRmZUbXFMSHZLNm4tWEw0YjBtZGVFcmsta3B5dDVhY2VGYmJablhOa1BQdWtLUmR3Nmgtd3haclFLOExubmVtLUlqaDVHNDNJQzk4YXZybGlseG15NWItNVJTOHkwVUtlTFcxWkFyeVpRX0NmU1hUTFZyOHRscHQxMGxVQ2FfZ2lEa3lnX1RtdGxOdFdkUjlSRURHWklOaXg1X25jX2p5eW5tbHoxVDNaZDdybE51QlFUZFJJWFEzSDNocWlYb0Z6M0JFdHl1MjJ2RS1IOVBRT3NlbFpR?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Polskie Sieci Elektroenergetyczne S.A.",
+      "publisherUrl": "https://www.pse.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "14"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -494,6 +552,35 @@
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-d74fc8b775e4b60f10",
+      "date": "2026-12-18",
+      "title": "Wykonanie placu wraz z konstrukcją wsporczą pod instalację fotowoltaiczną",
+      "title_pl": "Wykonanie placu wraz z konstrukcją wsporczą pod instalację fotowoltaiczną",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Zespół Szkół im. ks. Józefa Tischnera w Dobczycach",
+      "links": [
+        {
+          "label": "e-Zamówienia / BZP — source",
+          "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5d52-881e-00f7-2a2b-3b0001daa24c",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "e-Zamówienia / BZP",
+      "publisherUrl": "https://ezamowienia.gov.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "45"
+      ],
+      "discoveryMethod": "bzp",
+      "evidenceLevel": "official_metadata"
     },
     {
       "id": "src-d70d472f6c29ec43b2",
@@ -1461,6 +1548,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-8b05a0a1a844a4cf81",
+      "date": "2026-12-18",
+      "title": "1,3MB - PSE",
+      "title_pl": "1,3MB - PSE",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Polskie Sieci Elektroenergetyczne S.A. — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxOVXllN2FpSDNMU2FLaF9TdDhyVXd1OTZwYlRtaklra2JpUzU2N0ROd3Ywb21GbkgyNmV6TjNGSDBDUFhtU0VJQi1BZ1R6SWZPV21RY0Q1cGNuODdYVUlOZ19aLWpMVks4WTdHWGZ3MEd2b001NVpJdi10ckhuRHBZb1BleS02M2tfaUgyV1FXUFk0cVhfTW1ZRDFkay1lV3pSN25zY0FQZ19EdGpnYXcxTl82YXRneW8ySmxLaVRTQWVzb05HTVNtZXpZVHhQNkFONFNybk9CUlIyZ0Q5WlV5Ym5IRzIxd25PbHVCbHlOQTBtbVNxT2otcl93VXpDWnVvdFFkaW5jX2cwYjVpMjZCM1Q0MGpNaXFmQjFuNjdZakVKcTAxNHh0MzV2NzNndXctazF5SzZ6YmFuZlU0eGdqQVJXcnIwVzI4TzZlc1liQ1NNMnh3dTlDRHdlUnV3WlVFWXZqWGpiWFBTX1haVzBWbWM1YmRITFdIYWtaRTZXQnJWaUxsT3NmY0w4VmNiY1JwTFVrU2tqVjl2TGlJR3JQVll4bnNhdWR0R1Voa2w0dkI3TGZXODV1R2pJalZoaTVWRTdmWGF3eTBMaFozVWhTUVM3SVk0LVRQU2U4aEVSTE5lRWNTOXVWeTJIZlVmTklPcUhKckprVXFFaU9LOEVkdXlkYjAxUVRKN1JXWlRwUFZ3a0IwWnFKQmpsaXh6UFBkb09YNjVTXzEtenpXUUhodjU4VGlMdzNmV3F5Z2pEeGw0ajZubkE4SmxZZGF1cWM2X2pKLWk1VUdvbXdrX3JIZjh0dlQ3Qld5SHhv?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Polskie Sieci Elektroenergetyczne S.A.",
+      "publisherUrl": "https://www.pse.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "14"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-87bcd549b368ee0254",
       "date": "2026-12-18",
       "title": "Blok z lat 70., stare grzejniki i nowe pompy ciepła. Po roku 42 proc. oszczędności",
@@ -1814,6 +1930,35 @@
       "evidenceLevel": "official_metadata"
     },
     {
+      "id": "src-7268f482a189c0cd24",
+      "date": "2026-12-18",
+      "title": "Komunikat: Zgłoszenie ZUSEB do PSE w trybie awaryjnym",
+      "title_pl": "Komunikat: Zgłoszenie ZUSEB do PSE w trybie awaryjnym",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "TGE - Strona główna — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPamFzajlrRk16R1d2Mi0tQUtCZnc4SG1odjZBZXpMWHpneXo5eEhzUjVmb25rNjd1elJPQ0NXR3dldU9KVE4xOE5QRUFNckFXMHJRQVZVdlF6a2NiZlBfTjhIdW4tUkk0VHdSQllvVFd1Wm95NTdhdjNUQmh6Z0VDWExvQTh5Vm9NbFFFQVU1TW1EWkJIZkRXTTJGS3FJM1JRWUtkRGdn?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "TGE - Strona główna",
+      "publisherUrl": "https://tge.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "15"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-7060e26c4dc301f0ec",
       "date": "2026-12-18",
       "title": "Śmigłowce i drony ochronią polską sieć energetyczną. PSE zrealizuje plan do 2033 roku",
@@ -2012,6 +2157,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-5f456834ea40c40427",
+      "date": "2026-12-18",
+      "title": "Re: watek z pge, jak to black niby dni myli :))))",
+      "title_pl": "Re: watek z pge, jak to black niby dni myli :))))",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObHRaTDF4YWM0R01WQ3Y0LUFDcjh5U1JObjJqOU9jcGVORXRrMWNuSU8xUnJJTDlvZ2p3cDQxUkZhVG1UdkV1MVlQVE9MNGttUXNxcF9BczRsRENPQTJTazdXNW1hMkltN3Y5MFZTemN4ak41dmkyUlVtN0p6ck5QSmJwZFVjYUlEd2pWQVJXLVlqSHhD?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -2336,6 +2510,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-42550d7fc73682d00c",
+      "date": "2026-12-18",
+      "title": "Tauron zabezpiecza sieci energetyczne. BGK zapewni milionowe finansowanie",
+      "title_pl": "Tauron zabezpiecza sieci energetyczne. BGK zapewni milionowe finansowanie",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTnhyZXRmcTVnTUhraTZZM1ZmSG85enlZS2VWY0RuWUdNakZQcVRFeDdlQXhxS2xTOFNQVUJVOHowOVVKcXRwWE1zeXB3YzN2cWQ3MGZXV3psWllCbnB6SHhPbjhnZTh1RWFuQUJlNnp4WUNvWm1ZYWpNOFRzV1dyYTZLOGlGQ1dlMWhNUDBoMGN2LVdGbm8zRjl4REJFcmh2YkozSzRNSzlHVThYYTNKV1hLY09ZZzltdlNhekVQbno0bndN?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "TAURON"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-3dffe79ca70525550b",
       "date": "2026-12-18",
       "title": "Sejm za poprawkami Senatu do ustawy o osłonach dla pracowników energetyki",
@@ -2506,6 +2709,35 @@
       "reviewed": false,
       "sourceIds": [
         "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-357b3234a3c6fac501",
+      "date": "2026-12-18",
+      "title": "Zmiana partnera strategicznego w projekcie morskiej farmy wiatrowej Baltica 3",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "gkpge.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV0JiSGlpckQ4OXl5bXFDUGpDS0Q4UUlBUzNXX3VROGVvYXhRUDRId3Joeng0UDB4UEhKQVladXpUM1pkY3hjYXpsOVdnRzVYblBYX3FkODNTM19MeWZiTnJCRFc5bV82NWdEcU1fSDBBU1Rxb0ZTaGVWbnZaSXJTdXZpYTVhd1dJX0FTbVBEYzRocXFiNEk2b295djAxTnBNNzNaQ1h5LUZVVkJoVGhXLVNmWDFwMFBPbWgta2hlNEJib0pHVFdFdQ?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "gkpge.pl",
+      "publisherUrl": "https://www.gkpge.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "50"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -6902,6 +7134,35 @@
       "reviewed": false,
       "sourceIds": [
         "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-2004517e6b02f0f7bc",
+      "date": "2026-12-17",
+      "title": "Zagranica pomoże wybudować polską farmę wiatrową na Bałtyku. Krajowy gigant ogłasza strategiczne partnerstwo",
+      "title_pl": "Zagranica pomoże wybudować polską farmę wiatrową na Bałtyku. Krajowy gigant ogłasza strategiczne partnerstwo",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY2gwd3ItVTFCZ25vR2pYMXh1dlBabldhalRybnJSQlNmeWt5YzE2SFB5YWoySVdCczUxWmtocGlTZi1rcWlsR2hZdG15M0xJdzluQ0dqREY2Ymw0dkhvTlhGbUhhU01oVklwYjFtd291ZmV3TXc0d2pFdjdnQzNBY0IwVk9LU0RqcC1YaEVjMms5bmZPWmstaS1wTE1rOW5hWmdUdnpnMEZMX1NnYnRWVzIyQl8zZjlLaDhETEtWTWlEMFI1?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
