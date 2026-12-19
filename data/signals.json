@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:45:57+00:00",
+  "updated": "2026-12-19T22:57:22+00:00",
   "signals": [
     {
       "id": "src-ff94847ec29b87dbf4",
@@ -171,6 +171,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-d0804f41720657e2f8",
+      "date": "2026-12-19",
+      "title": "ODNAWIALNE ŹRÓDŁA ENERGII - Najnowsze wiadomości – strona 13",
+      "title_pl": "ODNAWIALNE ŹRÓDŁA ENERGII - Najnowsze wiadomości – strona 13",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55VVhwc1Z5aHo5ZkxPX0tnbFozM0pZbUNYNFZGRHVrb19PaUFyU2VfQXh3YnQzT1B3Mzd5ZDZiR3d1TmR2VElmeGZYNUl0T2phaFNiejlXMEkxeFNYdjZtMlBFd1ZQLWV1S2ZWNkVfdGZnQzM5UkoxT3c5bw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -614,6 +643,36 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-2c958473d5c178ec0c",
+      "date": "2026-12-19",
+      "title": "Standerski: cyberataki na Orlen i Tauron nie były ze sobą powiązane; sprawcy mieli różne cele",
+      "title_pl": "Standerski: cyberataki na Orlen i Tauron nie były ze sobą powiązane; sprawcy mieli różne cele",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVFJhTlF5VXFYdFRIeUhMVXc2bTBWTndjeDRBQkdrRGprNFpoLXhBcTFfbl9fYU83NDg2NlJmRzFNOWdaRnBuc2VhdUJiVlFmamk4MVZlVENyT1FSV3ZVaDl3VV9TLTJObGxiaG1WYm5qLW9MZk0tUFpPZE1vXzBqX19CMnJUWXJSeE84cjRSaFBHUy1aVVlZYWNSdlZKR3dtVTlhN0MzM0U4X3d1cERONVpEN0lIRi1fZmJicjhucFprT0toME9aSg?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN",
+        "TAURON"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-27cbd6a8245cf054a4",
       "date": "2026-12-19",
       "title": "gaz zi - artykuły",
@@ -755,6 +814,35 @@
       "reviewed": false,
       "sourceIds": [
         "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-0ccaf141ade221c512",
+      "date": "2026-12-19",
+      "title": "Archiwa morska energetyka wiatrowa - Strona 12 z 13",
+      "title_pl": "Archiwa morska energetyka wiatrowa - Strona 12 z 13",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSN1dVblpkblVpYnRLT3Y0Xzl3REdHNEN0WmpjdmZtNDZBQUhJVVB6emdDTFRUUUZzaUtSeW5mT2w5NDRyVFlGTDJSMkw1b0h6a0E5bVU5Y0ZocTFCTWNYczctYjFrSkFmbHoyNEF2eG5FeUF2d3R3?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -3943,11 +4031,11 @@
       "lang": "en",
       "translated": false,
       "translationStatus": "not_required",
-      "summary": "Orlen believes Russian hackers are behind the incident.",
+      "summary": "Indexed headline; open the publisher article for full details.",
       "links": [
         {
-          "label": "Notes From Poland — source",
-          "url": "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/",
+          "label": "Notes From Poland — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQamVlQUFLUUhLZmhGcWZxajFmUllDbWpXV1k2ZVhRWVVnbDRTMkFnMWh6aVpIN0RzU0lNQ3lwbEpjV3JFUlFRWHJjcmZOQVR5VHZ4aVFXZk9IdDRyTjVtRkdIOF9UZGxRbTlxRDBRczB4N0N6UEJndm55aGJZMHFpQmFwR0lQRDZFbWx3NUJJN0xBTHBaVi12TllJUUxQTFFWYTJNaA?oc=5",
           "type": "press"
         }
       ],
@@ -3962,8 +4050,8 @@
       "sourceIds": [
         "30"
       ],
-      "discoveryMethod": "rss",
-      "evidenceLevel": "publisher_feed"
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
     },
     {
       "id": "src-2f1525daf6884c33b7",
@@ -5136,26 +5224,26 @@
       "lang": "en",
       "translated": false,
       "translationStatus": "not_required",
-      "summary": "BESS offtake deals have been announced between Flower and Uniper in Germany, ZE Energy and GazelEnergie in France, and R.Power and Statkraft in Poland, all-in-all covering over 400MW of capacity.",
+      "summary": "Indexed headline; open the publisher article for full details.",
       "links": [
         {
-          "label": "Energy-Storage.news — source",
-          "url": "https://www.energy-storage.news/flower-r-power-and-ze-energy-secure-offtake-for-400mw-of-bess-in-germany-poland-and-france/",
+          "label": "Energy-Storage.News — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUklxM0VQdi1GaDl3YUpWM2xQX256ZHdldUhfWThJZXJCZTVuQllWY2JQVlZMNjBEMVplTzRkM1JKTHB6QzBveDFEYXZiN3NXRFpLTnlxaTM0ZlpTRnNtLWtZTl9GY3d5czFIZjhnT0luUVZLU0x0clpfdFI3bWdRRmwtYTJtV1ZGc010bURVZlJlcjZxQld4cUpmN3FsZi15NUNpaE05OWxtWFQ5WkhkWmhqbk9BSjVqbGZWN2sxRmM?oc=5",
           "type": "press"
         }
       ],
       "cos": [
         "ALL"
       ],
-      "publisher": "Energy-Storage.news",
+      "publisher": "Energy-Storage.News",
       "publisherUrl": "https://www.energy-storage.news",
       "region": "National",
       "reviewed": false,
       "sourceIds": [
         "38"
       ],
-      "discoveryMethod": "rss",
-      "evidenceLevel": "publisher_feed"
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
     },
     {
       "id": "src-ea7188a71f7a9f4391",
