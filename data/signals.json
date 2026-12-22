@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T14:55:47+00:00",
+  "updated": "2026-12-22T20:48:22+00:00",
   "signals": [
     {
       "id": "src-fdd1048cd6207db3b2",
@@ -26,6 +26,35 @@
       "reviewed": false,
       "sourceIds": [
         "19"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-fd82ed7f55ec8346cc",
+      "date": "2026-12-22",
+      "title": "Kupimy projekt magazynu energii BESS – min. 5 MW – RTB lub bardziej zaawansowany",
+      "title_pl": "Kupimy projekt magazynu energii BESS – min. 5 MW – RTB lub bardziej zaawansowany",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SVXZrNWNhd0UzVE13MGtzQjdSRk9OQzdFLUFhSlI2YVNGZEc2YmpWZkRkTXRWTlZEM1ppMHlXb29LZDB4ZENocHBLbWwzcTZfbllpLXF2Y08zSHB0Q0pvcjBWTTJRSG8?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -89,6 +118,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-ecbb4d6887e511a2aa",
+      "date": "2026-12-22",
+      "title": "Energa S A (0QX7.L) | Stock Price & Latest News",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "Reuters — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MMk5rSXRPaTIzTjM4WkpWNHZDVXRnTlo0LUNDNGpxRXJqZWZfYktXMzk0WHpHcDBVYlRfX1hqMXVPQWQza0lJR05hVzV5WlVmTnVhZTdXM2xkS3ZZaWZwT2lWUXpQM0dKUjhIX3J3?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ENERGA"
+      ],
+      "publisher": "Reuters",
+      "publisherUrl": "https://www.reuters.com",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "31"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-e91528467b6d5286b9",
       "date": "2026-12-22",
       "title": "Baltica 2: all four offshore substations installed in the Polish Baltic Sea",
@@ -147,6 +205,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-e85282e8b9e3657a33",
+      "date": "2026-12-22",
+      "title": "POLENERGIA: POWOŁANIE CZŁONKA RADY NADZORCZEJ",
+      "title_pl": "POLENERGIA: POWOŁANIE CZŁONKA RADY NADZORCZEJ",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNVM3RFBPbjFYVm8zMkdqaExsSFdpaDdBZFVneU1HTmZYakZHbnFwTWhsN3ZxSXdIdmpMdDZZNFF2WnBUaGRaOUotRmd4aTE3ZThLd1VjRjZ2SHg2NTNhVmpsX1pUTzRSbHgtMG9rNmlqaklYYzZCakoyem9VXy1oTFF2YXljc0ZMWm1jYThqV2dkQQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "POLENERGIA"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-e53b3fc67453482b9d",
       "date": "2026-12-22",
       "title": "Minister Energii: w środę litr benzyny 95 ma kosztować nie więcej niż 5,92 zł, benzyny 98 - 6,55 zł, a diesla - 6,91 zł. (PAP)",
@@ -157,7 +244,7 @@
       "summary": "Polish original headline; English translation is not available.",
       "links": [
         {
-          "label": "WNP.PL — Google News discovery",
+          "label": "wnp.pl — Google News discovery",
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbDNDODI4azFZbHE3LUxMN3p3WnpyYzdaaTdsdTVZQWFhQWU4ajRVZmZfOUlRdDByR1ZIVUt2VGx3VHUzellWMi1PUHJfRm9JcVhOXzZkZ0dIUS14Z1g5VXF0cmlEbUR1VGY1ajQ2aFBhTXRZN240UmJLdHpJYjV0NVdLNWpkakZGWGttSG1WV1BVVVllNFlLb182UG9UbnlPVjAzVHhVX3VYeUo0V1JNY3N5WU85QUJRd2V1U1hta2hRbl9UemhVUlc5TzR1YzMzNWczM2pwc0VLT3NreW1sOXZzVjA5a193UHc?oc=5",
           "type": "press"
         }
@@ -165,12 +252,41 @@
       "cos": [
         "ALL"
       ],
-      "publisher": "WNP.PL",
+      "publisher": "wnp.pl",
       "publisherUrl": "https://www.wnp.pl",
       "region": "Unspecified / Poland-focused source",
       "reviewed": false,
       "sourceIds": [
         "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-e0895c31f3336b160e",
+      "date": "2026-12-22",
+      "title": "Szukam wspólnika/ inwestora do projektów PV + BESS dla projektów 4 x up100 MW",
+      "title_pl": "Szukam wspólnika/ inwestora do projektów PV + BESS dla projektów 4 x up100 MW",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ2RabTFSOE5zQ0p1OUFJRjh2b1ZNUVdveTZvdjY2WndVUW1OTm85Z2Fvc2xFazVhVVBHNmphTGJiM1dTdkhLU3cwdFY0a2o0dWhsT1E2dDQyZV9FMHMzNE8zcXB2c0w5bnZKNjZyWm94TFRaMk9OZE5YWEhPcnc1eHphaGhnWE51VWZrSUdpX3psN3hfMXpfMlhtb1NwU3YxaUFKZ1VaV2taM0xmb3hpeGJlSTdlYmdlY0ZzelRraEZxYk56ZWlzUA?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -200,6 +316,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-ddb7f278830128bc29",
+      "date": "2026-12-22",
+      "title": "Stanowisko ORLEN S.A. w sprawie zmian w Prawie energetycznym (UC174)",
+      "title_pl": "Stanowisko ORLEN S.A. w sprawie zmian w Prawie energetycznym (UC174)",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "ORLEN — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM2wzMmNYV05sODJCVklzcGNFazJkUlF4ZE91X0NKTUJOMnd1ZlJEMVJ0VEpyVnB6b0ZBRFM0Skh2VVVsRVpRTkJNZmZpTTFMSGE0LWNXS0lrbGlIOHpyUVhBYWZadko1YXQ3TzU0bG9ocVpUNnhzUE15ZlFDdGstMmRJS095ZUJ1SUtXTXhmbXVtVFR2YWRORFVVbk9oNGxxdTFsWU9sb2ZPNUx5dXlpTk1lYmdlTUlnSmNWSA?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "ORLEN",
+      "publisherUrl": "https://www.orlen.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "53"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -258,6 +403,35 @@
       "reviewed": false,
       "sourceIds": [
         "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-d9a7197aaa787a81aa",
+      "date": "2026-12-22",
+      "title": "Strategiczne partnerstwa napędzają rozwój morskiej energetyki wiatrowej",
+      "title_pl": "Strategiczne partnerstwa napędzają rozwój morskiej energetyki wiatrowej",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Rzeczpospolita — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSzlNckR5QlduMHlVeWZHRE9UeGhBNXpqZjJiZ2FjNm9LSG9COGQ5Rzc3NFRRaFV4QVViVk9WTWZsdVRpSkl4WDNtVnJmbXlKUmlEV19EelBSM2JscFlJZ2JKZG1kWHJWMExKQVFnbU5wdXZMd1JnZTQ2QkhLMjJVajBHcDlyLVp3aG1rNGhDdjZEaElTbEpXdDJkdk9FS3dZZzFacEdkWEd2UTlIc3g5RTloYi1sWGd6dFE?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Rzeczpospolita",
+      "publisherUrl": "https://energia.rp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "24"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -350,6 +524,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-cd0d1880e95e5e9ea5",
+      "date": "2026-12-22",
+      "title": "Sprzedam farmę fotowoltaiczną o mocy 0,9 MW. Farma już działa – Łuków",
+      "title_pl": "Sprzedam farmę fotowoltaiczną o mocy 0,9 MW. Farma już działa – Łuków",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zVzF0VUU1SGFqcE5QYVp4Ti1hUHNwRDBfczdtOEtVNGJDaXcxMFZjSmh2aDMtZzAzLUU0emN3N1J2YjJpTmNXOXFNUmZMWXBTdVJSdGowaFBhSG9TcUlWa29BZ0xpT0E?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-cc204ead0e139c574d",
       "date": "2026-12-22",
       "title": "Orlen podpisał z Pocztą Polską warunkową umowę sprzedaży 100 proc. udziałów spółki Orlen Paczka 1,2 mld zł. (PAP)",
@@ -360,7 +563,7 @@
       "summary": "Polish original headline; English translation is not available.",
       "links": [
         {
-          "label": "WNP.PL — Google News discovery",
+          "label": "wnp.pl — Google News discovery",
           "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdzBidG92VE85WEQ3T01KTmc2Y3o3NWFTWTRkb1hpdndiOG56MjZvekxZVHc5YjVLbVhsQzlTcUFPcDY4YUltMGdEQnJ3eVkzM1R4SXNodW4yekdBNXF2YWhWYmJlV2FETlNrUm1LZzRLQU54T1pJWnFrTExyaXk4MllCWEQteTZSeHVueG5kNEV1bUJGTHhxTGNRVGc5X0swRWM2Z1Y5YVF6MmZjWE1ldlhWcmFDckVJR1VQRDc1cnZxVHVQOXFscnBmdk9SOGFWR2ducEFmQU5ad3RZTExvRA?oc=5",
           "type": "press"
         }
@@ -368,7 +571,7 @@
       "cos": [
         "ORLEN"
       ],
-      "publisher": "WNP.PL",
+      "publisher": "wnp.pl",
       "publisherUrl": "https://www.wnp.pl",
       "region": "National",
       "reviewed": false,
@@ -553,6 +756,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-b190954ee9878275ab",
+      "date": "2026-12-22",
+      "title": "Kupimy lub przedstawimy inwestorom: projekty PV i BESS 1–100 MW, etap zaawansowany lub RTB",
+      "title_pl": "Kupimy lub przedstawimy inwestorom: projekty PV i BESS 1–100 MW, etap zaawansowany lub RTB",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbnp1VmxOdlBEbDBaSHpqaFlfSklMdzk0RTBTXzV2QTY0d0xrTlNNX19qRGI0a2hmTXNvdTMzLVFiekhUdnU1eGJHRC14UExVV1QxRnRYTU92VldtMU54aGU2dFZxNjRwZm9JOVFad1MyMWZxbzQydmlDY191amZfSWpwRG96bGRFRUV6SVN1V19vN2hIRy1zaXFPS1JEeUNmM1pLQmNlLU1ROTV1Sjd3amlaMnNQWkxHVkdfOHNDbFprWVZrSFk1SVdoV0xRSl80dXJaOVpiZm9TUQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-afdfe06184a65884a6",
       "date": "2026-12-22",
       "title": "Conditional sales agreement of ORLEN Paczka",
@@ -698,6 +930,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-9ded495e8b5501f381",
+      "date": "2026-12-22",
+      "title": "Stopy bez zmian, ale w tle dwa skrajne scenariusze. Nowa prognoza ekonomistów",
+      "title_pl": "Stopy bez zmian, ale w tle dwa skrajne scenariusze. Nowa prognoza ekonomistów",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Inflacja CPI w Polsce w kolejnych kwartałach powinna pozostać poniżej górnego pasma odchyleń od celu NBP, przy założeniu kontynuacji działań osłonowych w obszarze cen energii i paliw - oceniają ekonomiści Banku Gospodarstwa Krajowego.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/stopy-bez-zmian-ale-w-tle-dwa-skrajne-scenariusze-nowa-prognoza-ekonomistow-9243429.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
       "id": "src-9cce1321ffde655650",
       "date": "2026-12-22",
       "title": "Odporność energetyczna miasta a sytuacje kryzysowe – głos spółki ORLEN Termika na XXI Forum Operatorów Systemów i Odbiorców Energii i Paliw",
@@ -737,7 +998,7 @@
       "summary": "Polish original headline; English translation is not available.",
       "links": [
         {
-          "label": "WNP.PL — Google News discovery",
+          "label": "wnp.pl — Google News discovery",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZlBpNmxNZ3ppY0lSUXF1akZLWmt0Smw1WlN3dmd5WDA1V2tRcnpPWWNQWHA1X20wS2FBeTd2TC1NODQ3cG5XelY0di1SZFJRb0E2RVVQREhCajhEV3JOODk3bGRDSjRFeUJLUTRkZDQ3QjFxeTQweHBtX0o1c1ItVnJ6eW1hLV9MZnVUSTZzWnBCaEhxZnFmM0FEdThpOTNfRTM0Tm85MS1XbVlaVGNF?oc=5",
           "type": "press"
         }
@@ -745,7 +1006,7 @@
       "cos": [
         "ALL"
       ],
-      "publisher": "WNP.PL",
+      "publisher": "wnp.pl",
       "publisherUrl": "https://www.wnp.pl",
       "region": "Unspecified / Poland-focused source",
       "reviewed": false,
@@ -754,6 +1015,64 @@
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-97e5d7ec3acf62f632",
+      "date": "2026-12-22",
+      "title": "Cyberatak wciąż ciąży Orlenowi. \"Nie osiągnął jeszcze 100 proc. sprawności\"",
+      "title_pl": "Cyberatak wciąż ciąży Orlenowi. \"Nie osiągnął jeszcze 100 proc. sprawności\"",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Orlen powraca do normalnego funkcjonowania po ataku cybernetycznym, ale nie osiągnął jeszcze 100 proc. sprawności - poinformował we wtorek prezes koncernu paliwowego Ireneusz Fąfara. Dodał, że firma wprowadziła środki zaradcze, które mają zmniejszyć ryzyko poniesienia podobnych szkód w przyszłości.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/prezes-orlenu-nie-doszlismy-do-stuprocentowej-sprawnosci-dzialania-po-ataku-cyberataku-9243395.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-97ad39e4d5c0ba7035",
+      "date": "2026-12-22",
+      "title": "Litwa wprowadza 36-proc. podatek od zysków naftowych. Orlen Lietuva największym płatnikiem",
+      "title_pl": "Litwa wprowadza 36-proc. podatek od zysków naftowych. Orlen Lietuva największym płatnikiem",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Litewski Sejm przyjął we wtorek ustawę wprowadzającą w 2027 r. tymczasowy 36-procentowy podatek od nadzwyczajnych zysków przedsiębiorstw zajmujących się wydobyciem i przetwórstwem ropy naftowej. Największym potencjalnym płatnikiem będzie rafineria Orlen Lietuva.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/litwa-wprowadza-36-proc-podatek-od-zyskow-naftowych-orlen-lietuva-9243348.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
     },
     {
       "id": "src-93001bbcd7799e4002",
@@ -783,6 +1102,35 @@
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-92c224c79bca0a8c3b",
+      "date": "2026-12-22",
+      "title": "Ceny gazu w 2027 roku zamrożone. Wiemy, który koncern pokryje różnicę",
+      "title_pl": "Ceny gazu w 2027 roku zamrożone. Wiemy, który koncern pokryje różnicę",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Prezydent Karol Nawrocki podpisał we wtorek ustawę, która zamraża ceny gazu ziemnego w taryfie dla odbiorców chronionych, w tym gospodarstw domowych, na poziomie 197,29 zł/MWh netto w 2027 r., czyli takim jak w 2026 r. Według resortu energii z osłon skorzysta 7,5 mln gospodarstw domowych,…",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/prezydent-podpisal-ustawe-zamrazajaca-ceny-gazu-w-27-min-dla-gospodarstw-domowych-opis-9243442.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
     },
     {
       "id": "src-902e29e6bf17743ae4",
@@ -843,6 +1191,64 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-89ca08b6a16e0e4acd",
+      "date": "2026-12-22",
+      "title": "Więcej energii z wiatru w Grupie Enea. Zakończono przejęcie czterech farm wiatrowych",
+      "title_pl": "Więcej energii z wiatru w Grupie Enea. Zakończono przejęcie czterech farm wiatrowych",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Enea — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZEI0OEFsbTlqMzVJejhOekRmYS1KY29aWDQ4YkdJakhpQXpjMUN6MXVJbzBTYmVlZGxsOURDcnJGZlpKOXhNQjF2dzFtbzFFdVNvOUM2M3B2eFd2Q0c1M1NPUzZrakdtcUdjVFRNOS1tdnRuZWVIemowcnZZcnlzem4zWEgyZi1KeHNFNE5qUGhGTEhnQmZMNm91RXlQc2lpd3F3SUNSM0FnUTZXbUNrbkVrNzJBdw?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ENEA"
+      ],
+      "publisher": "Enea",
+      "publisherUrl": "https://media.enea.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "51"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-87eb977fb5362f95df",
+      "date": "2026-12-22",
+      "title": "Komunikaty ESPI dla PKNORLEN[PKN]",
+      "title_pl": "Komunikaty ESPI dla PKNORLEN[PKN]",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "WNP.PL — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFhfWnVMeTZpU3lsVVZvekdheG9uVWdjZGg3bllSRnJva00wZ1FtWkFaR1czRmpJZFBLR2lmRTZqZ3JWcGVBTVZGbUdsMktJaXM1dWlTYWtrWlVFUmNBaUNCbkQ3Q29BT1FfYzFoZGY4dTFSeUlxcDdFaGpnaDJycmk3RmJwUTl2?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "WNP.PL",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-857f84306867617681",
       "date": "2026-12-22",
       "title": "Bank Pekao pożycza Tauronowi 750 mln zł. Na co pójdą pieniądze do 2035 roku?",
@@ -867,6 +1273,93 @@
       "reviewed": false,
       "sourceIds": [
         "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-83b0b23a8d091af9a4",
+      "date": "2026-12-22",
+      "title": "Komunikaty ESPI dla PGE[PGE]",
+      "title_pl": "Komunikaty ESPI dla PGE[PGE]",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcE80a2Z3UExyV2gxcVhaenpZSThqTFNHb3VoWVAtYUNydjdubkJUN0tCUncybGJMaEtZb0pfaGtlb1FBWkY1OWxTSXV2RFdLQ2lLUFpYZm5oc21yQVU2NGphQlFSdTBtVnl1bXVJVTZSQlh4WFhMQ3ZHQ2U5WjZtb3dXa3l5cHBf?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-8116d6d9e6e70c6815",
+      "date": "2026-12-22",
+      "title": "Budowa nowej energooszczędnej i modernizacja istniejącej infrastruktury oświetleniowej na terenie Gminy Kurów",
+      "title_pl": "Budowa nowej energooszczędnej i modernizacja istniejącej infrastruktury oświetleniowej na terenie Gminy Kurów",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "GMINA KURÓW",
+      "links": [
+        {
+          "label": "e-Zamówienia / BZP — source",
+          "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df6068-f772-d35a-2a2b-3b0001dac5aa",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "e-Zamówienia / BZP",
+      "publisherUrl": "https://ezamowienia.gov.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "45"
+      ],
+      "discoveryMethod": "bzp",
+      "evidenceLevel": "official_metadata"
+    },
+    {
+      "id": "src-7e7b42e31cc8d6bea3",
+      "date": "2026-12-22",
+      "title": "PGE otwiera oferty w przetargu na budowę 22 magazynów energii",
+      "title_pl": "PGE otwiera oferty w przetargu na budowę 22 magazynów energii",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZXhGbVMwc2hET0RZcWczUU1NZEZWT3BOX1l4emgwN1N2MTRGaFFQN09wWVhpOExwTlZXb1lJdFAxOHlDbjBFSzNZd0duUnhxeEZLcVl4SVp3X2hlRW9OUXZLOUxWcGo4V1E2Tnhvek5KZV81UzQ5THZpc21fU0NGWWZycEZsQm9PRGtwT29hT1RWYURuMTdsU2R0VWpPNWlicGk4WVpGRXVlcERGRVBjLVltNk52Y2tJWFE?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://www.cire.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -988,6 +1481,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-6a3c07fc7a942e0dce",
+      "date": "2026-12-22",
+      "title": "POLENERGIA: POWOŁANIE PREZESA ZARZĄDU ORAZ REZYGNACJA CZŁONKA RADY NADZORCZEJ",
+      "title_pl": "POLENERGIA: POWOŁANIE PREZESA ZARZĄDU ORAZ REZYGNACJA CZŁONKA RADY NADZORCZEJ",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVJNVW9RT2FwTk1relhERWRzMElXc1BKQy1QUzVHd3kzU0xGXzVxNF8xXzhVM3ExbF9FQ3dheUJCeGFOb2NkeDY2TXZnX3lSelE0UV80MFIzTTJoNV9acUFNS3FzVUpyRkw5UTR4OGFCOTRiV2xjZkIya1A2V1k4cG1WUmpOQ0tlMU5qYUdQUWNRT0w2NzhYMXJfZ1NfMkFPZGhxV3U4ZmNWNVhOWEJISF9EcDRGaDJ2UUxLTQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "POLENERGIA"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-6a3765f6b76fab84c3",
       "date": "2026-12-22",
       "title": "Ukraina zyska dodatkowe dostawy gazu. Szwajcaria gwarantuje 50 mln franków",
@@ -1070,6 +1592,64 @@
       "reviewed": false,
       "sourceIds": [
         "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-63461f194cc0b42264",
+      "date": "2026-12-22",
+      "title": "Greenvolt Power Poland - artykuły",
+      "title_pl": "Greenvolt Power Poland - artykuły",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3Z2ZIRHFfbWhOTTQyR1FZU3M2S0lxLU5lRG1vbWpua0ljeU5QeG9aVS1oblRjZGd4TzBKeFRUdFBxak5IaGpPRWZIWUlhSGJncUpHZDZzRVFDd1lGRC1JUHRxUUtkN2F6ckpn?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-62b18a052ad2a13a6b",
+      "date": "2026-12-22",
+      "title": "PSE zamawiają dławiki za blisko 130 mln zł dla połączenia Harmony Link z Litwą",
+      "title_pl": "PSE zamawiają dławiki za blisko 130 mln zł dla połączenia Harmony Link z Litwą",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeHdoWVczNERJQk9zb0VCT1VsSFBLVW84MkV0YU9JbXVtbGY1bExFRGc0ZHU1TnpqUDJyTU9sWVRzN2YzSHZDR0dyaEZXWm9VNVBuMlB5VzRhZ3ZXQUwtWGVzRFFjQU1rVEdtYkRjb3hFeDRCMmY4dzlsS2RrNXNURm1jMUIyR1hqanpkLVJSQUlqT1pNVlpUMkNleEpTYzAyZjRmWlZnTFRRa1VidkJQUGxQNFhZQmNfRjdEM0I4elU3a2dIRFhoemVKSlA2cEVL?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://www.cire.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -1249,6 +1829,64 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-4e87eb2871a1de5c96",
+      "date": "2026-12-22",
+      "title": "Nowy szlak przemytu czipów Nvidii do Chin? W Danii eksport skoczył 36-krotnie",
+      "title_pl": "Nowy szlak przemytu czipów Nvidii do Chin? W Danii eksport skoczył 36-krotnie",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Duński eksport elektronicznych komponentów komputerowych do Hongkongu wzrósł w ciągu roku aż 36-krotnie. Według ekspertów to wyraźny sygnał, że Dania jest wykorzystywana jako kanał przerzutowy do omijania amerykańskich restrykcji na sprzedaż zaawansowanych czipów do Chin.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/nowy-szlak-przemytu-czipow-nvidii-do-chin-w-danii-eksport-skoczyl-36-krotnie-9243277.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-49ce054fca91074c5a",
+      "date": "2026-12-22",
+      "title": "Orlen sprzedaje jeden z biznesów, Kombinat ciąży WIG20, a Asbis mWIG40. Przedświąteczny spadek obrotów na GPW",
+      "title_pl": "Orlen sprzedaje jeden z biznesów, Kombinat ciąży WIG20, a Asbis mWIG40. Przedświąteczny spadek obrotów na GPW",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Sesja na GPW upłynęła pod znakiem niskiej aktywności i minimalnych zmian głównych indeksów. Podczas gdy na Wall Street cieniem położyły się nowe restrykcje wobec Chin, w Warszawie uwagę inwestorów przyciągnęły głośna transakcja Orlenu, potężny kontrakt spółki Comp oraz względna siła małych spółek.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/orlen-sprzedaje-jeden-z-biznesow-kombinat-ciazy-wig20-a-asbis-mwig40-przedswiateczny-spadek-obrotow-na-gpw-9243465.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
       "id": "src-47f18bd39a03906f2e",
       "date": "2026-12-22",
       "title": "Dane prawne Elektromex Serwis Techniczny, historia zmian. monitorfirm.pb.pl",
@@ -1273,6 +1911,64 @@
       "reviewed": false,
       "sourceIds": [
         "26"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-4558cd53c03793ee3a",
+      "date": "2026-12-22",
+      "title": "Polish President signs bill freezing gas prices in 2027 for households and other protected customers",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNFVRTGQtcEJ3NDBXUUlDOEU1Vkc5Zl9OSmNOc1EwY1F5RFpia3REeTB6b2k4WnR4Y2MwVFV1OUZUclFQNVM2X1lhQlNuVDVUakJyN0V0eGdGc1NQNjliVXJIcnBMM3pGMGRUTzdickdGWGRXcDBGVzlFbXFFZjZNMWNoUDZsSlI2SG80ZnltZzFHWE5XS2FXcE84ZW1tbVlYaUR4MUE2UHdkZWVxZklOTGJ6d1RrTE9p?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-43246dc050bc04a9fb",
+      "date": "2026-12-22",
+      "title": "Nawet 2 tys. zł mniej za gaz? Prezydent podpisał ustawę, za operację zapłaci Orlen",
+      "title_pl": "Nawet 2 tys. zł mniej za gaz? Prezydent podpisał ustawę, za operację zapłaci Orlen",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Rzeczpospolita — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRHI3UUJDR1NvWHlvNjg5YUNNR1dyRV9mRzlma2loTWM2eWthT2ZZeGsyWGZoQm9SM2tUWVE5MlFOSF9va3FQT09uQ0pIdk5wSlRfenpBWFdqZXk5TTdfZmJqWnVkc2s4TS1weFk0cldBdTVPMW95NXcwQjJJVlBBYUNEN3NHX0I2Y2QwZW10Vm1VM1E4TDZIdzRfWFdPWmFmYlV3M0JTd2FDeFR0WG9vZjZiRVN3Y1lWTnZF?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Rzeczpospolita",
+      "publisherUrl": "https://energia.rp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "24"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -1307,6 +2003,93 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-4272e44c4b96dd71ef",
+      "date": "2026-12-22",
+      "title": "Polenergia ma nowego Prezesa, stanowisko obejmuje Wojciech Orzech",
+      "title_pl": "Polenergia ma nowego Prezesa, stanowisko obejmuje Wojciech Orzech",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQUlTTmRWRVA1RXNCVmdiTF9FQUtZMGRWQzltWksyVWkycDBRR2tOdmlQVzh5M0dxVlpWSzRRTFVlYU01RkJHMVkwaEtPVWYzd2JPc2FXZTh0UnhfT1dvX2V5Mm0yWlB5RGpjQl9XdThrZ1ZVa1JPdDA3WGNRREg2V04tMExaZExVQ2MxcHNWNkVKZExIMjFSc1RGSGtyMWg1bHlXeGp1cmdFLUJDZnVPaEFzblZteWMwaUtPNEptRFBJVUpWYW92ekhfQUJyTTdhcVpPUnVZa00?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "POLENERGIA"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://zmiany-kadrowe-na-rynku.cire.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-3ec46c275ba3c1ceb6",
+      "date": "2026-12-22",
+      "title": "Zaostrzenie konfliktu w Jemenie. Huti atakują saudyjską infrastrukturę naftową",
+      "title_pl": "Zaostrzenie konfliktu w Jemenie. Huti atakują saudyjską infrastrukturę naftową",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Wspierani przez Iran jemeńscy rebelianci Huti poinformowali we wtorek, że przeprowadzili atak na port w Dżizanie w południowo-zachodniej części Arabii Saudyjskiej, na zakłady gazowe Utmanijja we wschodniej części kraju oraz obiekty saudyjskiego giganta naftowego Aramco w stolicy, Rijadzie.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/zaostrzenie-konfliktu-w-jemenie-huti-atakuja-saudyjska-infrastrukture-naftowa-9243512.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-3eb6d47737b3dcfa5f",
+      "date": "2026-12-22",
+      "title": "Ten magazyn energii przełączy na backup w mniej niż 20 milisekund",
+      "title_pl": "Ten magazyn energii przełączy na backup w mniej niż 20 milisekund",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ2FvOTRhMFZqWjdFSFdOb2J6RS1FWThzTmhENXFKX1FIOHB3Rzg5VF9sN0tYZDBPQmMzS1dMZ1VDd28wX3pNMlRZYWNfeGUweUNMQ1N6RmU4VFhLOGx3M19VZVcwTWgxSy1CN2U5SV9FWUNUcGFJSllmU2ZGd1A1OUtDc1VzTmFIWVc5TFNSUmQzLTlEZG13cXdKeGZsRmZVa1p2YjFHLU5pcU81QlVGNGlwTHAtMHcydlp1OEFFTWV1dw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-3b86e7bc6773a7b8be",
       "date": "2026-12-22",
       "title": "ORLEN skupia się na podstawowym biznesie. Podpisał przedwstępną umowę sprzedaży ORLEN Paczki",
@@ -1331,6 +2114,35 @@
       "reviewed": false,
       "sourceIds": [
         "53"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-3b83d0c25ea19e5541",
+      "date": "2026-12-22",
+      "title": "Energetyka - strona 3715 - elektrownie, rynek mocy, prawo, polityka energetyczna",
+      "title_pl": "Energetyka - strona 3715 - elektrownie, rynek mocy, prawo, polityka energetyczna",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wemZyWEE2Z3FZNWVxRmZOUW52b2g4WWxzVl9Gckt6TTZIRFYyODEwREt2NU9wNklVQVVQaWxrM09sMGQ2OW54cXRGeXQ3Sk9PSXpRSFNrYw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -1418,6 +2230,36 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-2cac4da0d4ae6fc3a2",
+      "date": "2026-12-22",
+      "title": "RN Polenergii powołała Wojciecha Orzecha na stanowisko prezesa",
+      "title_pl": "RN Polenergii powołała Wojciecha Orzecha na stanowisko prezesa",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb0RaTjNsV2Fhbmx0dExrQUVfcFFNUXJ2cUxXRzA3UlNyLWU5bFE3UDc0TnVabXIzSjFva1M2ZnQxem9DTzRVWXpJTkljWFFZZlFaY1J2TGRvSEhiN09OT0l6WjhMbmFGdWsySV9Gc2RiN2JxcndfbXNmMEdfUnZJdzc3WlBpT1FkSWlRTVp5bWpYdy1QeHl1OWZZMXk4a0hoTDNfaHJ3Rl9sbWZC?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "25",
+        "27"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -1568,6 +2410,93 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-1afb12f07df33303f7",
+      "date": "2026-12-22",
+      "title": "Energa zidentyfikowała konieczność utworzenia w IV kw. 2026 r. rezerwy w wysokości ok. 300 mln zł",
+      "title_pl": "Energa zidentyfikowała konieczność utworzenia w IV kw. 2026 r. rezerwy w wysokości ok. 300 mln zł",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ1ludTVQSFh0aXhGR0VvbXpZdjFaOGZkQmFySFBRTWlRYTYtX2JWUTQ2Nzk2ZGN4S1pTTDR0a1luSWp3STFHT0YxSDFMWktqNURwMGdvTFBvd0dCTzNqZnQzVUs4b20wOFhfSGFnM1BTWVZhU3dxWUg3WWlvY1p6TWRaUU1Bb2ZvTzdIc0xiRkN0ZUNJYjkwTGdlNEI4MzNhb3kwd1o0TG9oM1RlN2hwcE1RYlRRSlRkWjZv?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ENERGA"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-1ab09cd24abf4a90c9",
+      "date": "2026-12-22",
+      "title": "Grupa Enea zakupiła Farmę Wiatrową Jabłonowo Pomorskie",
+      "title_pl": "Grupa Enea zakupiła Farmę Wiatrową Jabłonowo Pomorskie",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZzhTWVEtSnRoQWc1Xy1sRHdSbFo0MUpxeUFvdFpoLU9rMG8zc1I3SURfT3ZZSEJKNWpOZW1JeDlaa2pnLWhLTEhxWmtpTzNEeGdrNXhRS2RKeTVRTTJ0QVhwSXhvWUZNLVd6Qzk2VzhLMUZiWXpIZ2FTY3RZQjd2ZllBdmNramZ6Ty1ESXNwRmh6cm5JdVFUQy1UaEJlX3BvdU1XYlQ3RjZiYWdjZmNjeg?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ENEA"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://www.cire.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-1862350437f8657d5b",
+      "date": "2026-12-22",
+      "title": "Prezydent podpisał ustawę gazową. Ceny pozostaną zamrożone przez cały 2027 rok",
+      "title_pl": "Prezydent podpisał ustawę gazową. Ceny pozostaną zamrożone przez cały 2027 rok",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcmtGUmpKei1HT0JIX1JXSTlpYTg1UzY5bGswZE54SmtlYldjWjA3emtuS2lVM0t5cnhwelV5LThLdnV1SDVMZGpqQzNNNVJQSk1EYUVnVHBfeE83VWlkOC1fdzZjcWxkaHBINDd2RVoxNzRKZFo3QmoyLTU3RkhKaS1lU01JVkdvWl9Qc25yNUV0MHMyeHNWNVhxcnBkcmpzeW55c2c4QUYwOFZlcGhRRkFB?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-16a00ada95af134a97",
       "date": "2026-12-22",
       "title": "Warunkowa umowa sprzedaży ORLEN Paczki",
@@ -1592,6 +2521,35 @@
       "reviewed": false,
       "sourceIds": [
         "53"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-15623b194a9a37e092",
+      "date": "2026-12-22",
+      "title": "PKN Orlen piszą koniec zarobków na GPW kicha się robi",
+      "title_pl": "PKN Orlen piszą koniec zarobków na GPW kicha się robi",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX0lQT3c3dUtVQklnVUtjVVZkQ2RyczAwcHNlTHNxek5TTXlsbHU3YmYtdGxtMFFPT0UxaDlfcVphYVlYMmhaWGwxQXhsdElGN0ozU0s2Tkh6NURBdFFPYXA3RGsxSk1oZlN2NVF6ZV9MSU9kY0lEUWZQNFRUR0Z3UjljdGVid0cwMG14MnNkT2t0Qnc4RXY4N3RNZWpLdnowaHNhbQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -1653,6 +2611,93 @@
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-0535eac1ca0b90b87e",
+      "date": "2026-12-22",
+      "title": "Ceny gazu zamrożone na kolejny rok. Jest podpis prezydenta",
+      "title_pl": "Ceny gazu zamrożone na kolejny rok. Jest podpis prezydenta",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Puls Biznesu — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVF0dkhzS0N6WnE1YjNjNmNhaUxfdUFLbDN2Nk9GVE1HTjJKUmh5ZFJpMTd0NkhMTkFKYXdaVEdsbTJxZk5wQ3J2SWg3SGFvNVNsTDVLLTBLblV4UDF5azRYQmtrdm9GLWhLTHMxUUI2d2Q4ZHRUc2xLeXVjV2ZuWERRWHBYcW9UMkFV?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Puls Biznesu",
+      "publisherUrl": "https://www.pb.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "26"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-04fe15091e96dfe7e2",
+      "date": "2026-12-22",
+      "title": "Od 1 stycznia 2027 w Polsce nie będzie podwyżek cen gazu",
+      "title_pl": "Od 1 stycznia 2027 w Polsce nie będzie podwyżek cen gazu",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQckFpTG1kSGFiSnJkeUVNY1k0eUVDbEFYNmdESV9Pa2NtT0FCY0NYY285OHZ1dXJ0LVJoaThVZWdPSXdmaW1aakNCamNSZmtockhrWnRQUGhXQ05XMnQweFVEMWFyQkdlZGVaRTIwWjI4d0FnVTdwRXA5SWI2ekpOalQxWkttcGlnXzBzTzJ0aWpKaDQtTGhuSzdEVlJnU3A4XzJRRHdmaC1xY0tXSnV2YVNoaw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://www.cire.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-04a06da5d23a19e70d",
+      "date": "2026-12-22",
+      "title": "Świadczenie usług ochrony mienia w zakresie elektro. zabezpiecz. antywłam. i monitorow. 8 obiektów BMwŁ i świadczenie usług ochrony fizycznej osób i mienia w Mediatece od 01.02.2027r. do 31.01.2028r.",
+      "title_pl": "Świadczenie usług ochrony mienia w zakresie elektro. zabezpiecz. antywłam. i monitorow. 8 obiektów BMwŁ i świadczenie usług ochrony fizycznej osób i mienia w Mediatece od 01.02.2027r. do 31.01.2028r.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Biblioteka Miejska w Łodzi",
+      "links": [
+        {
+          "label": "e-Zamówienia / BZP — source",
+          "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df6069-fe75-5564-2a2b-3b0001dac5ae",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "e-Zamówienia / BZP",
+      "publisherUrl": "https://ezamowienia.gov.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "45"
+      ],
+      "discoveryMethod": "bzp",
+      "evidenceLevel": "official_metadata"
     },
     {
       "id": "src-0449d140f126496a65",
@@ -2912,7 +3957,7 @@
       "summary": "Polish original headline; English translation is not available.",
       "links": [
         {
-          "label": "WNP.PL — Google News discovery",
+          "label": "wnp.pl — Google News discovery",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTmJ5MlkxNWlDZEVFbjJwRWZSWHdLMzZJbzgxeFNndjBxZ2Ftak8yVEVXSzBObG5Ialh2Q2hRSE9waXpNZjNVQWExZFY0S0UxZTloZldkeGNHN09UV2F5cnFyVWNKMDJkX29XeXBTZFN1d3B0UWtCVE1PR0pfZUE5QWNYSVNpTjBra215eXdORUszYXVfZWNDcEZyS2NoT29fWjhMdGtwMjRkLWZPWk81bklBaUdQRzBfVE1sTDdtZzNGQQ?oc=5",
           "type": "press"
         }
@@ -2920,7 +3965,7 @@
       "cos": [
         "ORLEN"
       ],
-      "publisher": "WNP.PL",
+      "publisher": "wnp.pl",
       "publisherUrl": "https://www.wnp.pl",
       "region": "National",
       "reviewed": false,
@@ -3581,7 +4626,7 @@
       "summary": "Polish original headline; English translation is not available.",
       "links": [
         {
-          "label": "wnp.pl — Google News discovery",
+          "label": "WNP.PL — Google News discovery",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOVozTFlMT2ZmeGlRcU9FZmxrZ2xlVW9yNzdUYUFxb0hNZV9NTHlySzA1ZlRuOHo0ejB6bVlhdDVINXQ5ZndvQU1qamE4Vzh0MFpRU2w2aGVzdzFMUWd0WVRJdzRxbXdMOVJaSVRPejBDZS1TcXVMR2U0UWdzMjdjS09uNTRaMWgzY0VwTlk0MFFHd1NDb1Bza19RTi1xV0pra3NoZ2Y2UUp3QlRNV1lzNW94dFd4cWt0dFFZMjRSaVdDQTNkOWktYldn?oc=5",
           "type": "press"
         }
@@ -3590,7 +4635,7 @@
         "ORLEN",
         "TAURON"
       ],
-      "publisher": "wnp.pl",
+      "publisher": "WNP.PL",
       "publisherUrl": "https://www.wnp.pl",
       "region": "National",
       "reviewed": false,
@@ -4431,7 +5476,7 @@
       "summary": "Polish original headline; English translation is not available.",
       "links": [
         {
-          "label": "WNP.PL — Google News discovery",
+          "label": "wnp.pl — Google News discovery",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNODQ2YzlJSnd3dTlkdDQtcEdOUTFMRkNJNW9pTTBQM0ZTaFlQNTRBcUNMOVhLaUNBeTNTU2p3ekF3QzNqc3hnRVBHRHRmeEduVEh5V0NfZjR6aFh4OTNEczUzVWkyVFA3cjZydkpUSnpZa3VyY3RmUnRUT05tR08ycE9TZDNjaHdSZk90aG45N2h6SjV1Z3pUNm53?oc=5",
           "type": "press"
         }
@@ -4439,7 +5484,7 @@
       "cos": [
         "ALL"
       ],
-      "publisher": "WNP.PL",
+      "publisher": "wnp.pl",
       "publisherUrl": "https://www.wnp.pl",
       "region": "National",
       "reviewed": false,
@@ -5375,6 +6420,35 @@
       "reviewed": false,
       "sourceIds": [
         "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-d9478e35c7de323400",
+      "date": "2026-12-20",
+      "title": "Płyty drogowe MON na drogi dojazdowe i place montażowe farm PV i magazynów energii – dostawa HDS, mazowieckie",
+      "title_pl": "Płyty drogowe MON na drogi dojazdowe i place montażowe farm PV i magazynów energii – dostawa HDS, mazowieckie",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQb1NNdkpSQ1BDa3kzUUp3dTYyXzBFWkprODNfMXhVMmtVMHhsQlVvZTgzQnVFUVZNT2dJUUFsLWdxb0MyMWw0M1c0ckpJVWJkVE9EUzRDa1M2azBxSzFhaWltNWwzVVl3ZTVmenVEQ2x5MFQxbUtwNUwzSUZGSmI1Q2J2eWtzVVdXa1J4SFRDb3RkQ2NPZW82QS1XeXpBZG9CaU00M0llRUtNMmJmWDJFZzlBVm1ITGgyWVROUm1QVkZVQnRZSmZFeGt3Vnhnb0lkS1J4SndnOV9aanhwUk9QazJSbjVGN1pMc1Ewb0ZBVEw5ZVpJcEE?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
