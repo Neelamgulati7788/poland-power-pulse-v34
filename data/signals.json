@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:48:00+00:00",
+  "updated": "2026-12-23T15:43:21+00:00",
   "signals": [
     {
       "id": "src-fa70295a93580c00b0",
@@ -52,6 +52,64 @@
       "publisher": "WysokieNapiecie.pl",
       "publisherUrl": "https://wysokienapiecie.pl",
       "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "19"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-f956af494e14d12e9e",
+      "date": "2026-12-23",
+      "title": "Orlen zbuduje farmę fotowoltaiczną o mocy 41 MWp dla rafinerii w Płocku",
+      "title_pl": "Orlen zbuduje farmę fotowoltaiczną o mocy 41 MWp dla rafinerii w Płocku",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Puls Biznesu — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUC1SY2JubXZRdi11QWVtb0FpZTlNSGpHX0hLanpzOWdrajJaZlQwVG9JM2JxVVlYTjZXbDBQOVFGaEJwblI5NU40OEtFR3Q2VzQxd0wzR3g4SUV0dWgwUnVIeU1HZS03MkkwX2ozZ2VEODU4cnhDMkt0bDJmTDEwclZ4eEV2bWtMMXljUlRxMGN0YzJOSGdnZWJoYlQtdw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Puls Biznesu",
+      "publisherUrl": "https://www.pb.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "26"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-f5307da37cba4a9d30",
+      "date": "2026-12-23",
+      "title": "PGE pozyskała 650 mln zł kredytu od EBI na rozwój magazynów energii",
+      "title_pl": "PGE pozyskała 650 mln zł kredytu od EBI na rozwój magazynów energii",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "WysokieNapiecie.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLUs2c1ZOQVFEWEFVazNEZTExak9iOFU1aVVod2RZYW02SHhUMm9xcHVqZ1RzQl9yT0ltSG9zQ3NPamRtUGxuY2hob1dpZm14cE5QRmd5dlgxbkJ1b09YT280NHhCNk8yQWt2Z0h0TXptSTROOFlseHh0dDNzYWtuQi1YMGZyVWx2S205bE5fTk5SWUh1d2tPMWEyZ1RjVkVFSzJ1ZTdqR3dTN2c0ZzJN?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "WysokieNapiecie.pl",
+      "publisherUrl": "https://wysokienapiecie.pl",
+      "region": "National",
       "reviewed": false,
       "sourceIds": [
         "19"
@@ -118,6 +176,296 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-ee324e52fa1b9f7cef",
+      "date": "2026-12-23",
+      "title": "Ekspertka/ Ekspert ds. Handlu Gazem (Trader)",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "gkpge.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdkY0VWpfbHBrRTd1OUVhRlJqdWtJdHdxSmp5bzVWMHM5ZnV0VnBDVnp1c2FZOVVOOXBINWdvVGVDbHM5Ql9NbTBHSGZvdWo0OVRsUnpBM0kwbkJ1SlpRY3h2eUQzdGtjaTdnX0NBbzJZMUQyVE11djRobkhJNXoyUUI0cFdRRnNQWHVDTkxleUI?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "gkpge.pl",
+      "publisherUrl": "https://www.gkpge.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "50"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-ebf939c49147323a64",
+      "date": "2026-12-23",
+      "title": "Tankuj i ładuj taniej na ORLENIE. Nawet 35 groszy rabatu na litrze paliwa",
+      "title_pl": "Tankuj i ładuj taniej na ORLENIE. Nawet 35 groszy rabatu na litrze paliwa",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "ORLEN — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdGYtR1dmeFZ2OUlENzl6ckVpNTQ3SmxZQWVYNG9aaDRYSVlnMkI4alB1VlltNndHZ3ZCVDZkN3NGaVNiSDFXUGl6bkY0VEQtVEMzUzlHZDZUQ0xYbXRydUE2dmRSejRvUkZvSkhDcVVfVTF4TDlRZEt5MnA0T19Lam1sLXhlUUtBS0d5bFU0VHZYX3ZzLUxHRk5RUlJlZGdiVUo1YWlTdk52UVNEa3lkZUExdzVHaHgzdmdEdGVEOW8zOV8wTVYtR3pONjdUVTJXODN4SlhEaTlyd1dUVVBudFBpT09QaHZabXN6dFJn?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "ORLEN",
+      "publisherUrl": "https://www.orlen.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "53"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-e59cdfc7abadf737a0",
+      "date": "2026-12-23",
+      "title": "CPK i PGE mają term sheet ws. współpracy przy budowie kompleksu energetycznego Port Polska Energia",
+      "title_pl": "CPK i PGE mają term sheet ws. współpracy przy budowie kompleksu energetycznego Port Polska Energia",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQmZNNFJXUEQxbzBVbTVYNnRFZmxXdGhkQmMtd082TnkwQ3VQaTFPdWxYQXJrWFhmU1oyYmxxdDc1Ullkb1E5bmc3dVk1WTZTLTFhYXRER2tpenhldTZoUlF4dGc1WjRiX1NKeGc1LWVBQlJRZGFUYWZmNTdCMjBKMGlBcGxqN0NlTXZ0TUhhZ2xOUTgwZzhfR0tnNkQ1MmVTWEEyOVVYcVZ5VHNwRFF3QnBJajlxUjhsOEJkbEln?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-e4af746c1369ef21d5",
+      "date": "2026-12-23",
+      "title": "Po Możejkach czas na Płock. Orlen rozwija fotowoltaikę przy swoich rafineriach",
+      "title_pl": "Po Możejkach czas na Płock. Orlen rozwija fotowoltaikę przy swoich rafineriach",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWWh5VHNsQ0xJYTR5TnlHTFR5ZmNUUmpQNUZTRFVjajlBcVNkQV9MdXJXMkNlSnZtS3NsakpzVFFBOXlEX0hpS3VmY3RlV0xfdk9CTkY3NXRnTGZRc3l1bWZyRUtfWldfc29NeXd1WVV3WG5EVHphWlJYa005Y21jVUh5TUZ5cXVVWmhrTjBQUElVaFBianljUnhCYy1VRmM5c25sc01DWExSVWtOQkFOUFFKVkR4R2gt?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-de2662ca0438d90e0c",
+      "date": "2026-12-23",
+      "title": "Komunikaty ESPI dla PGE[PGE]",
+      "title_pl": "Komunikaty ESPI dla PGE[PGE]",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSXlOWkZDOW84N3VTY1VYWkw2MEtpZ296WEYxaHlIRm1BeUxpM3VVaTQ0eVpHdVJKUXgxNTd1WDNMQTBnbVlmMnQ5Nlk4UWNwYmlONklVQnA3RXFuQmlUcFNMLU50dzRjX21TWm9GYWdWQ2p5cktlTU9JMG9BWDFUNjczckV4WTh1?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-de08bcfba3bb88e6e6",
+      "date": "2026-12-23",
+      "title": "Spółka R.Power może uzyskać ok. 12 mln euro z umowy mocowej we Włoszech",
+      "title_pl": "Spółka R.Power może uzyskać ok. 12 mln euro z umowy mocowej we Włoszech",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTGJZSXptRVVyMG13ZTNGS2pmZFdWY1hvc01HWUt3RTNIenljUFlGT0xWeldDS3lhVmFqbThsU3dEb1hjU0hZazhVSkxIdDgxeXdLVEVqODVYTXlkQ2d3MUZrdWs1UTFmU09Bc25DZXVIUWduMXVNal83NnNYTnZ0dTRCdVljMGxRUFhJTWJzOXRob2tDYmpoc0xuOUZjQ09BbWdScnZHMWRYbE04?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-db5833bfa2ff801cdb",
+      "date": "2026-12-23",
+      "title": "PSEW2027 wind energy conference moves to Sopot, with around 3,000 participants expected",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Poland's PSEW wind energy conference will take place in Sopot on 1-3 June 2027. The organisers expect around 3,000 participants and 250 panellists. The post PSEW2027 wind energy conference moves to Sopot, with around 3,000 participants expected appeared first on Baltic Wind .",
+      "links": [
+        {
+          "label": "Baltic Wind — source",
+          "url": "https://balticwind.eu/psew2027-wind-energy-conference-moves-to-sopot-with-around-3000-participants-expected/",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Baltic Wind",
+      "publisherUrl": "https://balticwind.eu/",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "72"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-d959fe6756d74aca1e",
+      "date": "2026-12-23",
+      "title": "Prosto o cyberbezpieczeństwie. TAURON udostępnia filmy i poradniki",
+      "title_pl": "Prosto o cyberbezpieczeństwie. TAURON udostępnia filmy i poradniki",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "WysokieNapiecie.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNTNsbk96czJaV0tXX0tzYmZfWHRSUDl3Nm9YMnB2SjB6cE8tZU5PYzk1XzVxNGhfRXN2LXhjdG1USmdGWTNvem9QaW03MlBKUVhjZDdsNGlVOXBncGlGM0pmUUIwc0FzYkxqUWxCcU9IVmhMWVpWbENfUm5qQ21acEFldUIxeDcyZnNrYjBKZTJqeVBhNzRtZVJRVnMzOVRSSld6Zk9RdkF3OFozaVE?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "TAURON"
+      ],
+      "publisher": "WysokieNapiecie.pl",
+      "publisherUrl": "https://wysokienapiecie.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "19"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-d53ab7a776f792f474",
+      "date": "2026-12-23",
+      "title": "CPK i PGE wspólnie zbudują kompleks energetyczny dla nowego lotniska",
+      "title_pl": "CPK i PGE wspólnie zbudują kompleks energetyczny dla nowego lotniska",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ3FrQ3lqMFctSVhtem44cnh1eXhSWjVpeW42YTdHTUpXcXItbWkxdF9MTnJETFhtODlBeTFiWUpCNS1vaGFoWkpWcXVpRElRbEFmWjJWM1NRUld2N3NZTWJGcFlqczh4Z0hXMVpBMmFKdkxQenlYWEQ3RmlyVXhFVU5WMHFDSDhQZHpKM3lwSU5tdE1BTEpXNklkb1U3THJiOXVpNldNLTc4LXFmemJPM0JzZ0RaNWdDV1d2ampJRQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-d40b51ee56ae579e48",
+      "date": "2026-12-23",
+      "title": "Europejski Bank Inwestycyjny udzielił kredytu PGE, środki na magazyny energii w Żarnowcu i Gryfinie",
+      "title_pl": "Europejski Bank Inwestycyjny udzielił kredytu PGE, środki na magazyny energii w Żarnowcu i Gryfinie",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZ2ZMYnRvMWtWQjZaTWIxbVhkekhXS0d3Yjd6TC1UbDFFNUVYM0JtNFk2dWY3ZUFIQ0t1TXlzNHB6cTVOTE40WFRsM2p5SzR5MnFpam5EeE9KUzZ1X3V1VVh3bzVMWkhpajMtTVlVZ3VfV211R05sUFJiSExEYUtlYWtPeGdOZHRSMEpac2tlWTl5WHFwa05hdXJTcEZoLWJGSkZRWFBZMHJoV005STRoLUxrdGNQcUIycUt2V1pVYUxQRnlkRHltSnRuWlJ6YXJTajlHZVpLTWFSU2pBRURqLTA1cERCMGZnZmdN?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://www.cire.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-cff31ce38a75ee8fbe",
       "date": "2026-12-23",
       "title": "Operacje Trumpa, kryzys Putina i elektryfikacja UE. Podsumowanie 2026 r. w energetyce",
@@ -142,6 +490,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-cfa50b2eaf1cfd1ad8",
+      "date": "2026-12-23",
+      "title": "Orlen wybrał wykonawców farmy PV o mocy 41 MWp na potrzeby rafinerii w Płocku",
+      "title_pl": "Orlen wybrał wykonawców farmy PV o mocy 41 MWp na potrzeby rafinerii w Płocku",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "WysokieNapiecie.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPemZrQ0Jlak9pemlrUk1Bd1dlQ2VwUWNNYXRfS0RvMDdFZEh1RzVZTFdEMWlQc09EaHo3VUUtWlNMY0dRT2s0LTVvTVNIamN3TTctQzRFaVdkYnNsX3JqWEd5SDh4b29lWXpVdUhMcmZlZ1lHbnFkQVdwMk01VGgwc3l3Zmx3LWd6VVZYV09QUWZtcDBzc3NvRUR4NmVQbDlQcHJkUGhYanh0NjFiYjdkNDhnVjRWRVI3YVdKWA?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "WysokieNapiecie.pl",
+      "publisherUrl": "https://wysokienapiecie.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "19"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -234,6 +611,151 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-b72fe7c75ff46c65a5",
+      "date": "2026-12-23",
+      "title": "Prezydent podpisał ustawę mrożącą ceny gazu ziemnego dla gospodarstw domowych w 2027 r.",
+      "title_pl": "Prezydent podpisał ustawę mrożącą ceny gazu ziemnego dla gospodarstw domowych w 2027 r.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "WysokieNapiecie.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTVpPR29hTkw1MDF6NUxIUnNKUTl5OUtnS0ZIakF6Z0FyZmZYUFdpZFNlQ3g5MGhyNE9EWWh4R3B5UXdYQlNVcmxKWDl2djBLR0ZIOGROUWJmZmFTb0NLY0JHUEg4eUtienhKNmdpWkFWSk1WTUExbmZzamxIOWdvbVNYdXJUaUNEaEp1d3ByYmhhdDF6cVZtblNKUWZXWE45czV3VktKeWZsZ1MxSXpvcEp0SWN4Wkl6UkdiRUpPdFZ6RS1t?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "WysokieNapiecie.pl",
+      "publisherUrl": "https://wysokienapiecie.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "19"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-b6612cbb85d34687f9",
+      "date": "2026-12-23",
+      "title": "Archiwa ceny energii - Strona 36 z 36",
+      "title_pl": "Archiwa ceny energii - Strona 36 z 36",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42VERyUE1TRE94ZlV3aDhCNW0zNHhMSlo0emFzVkg4dlBCLThGa1d5RmtTaXR6MENhZEE5MERJOXV3SmlVdzhZcGNaal9UODRDOWV5amxyZURZU215RmVTQlB5QkY?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-b3f135fb8510318a5e",
+      "date": "2026-12-23",
+      "title": "Strona 2622 z 2631 - Wiadomości z rynku energii odnawialnej",
+      "title_pl": "Strona 2622 z 2631 - Wiadomości z rynku energii odnawialnej",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FQXlpUnIzcG5uMEx0STdPVFd6Z0QyUUhZWlNCQ0FBbjdfaTZoSkZ5YU5LLVp6TW1meFhrNE5HMzZyZXlxZmxjbFhfU1o0ZXA5?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-b0351fd7dafa2ba2af",
+      "date": "2026-12-23",
+      "title": "Projekty wiatrowe z MPZP (lub na ukończeniu)",
+      "title_pl": "Projekty wiatrowe z MPZP (lub na ukończeniu)",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd2NrelBIZm5XU21RMnRXOTJQd2RQUWVoTGpIVnhWMUJsRkFTdno4S1lkb3ExMUlXa1dFbnppY0tZSlY0d1VnWVc0UjhBaEQ3N3YyWVJDSTgyZk15UUxlcEVUM3hxeHFGVjBFMmVtaVNhQmlTSVlKdTZsYkgtNzdodV9YcWFxX21kajVjMnpEMTc1YmUtbWdHaGNpSE8?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-ae6f3fe73048e15f52",
+      "date": "2026-12-23",
+      "title": "Re: Tauron maszynką do dywidend",
+      "title_pl": "Re: Tauron maszynką do dywidend",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT2hDZnI5SzlRWEdtSEZOWHZqNWs3ckZJdm00d012TWN0bUw4YkhWQ3FiaDBPY25ib2FOSEZ4RHViZm9VMFgtQ3Z4YTEtQWFIeF8wNlZTQUdfSEEzVGt1bVRMY0VwMWcyOW15a0hHQmZ4aE50U2Q4eVNzajBDVHJwNUFrNGpUdw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "TAURON"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-a609c140173bed25c6",
       "date": "2026-12-23",
       "title": "Respect Energy to optimise Polish solar-storage park for VSB",
@@ -321,6 +843,64 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-9d94c1fe6caa90c890",
+      "date": "2026-12-23",
+      "title": "Archiwa Magazynowanie energii - Strona 163 z 163",
+      "title_pl": "Archiwa Magazynowanie energii - Strona 163 z 163",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lUjU5NEU0WjBnaWhUbXVMNjJYRUlSa3NsU2VsNDl1MUJORFdjOFgwaWo0Yk1Db0xKV2J0WW9NdHZYUmhjYk9YRkVwTklCdzRfV25taXVwWl9FZFA5dEZPaDJ3V0dkcU9XYS16cw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-9ca54859394a2aebe1",
+      "date": "2026-12-23",
+      "title": "Greenvolt to sell 53 MW of wind projects to INPWR in Poland",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "Renewables Now — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVVl5bmxaZk9aWG1BenhxTGRDV1RDNjdOWHNjUnRHb2RNbkZmWFVjTE5FN2tnQXg2UnA5QjJsNmx1SjdzdWxCcm5YQnpmWkRzdmtVbTg1cnloWUVqa25iOHRBOHVkOHRLeFhVajkyOE9YSHBOWUFJV3BPNEZQdkwtVWNCZ0E0dW9YcXpiV3ZFZS1FaHBjLW13VXRkU1p1SVUt?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Renewables Now",
+      "publisherUrl": "https://renewablesnow.com",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "33"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-96b4341d4a2d9c3be0",
       "date": "2026-12-23",
       "title": "„Rz”: Kolejowe zatory hamują energetykę",
@@ -345,6 +925,182 @@
       "reviewed": false,
       "sourceIds": [
         "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-94abcd5e6b67cacfd5",
+      "date": "2026-12-23",
+      "title": "Zmiana na czele Polenergii. Spółką pokieruje Wojciech Orzech",
+      "title_pl": "Zmiana na czele Polenergii. Spółką pokieruje Wojciech Orzech",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLTVWLWRSenlwczVOYVhaelFvdTJLcmZJZlZibTBUVHdxSzFELVBDaUdhMkhmTlZmSXhZUDloOXZxZ2QybTZuTFFLdk85djlsU0ZKV1NtTnhWeVVNdHFXeWtIRk9uNTl3ejF5UTdadzA2ellkVmhnWEZvMHRjSlZqcWtEUDBNVDdkOG1fRVg2aFEzVEptdUkyMVlpLUZRZU9lbkF3Zg?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-93a2315a764ef60e4f",
+      "date": "2026-12-23",
+      "title": "Ocean Winds to take 50% of PGE’s 1.3 GW Baltica 9+ offshore wind project",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "Baltic Wind — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOFExOXJwMnNWTnU0QzU1QTBib1BiVjdvSFZGN2JhMFdoS2JOUWQ2TzFkRzREOU9XWWJyQjdWbnJJNVRYTkhGeGozbDhtODl6ay1ETGFCaDdUZ1lDM1luSkVjTXduNGNoa1BwRXROZnlmZTdPQ3pJVllzWmlyd19KaVlQbmJpN3hPWXItSHB5TGh3WVh1OVFr?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "PGE",
+        "OCEANWINDS"
+      ],
+      "publisher": "Baltic Wind",
+      "publisherUrl": "https://balticwind.eu",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "72"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-8bd2cc4f2edcb359d5",
+      "date": "2026-12-23",
+      "title": "PGE ma umowę kredytową z EBI o wartości 650 mln zł na budowę bateryjnych magazynów energii",
+      "title_pl": "PGE ma umowę kredytową z EBI o wartości 650 mln zł na budowę bateryjnych magazynów energii",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOHFDTTh0LVRHR2s3ckJvanFhZ0lPVWVvajhyT1A2ajlZOE83VnMxLTRLNDhobzNJd2ZyR1F0TzJ5cnAtMHZPN0F2aG1SSFFuYnc3cTRGcnZsNC1BSXFYOW84YU5ieDV3MzJPd09CZGtGbEM1NHdoZW5oSDNYbjE5UllmbllfZnJWZmRDbktVSkJzalVnWDRpOUtJaVdrZmYzbFZLMUFlTE9EQUoyWkhmRENTZ3lOOEVtUTMtT3lB?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-88b8aa68b13a41bf6d",
+      "date": "2026-12-23",
+      "title": "Sprzedaż farm fotowoltaicznych. Rentowność 14% rocznie – 2,6 MW, Wołomin",
+      "title_pl": "Sprzedaż farm fotowoltaicznych. Rentowność 14% rocznie – 2,6 MW, Wołomin",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RZnJVTnY1clhRaXVpWTh5M2ZiVFp1S3VtaHRYeUFVZUlKMnN4a1cyM3lGQUtORl9SbTQyWlhHMTloRWZHUTZ0elNQNlhPZUY4UFlwS0VGLXUzXzYtQUVJZ3FTWmdOOU0?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-886025a04765ca52a4",
+      "date": "2026-12-23",
+      "title": "Skyborn to replace Ørsted as PGE’s partner in the 1 GW Baltica 3 offshore wind farm",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "Baltic Wind — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNDMteFhxb0xGZGVJTERIb3V4WlRGaVE3bHBBRFF2cFd5VldOTDNpSEM0dzRLZXBHTTA3V0Q4OFBRakJEejJybVd2Wm80RFkzc01SZm45d01tTkJpS0x1YmJySWZia2JGY0J5b1ZEZXBBQ1B1UFd5NElpY01oR2xMeF82dEtEWHhaaW9tQUNubjliT1VQOUdRQUpzeTR1NXR4X3FwNGx1STE?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "PGE",
+        "ORSTED"
+      ],
+      "publisher": "Baltic Wind",
+      "publisherUrl": "https://balticwind.eu",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "72"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-83bb3d2860536d4e94",
+      "date": "2026-12-23",
+      "title": "Pomocniczka/ Pomocnik elektromontera linii napowietrznych",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "gkpge.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGlPUXRka3lqVHl6WXYwbFd3bFZhWFJIbTJjNUgzNGo1V3Q3b1VNaEZaOExZSmpYSkNZQkRtcmRfc3dKSV9nOUUtZUM2ck1fZ2xaQWMxMWJ1RU1oSHJmWnA2ZktZdTk4SmVOZVUtTHp6UmRZaGhJQS1ORjFhMWVVdnppNUdGUnFtc29VZXBDdzR1MmR2OTRvRlVnbzViS1hXMnRqeTdB?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "gkpge.pl",
+      "publisherUrl": "https://www.gkpge.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "50"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -379,6 +1135,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-80695108feba29e468",
+      "date": "2026-12-23",
+      "title": "EIB supports with c. €150 million construction of large-scale energy storage by Poland’s largest utility PGE",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "European Investment Bank — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOEpjRVBocG9OX3YzWmJVM0k5azE2eWtqM1otNE9wYVFTazlCbkx3SnlpWXVrWGJoYUtXX1lvXzlScDdzMzBPbi1UT0JNSy03S28tV3ZDb3haWVkwb1RBT015VTVGM1JpVFNjbHA0WWZNckgyXzRLdWNCOU9pZkVHLXI3ekVnd1hNQ01qNm9tcmhieUg5WlVkMEg1LW52ZUczTWwtaHFPOG5nVy1KMkhVRUJHNmFWeG9neFFVaUhTZ1lscFQxeG5Kd1VtQUFaZ3pueHVHbWVGd09Dd0JYMGdLell6bm9nUQ?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "European Investment Bank",
+      "publisherUrl": "https://www.eib.org",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "41"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-7ec59872098194322f",
       "date": "2026-12-23",
       "title": "Archiwa Energia słoneczna - Strona 679 z 679",
@@ -403,6 +1188,180 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-7ec2e55705d7475555",
+      "date": "2026-12-23",
+      "title": "DB ENERGY S.A.: Uchwały podjęte przez Zwyczajne Walne Zgromadzenie",
+      "title_pl": "DB ENERGY S.A.: Uchwały podjęte przez Zwyczajne Walne Zgromadzenie",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUHVfcW9XT0VqWW9DbUZMRGJ2QlNiUjRCcVhSWEI1c1F3Y01RejJoc3Uwb0JyS3ltRWl6NVlGMzJZdVNjT1BEdnhxUGFENm9Dckx5emFwY3REMmdCVl9NWmxoclkza1dJLU0zTHd2dnBORXhJVFVpS0xLcnFIMVJhMUZ3Y0hoN1BTZ0w3b1RRU3FLOEhUVHNpcXJtdlpiVnNkSzdjbkFKT0JDZmJJTEE?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-7dc3e191a2531618f5",
+      "date": "2026-12-23",
+      "title": "PESA z kolejnym kontraktem w Rumunii. Dostawy potrwają 36 miesięcy",
+      "title_pl": "PESA z kolejnym kontraktem w Rumunii. Dostawy potrwają 36 miesięcy",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Pesa podpisała umowę na dostawę i 15-letnie utrzymanie elektrycznych zespołów trakcyjnych dla kolei aglomeracyjnej miasta Kluż-Napoka w Rumunii. Łącznie na tory regionu ma trafić 7 pojazdów (5 w ramach zamówienia podstawowego i 2 z prawa opcji, którego uruchomienie władze miasta zapowiadają już na styczeń 2027…",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/pesa-z-kolejnym-kontraktem-w-rumunii-dostawy-potrwaja-36-miesiecy-9243698.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-7d8bfed30bbbe2bb1a",
+      "date": "2026-12-23",
+      "title": "Polski Hub Elektromobilności - artykuły",
+      "title_pl": "Polski Hub Elektromobilności - artykuły",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvVkhrcDJDRTJQbGpNdVI1SWpoejFtX29BLXl2WlhXeUNVQnVNdHlDWWNIWVU2a3VPazN6M2diVm5FMlVHdjhLb1VHYVlIOHVQSTkxd3d2VEwzaExKR1JpbGJMQzZBUWpXU1I2UVBBWmpZdWc?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-7ac7a9f7d3a0aef9c1",
+      "date": "2026-12-23",
+      "title": "Fabrykę samochodów elektrycznych w Jaworznie zbuduje firma Mirbud",
+      "title_pl": "Fabrykę samochodów elektrycznych w Jaworznie zbuduje firma Mirbud",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcm1LLVZnSjJ3eUNXS2ZMR2NsYVlLcnJaZEk5MkpOUFZEVFl6bk50Q05YMWRyMVNrMVdBYVFWUlVjR25oc1UzLXFuU0lUWXF6dDNlUXhQWmNCcjRSdjdMdUZwd3l5UDU2dFJzTHpXTW40RE44aElhR2RuNEg5OTR2cHNJbVBTS29sa1lndUsxRUFCOFdlQWJYNEtqbVhTQ0lhQWU4Y0pfajJiSTBsWXQ4REhBRm1wcG50VUVsRllqd2J2Y0hNekliYmhoWlBGR3N4?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://elektromobilnosc.cire.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-7a2207f1d39d29f12e",
+      "date": "2026-12-23",
+      "title": "Ile zapłacimy za gaz w 2027? Jest decyzja prezydenta, bez niej rachunki wzrosłyby o połowę",
+      "title_pl": "Ile zapłacimy za gaz w 2027? Jest decyzja prezydenta, bez niej rachunki wzrosłyby o połowę",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbEhzZlRtX05xZTQtcVk4a1JvQ0tCclV2WlBhZmNJWi1qSVI4cFM2V1RzYWNhR3hsOEpEQmd5WnJGVjVVWEhPOE9oNi0xRlFUbjB2WTRSV0hUZEhCRGJyYUhldFlEWm9ZakloQm9SeXRZZG5ZRnJQZTBBVjBZLXJLVldWVldhdlZWMVVSOXRzMy0?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-776e15241496dc0c61",
+      "date": "2026-12-23",
+      "title": "DB ENERGY S.A.: Powołanie Rady Nadzorczej na nową kadencję",
+      "title_pl": "DB ENERGY S.A.: Powołanie Rady Nadzorczej na nową kadencję",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbjhIQm8tVWV6Sks1X3hoRUVxQi0wU1hFaDJQTGs2LWdMMG82d2FCUGlscU90cWE2NGNnSUEtZk9IdUJSYjctZ0I5XzJUM24xVGs0ZC1IcEN6R0luVmNuRVpfaFlsU1o4QW1YalhVZ1dLRXdLVElVb19uSDR5NWZaU0FfVEw3Y1llTmg1UkxoV3VhXzVCWGh1emJ4WVAzMkRPQzE0?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -437,6 +1396,180 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-75f13a30de6c1817b9",
+      "date": "2026-12-23",
+      "title": "Na sprzedaż – projekt farmy fotowoltaicznej o mocy do 65 MW – Września, woj. wielkopolskie",
+      "title_pl": "Na sprzedaż – projekt farmy fotowoltaicznej o mocy do 65 MW – Września, woj. wielkopolskie",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVXVDYXpCb012ZXJtQzBSOXJ5UDVhWERCTjdhLUt4UlNLU18wVENFWmpZOGtVdTRjR3NhSXF4cVVmWHBEQ0M2dXc1VVdkYV93a1NCMldtRkJNNnBGWGh1VGJCeDNZbVlwN3RMS1dGQ3BaTGJLbFFnOGxZclJvaDA5SUNjc3JpOVFvc2d5bkp6cW1Sa3llSjRzUXNYZVpsZDJVOS1lVXhYMTZqdVdVTnRjeDh0TURYR0EyTnNHMEFrY2tHZTgtd2JDSXZ0Q2g3X3hfUDY1cmYzU0I?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-739e1764656dddac9a",
+      "date": "2026-12-23",
+      "title": "MIRBUD wybuduje fabrykę elektryków za 1,6 mld zł. Kto zarobi na fabryce w Jaworznie?",
+      "title_pl": "MIRBUD wybuduje fabrykę elektryków za 1,6 mld zł. Kto zarobi na fabryce w Jaworznie?",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU2s1TWlQMGk4QVMtcndsM0ppbVA0V0ZoRzBsVXlnLWV5U3hQNzRHaW50Q2dLc2t3b2dyYmZ5clhBaXdJbmJXV1B1dWczQlZESjI4QTZmaXpWWFhYNlMxdlJJWGpja2l5MEs3enNsMzFld2RUQ2Z1bjZuejU5ZDJhZWxITjlZcG10X3dPRVZ0ak1naXVUVlRSQmJGYjRmTzY4WkNkX0lZRFRQcnIyV2NKTzZQWXJoSzRkWDFmSGNEbGVDcnFP?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-71015f320b3ed49375",
+      "date": "2026-12-23",
+      "title": "ME: PEJ otrzymały 8 mld zł w obligacjach skarbowych na realizację elektrowni jądrowej",
+      "title_pl": "ME: PEJ otrzymały 8 mld zł w obligacjach skarbowych na realizację elektrowni jądrowej",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "WysokieNapiecie.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONjZqR1RGcEtrNW5WZ3BrNDdhNkNPSF9yNGQtMk9JYmQzeDZMZGpvakQwRmluQXVQNWc5dzZDNko5YzhBRmEzRGhhUUxBb2J2OEE0ai1ER1VUZlZ6bVZXb1dIN292V2VTSGFhRE1GcUxfYjg0QWFvVlR0cE92aXBWcjF5ZXZ3RS0yVGlHNFdTaWY1dlVMdW5ISlBSRENjQXJqWC1lbHpSOGJwVkJZZnkwS0ZpTTF3SUpxR1VfX2pRUEFHbnNv?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PEJ"
+      ],
+      "publisher": "WysokieNapiecie.pl",
+      "publisherUrl": "https://wysokienapiecie.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "19"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-6f9a50867bbf8889f7",
+      "date": "2026-12-23",
+      "title": "Świąteczne tankowanie będzie droższe. Znamy nowe ceny maksymalne paliw",
+      "title_pl": "Świąteczne tankowanie będzie droższe. Znamy nowe ceny maksymalne paliw",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Od czwartku do poniedziałku włącznie litr benzyny 95 kosztować będzie nie więcej niż 5,93 zł, benzyny 98 - 6,57 zł, a diesla - 6,97 zł - wynika ze środowego obwieszczenia Ministra Energii. Ceny maksymalne wzrosną zatem o 1-7 groszy w stosunku do tych, które obowiązują…",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/swiateczne-tankowanie-bedzie-drozsze-znamy-nowe-ceny-maksymalne-paliw-9243715.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-6b91a43af4eb10b0ee",
+      "date": "2026-12-23",
+      "title": "Konkurs - korespondencja elektroniczna się opłaca",
+      "title_pl": "Konkurs - korespondencja elektroniczna się opłaca",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "gkpge.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVHRwR0cyU0xVZzRnMzY3eVBaMHQtVjdVRFc4OFJEem9KNE5fMmZfLXNzVHB2akd4ck1oeUtRMl9PWUtiV2lWT3JvVEhqRXZCTjFkTFM1emNzRWN6emUxX2MwMlUydzhuVjBzcURkQ1E2Q3NvV2RKS2I2cnFtU2tHVk1TUEJJQlREX0FqSVpTMndmU05vdG9MV1lvRG96dw?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "gkpge.pl",
+      "publisherUrl": "https://www.gkpge.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "50"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-69c57f77217d4e997e",
+      "date": "2026-12-23",
+      "title": "Poland issues PLN 8 bln of T-bonds to recapitalise nuclear plant developer PEJ - MinFin",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMXFhR0pWN293Yl9zeWpOZHJpbEhCMDZaZ2FhY09xX2NOTmZBSjNjMXBodlJSWEZFZkRnbDF3ZGZJbGNxcUFib1ZZRkczSUxhTjVIT3RfWGF2WDA4WXFZYXZKTmpIVmVmakZ5SmY2VjBKbGNnVk9BRzBQckdWSk1UWFpfbXZzNGkzOEFlYmxUTnlsNWNWbkV4WjlQTWJhWlUzZmh0OFZmTlpObHZ3T3FOb1hnX3hvZDQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PEJ"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-66319c5e0eb41dcfa0",
       "date": "2026-12-23",
       "title": "Nie przewymiarowywać pompy ciepła? Ten producent stawia sztywno na 4 kW i współpracę z gazem",
@@ -466,6 +1599,180 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-65a1b3be4aae5e740d",
+      "date": "2026-12-23",
+      "title": "Orlen wybrał firmy, które zbudują farmę fotowoltaiczną na potrzeby rafinerii w Płocku",
+      "title_pl": "Orlen wybrał firmy, które zbudują farmę fotowoltaiczną na potrzeby rafinerii w Płocku",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZjJRSWhrb0JiRXAtWGpLS2FhUHVrWUVvclVNS2c2aTFvWmduUmFnS1ZqYmEtU1ZwVWVpRE5mbVVNU0hqVzhWTTRna1FqTVVobnhRaGV2X19MMGN0Q2JPNFZBT0ZjVHlqZmZ3ajVtamRYRUpQa1VoeVg4ZTBRYjd3VjZDaVZNVl9KQ2NuM1BQYkRQRFRXWnUzWnYyQUNmY0FVX0xac1ZkeDVFMEtrOS1VSkJZUGNDWEZ4bkp0RUpCZ1Bod0RSd1ptcUNTNkVNN09temJYRjBndlE?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://oze.cire.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-658ea41fe147a579c7",
+      "date": "2026-12-23",
+      "title": "PGE coraz mocniejsze w magazynach energii. Przejmuje projekt ogromnej baterii w zachodniej Polsce",
+      "title_pl": "PGE coraz mocniejsze w magazynach energii. Przejmuje projekt ogromnej baterii w zachodniej Polsce",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0F5QzcxM202SGZxV1ZBcUhIQzdGQlhjZWpXLXBpQmVQZzRYTm1uMjBSYU44Rl9BdnhqMmtJUTZSeFRYbHlCWWhpYnRLYnhiRlA5SExjd2FFc2ZYZEp4bjk2XzdnVG1CNDVEUm9rVkZndzFqWkxJNVcyVnM2dXFBYlZjSjF4OUhmdlBTM21SSkpoMThVLWVR?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-61253feb59d5339f1b",
+      "date": "2026-12-23",
+      "title": "Strona 2632 z 2632 - Wiadomości z rynku energii odnawialnej",
+      "title_pl": "Strona 2632 z 2632 - Wiadomości z rynku energii odnawialnej",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yc0tTQlcwbXhEWlU2VE12d3BHdk85TTFwNmxLZHZMVklXODNmUnV6OGtIVkFlLVJmalZFeVRCYWt0OUpaT0hEellSV2tEaHM5X0x1TmlOY3A0eFIwTmgtNQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-5e89b51268d83cf0f4",
+      "date": "2026-12-23",
+      "title": "ORLEN stawia na polskie firmy. Krajowe konsorcjum zbuduje farmę fotowoltaiczną dla płockiej rafinerii",
+      "title_pl": "ORLEN stawia na polskie firmy. Krajowe konsorcjum zbuduje farmę fotowoltaiczną dla płockiej rafinerii",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "ORLEN — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQeEFvdlBXSzF0Sm05UVUtMHVvQ2ItenBHYmlBQXZXRmtXWXpPRVl2R2ZpY3dhbFRnbTZfNVgwVzgtSjZnWFctc2RrRHpnNXdvYy1wQmVfZGhVV1c0U0U3bjRUMmJVOEhQV3Y2VU93ZUYxRXNmQl81NlVzRnJVeFBSOG9faFVBMDZud3VrZEJjUFA0WW1vZjdubERZaU9FOVNjLXVLX2hxbGJYU2lnMmRQaThkakM3YUtvZThEQXA4SEhJcDVZX0E0c1dXblNxWGFCbjRYdi1Kcy1wMGNqMDhNX1N5RTZKcTItS0dxZW4xNFdJcE5IVnc5SXM0eVhURkZUd0R4cjBFY0llZUVwSHE3X0tqVQ?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "ORLEN",
+      "publisherUrl": "https://www.orlen.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "53"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-5dbbe6cd0c2c3951c6",
+      "date": "2026-12-23",
+      "title": "Taniej na stacjach Orlen od 24 grudnia, ale jest haczyk za 5 zł",
+      "title_pl": "Taniej na stacjach Orlen od 24 grudnia, ale jest haczyk za 5 zł",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Orlen wprowadza świąteczno-noworoczną promocję na paliwa i ładowanie aut elektrycznych na stacjach Orlen, podał koncern. Rabat na litrze benzyny i oleju napędowego sięgnie maksymalnie 35 groszy, a na ładowaniu 50 groszy za kWh.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/taniej-na-stacjach-orlen-od-24-grudnia-ale-jest-haczyk-za-5-zl-9243731.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-54ef155744a9b0b0f3",
+      "date": "2026-12-23",
+      "title": "Orlen wybrał konsorcjum do budowy farmy fotowoltaicznej, która zasili płocką rafinerię",
+      "title_pl": "Orlen wybrał konsorcjum do budowy farmy fotowoltaicznej, która zasili płocką rafinerię",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVmNnbnU0X1N6b2JQeVgtR1pFM25Cakc3b0xyVlBJWTk0SXFCX2JxODNSdzUxYzJ0ZExWNEZEcXJ3U1U0ZEVkWDJsVXJDWUJ5WVR2eFFvQzdSUk1MSmNiSkZsamZMMmlySEpmYnlRUFdvWl81TVdDMzM0OFFzOHA4ajhSWS1aYjJyYTduZEF6ZXdlcEtDOEZjaEgyZjNTZVczV2FFYUhyc2hTRDNnc2M1U2Y1cnk?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-549e35829788f75a25",
       "date": "2026-12-23",
       "title": "Magazyn energii stand-alone: ile zarabia ME Brzozowa?",
@@ -490,6 +1797,64 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-4f3017ce13485510ba",
+      "date": "2026-12-23",
+      "title": "Przy nowym lotnisku krajowym powstanie kompleks energetyczny Port Polska Energia",
+      "title_pl": "Przy nowym lotnisku krajowym powstanie kompleks energetyczny Port Polska Energia",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTS16Y0ZJc1psU0wxSTlPNk5HN3NnWGVkX21hMV9SOURLaGlqc0VKMjZpQ1lBVThqQ0IxX2JOOFFjQ19VNVJ1YVdqaEpYVEVMRG1xR3dYZWRORGxkcVJvMml4eVZxU3BFM3Q1cmVUQ0M0bGhyOE9xTE5LVEVyMVNTbGFLY1V3a0JoWmJmaFdONG5kUmNsR2FQMDJEN0NSNkVfRU1KTG1rU3FHUTNyS0NsNnN5eDlJcU52NGVyMUw0MEQ4cEFMbjJ2RENmT19hdmtqLUtN?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://www.cire.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-4725617ef9447bf54b",
+      "date": "2026-12-23",
+      "title": "To Mirbud wybuduje fabrykę aut elektrycznych. Umowa na 1,6 mld zł podpisana",
+      "title_pl": "To Mirbud wybuduje fabrykę aut elektrycznych. Umowa na 1,6 mld zł podpisana",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX1lSRU84ZUtLelRKeUZiWkRTN3lESzE4SE1iVmttckw5YVZGX2RLVldFc0ZEay1OaU9hd1JMMDN1cW1BemN3YkszSjY4U3NheEZWY3dheXVYZnJZSi1SYTVFU19Ddld1eDU5TExVUUM4QWFSbzdHaXU5dFJjR05sUDlvZDBOakY5WGpYdDNnYVhGbnRJVDlVU0ExV1MwNExCVXVWZ2hWSzVZM2JaODBWbGdaSDNkLTZ4Q2lzdmh3?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -582,6 +1947,296 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-3a911a6989b866abd4",
+      "date": "2026-12-23",
+      "title": "MF wyemitował obligacje za 8 mld zł przeznaczone dla spółki Polskie Elektrownie Jądrowe",
+      "title_pl": "MF wyemitował obligacje za 8 mld zł przeznaczone dla spółki Polskie Elektrownie Jądrowe",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeVo2TVdWUS1WWTBnZTBQWU15UTYtaFlIbWE2c0ZxQkpzeVR4VDRlV3pfNjRHOUNpZzlRa2o2emZwZ1lvakQ3QnB1a1Znd2FlNE1vZ256WFZ1SkU3TWdfVW9NQUo4Y25XSGREbXRHYmlRR2J2dmVOVUZMb0dZQUxWQS1HNWxCSG8yYzZsNmNzU25nTVMxWC1WWUNaUHI2ZFB0cmF5TnhDTFBQNUM2R0FLNw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PEJ"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-39b0f039b0dfb11db4",
+      "date": "2026-12-23",
+      "title": "8 mld zł na pierwszą elektrownię jądrową. Państwo zwiększa finansowanie",
+      "title_pl": "8 mld zł na pierwszą elektrownię jądrową. Państwo zwiększa finansowanie",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY1dvQm1reWl3dk4zY2N1UHlTYlpOWXV3SDBaMkhreGZHTWRpVlkzWlJBQXVEUkRrZ1l5ZDFqV2hoWTkwMWFaZHhOZ3F1bk52V3BQcENQeTVaYTV6Rkh4QmRlQUhjMmR6ZFhuUkQzeC1DWmtNS2dSRFVXYlprZko0R2VkY2dua3h5YWdFSEMwdnBsN2NfcUdjQXhVS0RsQm1ZY2M3ZnhzU2h1cGM5ekhvSA?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-354cb29029acdb8008",
+      "date": "2026-12-23",
+      "title": "ME: 8 mld zł na budowę pierwszej elektrowni jądrowej. Ogromne wzmocnienie finansowe inwestycji (komunikat)",
+      "title_pl": "ME: 8 mld zł na budowę pierwszej elektrowni jądrowej. Ogromne wzmocnienie finansowe inwestycji (komunikat)",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVThiM0E2alVNY1NaQ3FGRGpqS1JQWTRoRWdXY0Y5dlhSNXNlM1N3U3A0a1g4cXpTUm4tV29mRzBzcHJUSGVmakNtWm5LTXpmelZjZjJwSUVjS0tRU2l2R3RsUFRmTlV5bnBUbFZzM001S1AxOUV1V3I4bFl5VVI3bGo2a1k2aGx4Ym1rbFlCNzZENFRPX3p2bl9INmE3WDFWZGE3bFRaanZ0Q2FlaGJibnRtWVVvTDIycTVianhfazFHZmg4VkhpdUtNT0FUblA4NzVWSzFvdw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-344ec94d23372d63ce",
+      "date": "2026-12-23",
+      "title": "Grupa energetyczna Axpo: wykradziono dane polskich kontrahentów i pracowników",
+      "title_pl": "Grupa energetyczna Axpo: wykradziono dane polskich kontrahentów i pracowników",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWjg4UFNWYjdXcnZFSFNSUnF3eHp1MlhxNktDQW1zZXpKNXZtUl90Uk9Gc196RmgweVdBNlZkWmZDS0NUMkw4VW5PN2RqbkRDSU5FdHBRUjZNNi1aTjg4SlJVNEpLSkQ1anlleElFTEN3VGRXWXNweHBzV29kRU9FWDdzb19LUVZBck9fZ21UaTdwNVBYaWZKUlIxWnl4VVlSUmlSdWhXam44ZHA1SW5RSlBna1A?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "AXPO"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-33d8f15a9d880b09f3",
+      "date": "2026-12-23",
+      "title": "Wojciech Orzech został tymczasowo powołany na prezesa Polenergii",
+      "title_pl": "Wojciech Orzech został tymczasowo powołany na prezesa Polenergii",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "WysokieNapiecie.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVVFvSS15QmJxa0xORzliNU14R1F2MTJHMTNrVXZISE5OSE1UZUFWLTFtekJkNV9jQk5vc3dtQ045M1E0SFJITTNMRExTTzZpaHVIcFVqZC1iRjZuVUpwYnRjTUViWHhnRXBpeUFLQUs2ZnR2Um5DYkNZdVFoQ0Y2TlB5ZTg3S1JrM3hybGFaek9vZlVpSkUzaEdDTmlsOGNMOFY2WGJ6SDdjVlk?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "WysokieNapiecie.pl",
+      "publisherUrl": "https://wysokienapiecie.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "19"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-30a2364b9b549765ab",
+      "date": "2026-12-23",
+      "title": "PGE pozyskała 650 mln zł od EBI na rozwój magazynów energii",
+      "title_pl": "PGE pozyskała 650 mln zł od EBI na rozwój magazynów energii",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "gkpge.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUmQ3R1Y4VjFEZWsxWGNCcHFLdW5WaDY4UUc2SE5aOWlBUlFvdER5UnRaaFVxajRtZGhLNWJuTVBNR2FRR0RLNWFjVW56TDdqdVJZaHdqNjlnM0pmQjN4ZUtTcmE0N0g4aURwRjZEbzdwQXNLSG5iaHVkWGRzTlJlaFI2N3NxbzdROGhKR1g0Zjg3T0MwNWRZMzA0cTl1Zkd1OWdKaU9Nc3lsajJfTlV2YnNwUHM0S0dQUEJSNlFuUkZ0dDZjQ0Zydi1lSVJhUQ?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "gkpge.pl",
+      "publisherUrl": "https://www.gkpge.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "50"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-305747913f036513cb",
+      "date": "2026-12-23",
+      "title": "Polskie Elektrownie Jądrowe rozpisały przetarg z komponentem \"local content\"",
+      "title_pl": "Polskie Elektrownie Jądrowe rozpisały przetarg z komponentem \"local content\"",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQemVtNE1XY3lIc0JnX2pSUzNrR25mcUVGb2hnNnJlanR3ckVRSWpFeW5GdmFBYXJWZV9fZEEydGk0QUQ3NjVhSEZfWWhWNUx1QWxfWVBLb3h5dzJWZy1mRTlqWHlHNGFVWm9PRlBaSVRSMXhZSHJ6VDZnLWFtVTRsX2R0dGtjTGdqNlhOZXQxZHBCaGx1dmxIblZwZ181N2NHdFlqNTBrNEFKSVZxVzdQcVpCZjY0aWpjV1dTWVhYOHI4T0xqZDVLYkR6WEhKV0F2T2pwakl2Mm80QXJrclA4?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PEJ"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://energetyka-jadrowa.cire.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-2ec081eb1efd62aa41",
+      "date": "2026-12-23",
+      "title": "Sprzedam / przekażę gotowe Spółdzielnie Energetyczne z wpisem do KRS (woj. małopolskie, Tauron Dystrybucja)",
+      "title_pl": "Sprzedam / przekażę gotowe Spółdzielnie Energetyczne z wpisem do KRS (woj. małopolskie, Tauron Dystrybucja)",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sQzNfazU1SnpEeFB1Ym9aVk9icVVyNUtwNERwdEg1emFSUHhwZHB4dTRGUkZKYjNRMGVhNFVvYkt2ckFFRm5GUE5DY3NhemN2Y05MSDVocDNPRUNuRmFqS1NkbFZ6SDg?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "TAURON"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-2d0f349fc8ed291021",
+      "date": "2026-12-23",
+      "title": "Nie tylko umowa, czyli jak firma GEN-I tworzy wartość dla właścicieli magazynów energii",
+      "title_pl": "Nie tylko umowa, czyli jak firma GEN-I tworzy wartość dla właścicieli magazynów energii",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUWhXak5jQnRoYU1uRExDWXJMZ0syeU9hZ05CTk91YXlqT240bW13WDhDdFBlYWpKekgwbFJqa2pYZ0ZoX2JYUlRHQ2xxdDJtXy1lNjktbGNsbTVEaGJYSXpCZ2Y3QmRIZllRc21vZnNkZGp0bGR6Y0ZYZ1RiSE1ZaC1qRVZjNUZiWGVpVXVMR2JROExmQmJRV3o4Ul9TREZ0LXN2SVVHcE11OHBSMXppRWFReEZ0a1BKUXl3dm5iSQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://www.cire.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-266c5654e966245437",
+      "date": "2026-12-23",
+      "title": "Minister Energii: od czwartku do poniedziałku litr benzyny 95 ma kosztować nie więcej niż 5,93 zł, benzyny 98 - 6,57 zł, a diesla - 6,97 zł.",
+      "title_pl": "Minister Energii: od czwartku do poniedziałku litr benzyny 95 ma kosztować nie więcej niż 5,93 zł, benzyny 98 - 6,57 zł, a diesla - 6,97 zł.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdExsa240VjQ0eTl1LWNrQ25MX2JGS0NQVUVMNmJFUGdxSlRvdzI5UTVGcHpfMjJyX2Rvdlo3dDY1OVFKbEFCM2dEckZIaHZMNFUxWGkxSVltc1VQUFE5bUxQM0dKbnZoT3RmcjJRbmNQU050RGtlNWNtZXBEeDdZa3o0bF96ZklZOEtldWFQNVJCOG9Bblh3bUNuYjBJX3lYM2lqcVd5ZU1JbzRfQWt3SXFOanYzbjVXTEFvc3hTWnhZUzVYemw4Z0MtcS1RNXJWNFZfdWQ3RDIxVmZ1a1NyZmJmY0ViWWJBbHlBcjlnakM1QjlKV19DbDBB?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-2561e704bb2f8a95e7",
       "date": "2026-12-23",
       "title": "Problem z dostawami węgla do elektrowni. Na rynku brakuje wagonów",
@@ -611,6 +2266,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-212bc4f5b85db7f260",
+      "date": "2026-12-23",
+      "title": "Janusz Pietruszyński. PGE kupuje projekt magazynu energii o mocy 202 MW - SERWIS INFORMACYJNY CIRE 24",
+      "title_pl": "Janusz Pietruszyński. PGE kupuje projekt magazynu energii o mocy 202 MW - SERWIS INFORMACYJNY CIRE 24",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOGdvYjRwOU04REFzTjF3V2p3R05Dd1RxeEdDczI0bi1jbmk4NElMTV9qTnAyWE5aY0xycTVJNmNhR2ZmdDZkMDZnYmJhclFWT2xUbGd1N3dXR2J3OVhpOXVnYlBPeEQ3eVVkS1lPNFRKZERjQUotUzdJc3hiZ1IyYzVLZGw5Mk53dW9hd2FOQUc2YWpNR0NfMFpqOUF1UnBkbWxvS1VSWUQydw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://www.cire.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-1d0efff47c0820d651",
       "date": "2026-12-23",
       "title": "Znikające moce w polskim systemie energetycznym. Instrat apeluje o dochodzenie",
@@ -632,6 +2316,35 @@
       "publisher": "Gramwzielone.pl",
       "publisherUrl": "https://www.gramwzielone.pl",
       "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-1b1efa2714139b27f6",
+      "date": "2026-12-23",
+      "title": "Dostawa i wdrożenie systemu EMS dla magazynu energii 10 MW / 33,44 MWh",
+      "title_pl": "Dostawa i wdrożenie systemu EMS dla magazynu energii 10 MW / 33,44 MWh",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IVkdSNnNrYVplU2R6bkxWYTk1eWhhNWdUdFVJVEkzeTFNSXV3SzFkWUpXWkVGQjlUd3h1VkZuSHV0TTFReTdUY2R2WExRM3d0VFNUdV80N2ZwcnBxVnNfUWRVMA?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
       "reviewed": false,
       "sourceIds": [
         "22"
@@ -669,6 +2382,64 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-176b515e9f8c7cb86b",
+      "date": "2026-12-23",
+      "title": "Komunikaty ESPI dla DBENERGY[DBE]",
+      "title_pl": "Komunikaty ESPI dla DBENERGY[DBE]",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObEVwemNUNWVTa2xWVFQxUDBVM0o5RktnYkN5SGYwWXRQaUlIb0k0aEJIMEZzVmJpTTl0aDRCY2I2ZGplY09DT0RxMng0czg2eGREVkc2cDJfQXNNc2tDX3J6bC1uOVJJbFhMenNyZ1NyVklaWXpHdU00cUtJVWJZNmVvd1BPNDdk?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-1576ee58b5cca0d2eb",
+      "date": "2026-12-23",
+      "title": "EIB and PGE power sign PLN 650 mln battery energy storage financing agreement",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQTQ3UWdkR0lhT0REWlk1bEdHTE8wV1BYS21VMlJhR1VKeENpcnhVdHZ0ajg0LUNmeDFqbndBa0oxTG9LOFBPZTJCU240ZDFzQ2txWEsxbzltT2pBZjQwb05ETEhPRzM0Y0F1UUJieGhmbFVibTdsR3piOU9Cbmw5eW5ySzNXNGNRQWdLQkZLVDJ2N2hJcXlUVFExeHl2cHVtSFI5cWlpNGlhUndoX0pBTER0MW9MdEU?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-1560fdbe6aaef2322d",
       "date": "2026-12-23",
       "title": "Notowania metali bazowych, węgla i paliw",
@@ -693,6 +2464,210 @@
       "reviewed": false,
       "sourceIds": [
         "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-140b115d5e5f3feae4",
+      "date": "2026-12-23",
+      "title": "Ponad 50 proc. energii elektrycznej w UE pochodzi z OZE. Fotowoltaika na czele",
+      "title_pl": "Ponad 50 proc. energii elektrycznej w UE pochodzi z OZE. Fotowoltaika na czele",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTnc0MlhJMVJMc0NoOXA3clZKUl9LNUV0LTl1M0xCajNUaEc5SVNDSllES0NjSVhfU25kaEtoQWEydzY0YVY2ZzlTMlphUFpzb0dSM3lldFU0MFA2X2pKeW9XeGJxTnZ6SlpUQnN4RURqcy1zSk1fYkRBLXlhS1VCMFJlNG9YVW1oQVhqaDhlNG1hSVdlSng0SS0yY25kTGhhZlFXNDU2SVZKWDJySld4dTY2NmU1Yjg?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-12953255f6049c4972",
+      "date": "2026-12-23",
+      "title": "PGE Energia Odnawialna podpisała umowę przedwstępną na zakup projektu magazynu energii o mocy 202 MW",
+      "title_pl": "PGE Energia Odnawialna podpisała umowę przedwstępną na zakup projektu magazynu energii o mocy 202 MW",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "WysokieNapiecie.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc0RmVFlyV2l4X3BYMFBISDEzRVBWQjhpZFZNUkRTdVd0ZDVmVjBQVGo3RG01WU15Mk9INDlVZFk2d2EwazlUR0VrYW51U21FTWpHMG1xSGxiVDlta05XSnM0WGE1SThuejdrbFAyb3I2S3NsOWF2c2g2U0k5c1M1UzJMVGF3WDdmN2RnWDJyY3B5cUF5bWJsbmJvR0FkZG9CYmZDYnhIb2NUT0RvaW51dkhlbDZUV3dPemJacmVhNkdHTGszNFRFQS13ZDRqWFVuVGlnSG02NGhqY09P?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "WysokieNapiecie.pl",
+      "publisherUrl": "https://wysokienapiecie.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "19",
+        "50"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-102db9ac51caba3c68",
+      "date": "2026-12-23",
+      "title": "Budowa zewnętrznej instalacji gazowej oraz wymiana dotychczasowego źródła ciepła na kotły gazowe w budynku Zespołu Kształcenia i Wychowania w Dzierżążnie.",
+      "title_pl": "Budowa zewnętrznej instalacji gazowej oraz wymiana dotychczasowego źródła ciepła na kotły gazowe w budynku Zespołu Kształcenia i Wychowania w Dzierżążnie.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "GMINA KARTUZY - URZĄD MIEJSKI W KARTUZACH",
+      "links": [
+        {
+          "label": "e-Zamówienia / BZP — source",
+          "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df610a-0fbb-6450-2a2b-3b0001dad19f",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "e-Zamówienia / BZP",
+      "publisherUrl": "https://ezamowienia.gov.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "45"
+      ],
+      "discoveryMethod": "bzp",
+      "evidenceLevel": "official_metadata"
+    },
+    {
+      "id": "src-080072be9c3ecee4bc",
+      "date": "2026-12-23",
+      "title": "OZE odpowiadały za 50,7 proc. produkcji energii elektrycznej w UE w III kw. 2026 r. – Eurostat",
+      "title_pl": "OZE odpowiadały za 50,7 proc. produkcji energii elektrycznej w UE w III kw. 2026 r. – Eurostat",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORW1yMzlYd2E1Qk0weHpfem0xU21QY0NEMG5Ed2RiV3ZVcmhDMW9GSFZFWkNlRHB0ZU44LU5vVlF5LXNZMm80cHZZMzFreV9lcTNwSFZPeXZxSTlZVEJhVlg0UXg4NTcyTFVLZFYwR0w3Rkk5NS1JbDM0MnI3Q01NZWtmckJzbVUwLW9ucVM0YVlzdVM2X1NEUzVkdjR4bHFwVlN4R0xRTTF2clloOG0wMElLMU8xMDFqRGc?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-06f1e13ab1c01c8618",
+      "date": "2026-12-23",
+      "title": "Cyberatak na giganta energetycznego. Wyciekły PESEL-e i dane z Axpo Polska",
+      "title_pl": "Cyberatak na giganta energetycznego. Wyciekły PESEL-e i dane z Axpo Polska",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNalI2c29PTzRodHozSF94T3kxTExwR2R4YTA0WUlqVV9CeTBSRGhpM3JuZy1USVZPS0Rzbjc0UUVZMy1IRjBoRGZ1NkcwYk1NNUtjTGNuMXJwX0lWcFp1Qlo3WkpBVTJNQTNpWEtCUDNPVWljUUlvZENkV1BCSkFHNnVTN2FCU1BMRjdOck9wNDZUT0NOREdoN083LW5tNXFxelBPV0NfTHhzMVZyZlFwNmI0R1FRZmNaLVBN?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "AXPO"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-04112c1e8dfe3824ed",
+      "date": "2026-12-23",
+      "title": "Orlen uruchomił świąteczno-noworoczną promocję na swoich stacjach",
+      "title_pl": "Orlen uruchomił świąteczno-noworoczną promocję na swoich stacjach",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNFBmV19XUHdta2lGQjRNYlhfZHY0aGprbm1FejY3OFJhNk1GZlBGVm9Qb09rY09QTGd3Njc4TExnUThHbzBpcU9LRnBVT3Z6VnM0SU5FZEwtdEt2NWhNWTJtV0U5VTZqZU1VS1dSQnNGQmZjbWNhOHZ5ZUlJY2Rvd1lfRU5WU0NUd2NCeTQtbG5QclFhWThwdTE0SzVfRm9JNmwwTzJoVFhjZVF2eXAtUEswODAzMmxKRVBqWVBuQQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://www.cire.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-03f35e0dc5a4c699c8",
+      "date": "2026-12-23",
+      "title": "Trump jedną decyzją sprawił, że świat potrzebuje węgla jak nigdy dotąd. W Polsce popyt też rośnie",
+      "title_pl": "Trump jedną decyzją sprawił, że świat potrzebuje węgla jak nigdy dotąd. W Polsce popyt też rośnie",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Rzeczpospolita — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWmdvdTVCNXVOdVBZOHVvanVVblNFMnI2OU9Pc3JtZzlSY1FlYlhjQzdoay1qZElHelF6cmJ5WTN0dGRndTg3Q3l1dFoxSldVMkZhUndzNnRLQ1FMTjFsU1BfQm9TVkpocUNIZXAwalpxYnJnZ2R1Y19TWGFfSWxaN1dob3RtNk5Fb0RmU0xpYk5rLWZmZ294Z3ZwX2o3MXE5NFZjRFpzRHBEbGJqZlFsbVRZNi1OOTQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Rzeczpospolita",
+      "publisherUrl": "https://energia.rp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "24"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -738,7 +2713,7 @@
       "links": [
         {
           "label": "Gramwzielone.pl — Google News discovery",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SVXZrNWNhd0UzVE13MGtzQjdSRk9OQzdFLUFhSlI2YVNGZEc2YmpWZkRkTXRWTlZEM1ppMHlXb29LZDB4ZENocHBLbWwzcTZfbllpLXF2Y08zSHB0Q0pvcjBWTTJRSG8?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOEwzOENrV2FlbWFUcXJrazNMNlJkSkw5Y3JoWF9qeUkycDdpb3dLclRqZThpUWxZMDR4bExFX1pRQVpFRjhMS2NwOWV0R3JmUXctSGpXcmJmbTFYUjkxTGFWMndvcWduTzA5b01UckVrM0J6U2pVZjZ5RnFyQ2pqWVhqUXNHUTI5T20wckRFcmRQaG1DVlFiaXU0RWJtVk9KSzktOVNkQlBGS1phUEgxMG9XX09hVDhRekc2WkU1b2RaUUJ0bkN5cXg5eTM?oc=5",
           "type": "press"
         }
       ],
@@ -1829,6 +3804,35 @@
       "evidenceLevel": "publisher_feed"
     },
     {
+      "id": "src-9d37e0f2dd69c85d28",
+      "date": "2026-12-22",
+      "title": "Kupimy działającą farmę fotowoltaiczną o mocy do 1 MWp",
+      "title_pl": "Kupimy działającą farmę fotowoltaiczną o mocy do 1 MWp",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQakR6TWpObzlVRGNnMXBvNm5MVHFNc0c2LTFtbkV0U1k1WmVBZFNIYXM2WmVpcThBV2xTRDhZUVFsRFMwdXVldDJmU2FKdlhDNW9vUC1CcXdJLURQeDhkMEktNEN4N3RtX3RwZ0VtTXdqZGc1TU9CdXBtMDdwbW1PVDhvVE12QnlDWXgzckE4Wm1uSGF1WmZ3aWRLM29oUG56a29yelJ3RTRtOVRmMlBLVg?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-9cce1321ffde655650",
       "date": "2026-12-22",
       "title": "Odporność energetyczna miasta a sytuacje kryzysowe – głos spółki ORLEN Termika na XXI Forum Operatorów Systemów i Odbiorców Energii i Paliw",
@@ -2699,6 +4703,36 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-5cd3838683af704eb9",
+      "date": "2026-12-22",
+      "title": "Rozporządzenie Ministra Energii z dnia 10 grudnia 2026 r. w sprawie szczegółowych zasad kształtowania i kalkulacji taryf oraz rozliczeń z tytułu zaopatrzenia w ciepło",
+      "title_pl": "Rozporządzenie Ministra Energii z dnia 10 grudnia 2026 r. w sprawie szczegółowych zasad kształtowania i kalkulacji taryf oraz rozliczeń z tytułu zaopatrzenia w ciepło",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "ISAP — Polish law database — source",
+          "url": "https://eli.gov.pl/eli/DU/2026/1757/ogl",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "ISAP — Polish law database",
+      "publisherUrl": "https://isap.sejm.gov.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "5",
+        "7"
+      ],
+      "discoveryMethod": "eli",
+      "evidenceLevel": "official_metadata"
+    },
+    {
       "id": "src-5a5324f8ed77bc82ff",
       "date": "2026-12-22",
       "title": "Ukraina odda ziemię pod wiatraki w Czarnobylu. Czy to bezpieczne?",
@@ -2971,7 +5005,7 @@
       "links": [
         {
           "label": "CIRE.pl — Google News discovery",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTVJmZ0RKNDNrUGJLeVFxdnh4RU1YTzZ6b2hXTXlUVjJjaG5KT2VNczNHdXphX1J0WW5hRG9NcE12TS16SFZSOF95RE5hbng0NzU4YUdFSUQwNUpLOWZMcktVUjJDMmpzc2VxRXlFMEZsMTJHTHVSN0pHMVc4clBGOFJXU0s1bzZIZndCZno4bHEtdlJOVU1FeUUyQm05RGdNNXhUWWh0LTk3VEpmcnljbmlHenR2M1RZWk5JYkZtT28wSDcyXzhvZGNlNmNNb2UyVlA5NlNzTndJbVE1cnF1ZEJEd3lMNXpPQnJVdXFZREdoUmRac0NDaXFxcXk?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcDlNVHBIZTFkTG9aZzVNbVNxRkFZNmlIUVpLZjc5cUZmaUNFa1pjSWZHVk9sS29DdzZjaXVOcFQ5dnhrejR2WEZhWmg4a3pWWHI3YUFPcmdBTnAwVHl6dmJfWHl0WDBFUTBjdnJ6TkFnZ0ktWHdfMl9rTWZXMFR4MGhfMFoyRHRhc0lmMzB0aEhBNXNqbE1jZ3VSMFF4eUkzS09mY0NCeXVwMGRPM0FwM3FaNXJyMzl5Y1VQRHR5UklpTTQwYVhsRkR6cGctcEJuYjY5ZDlQZUl3aXZKTVZwdVA0Y0Nvdw?oc=5",
           "type": "press"
         }
       ],
@@ -2979,7 +5013,7 @@
         "ALL"
       ],
       "publisher": "CIRE.pl",
-      "publisherUrl": "https://telekomunikacja-i-it.cire.pl",
+      "publisherUrl": "https://www.cire.pl",
       "region": "Unspecified / Poland-focused source",
       "reviewed": false,
       "sourceIds": [
@@ -6725,6 +8759,35 @@
         {
           "label": "Polenergia — Google News discovery",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOamRJTk9SNWR5SHFUTUtTVlRsNTNSWVNqbjV0MVFKd29KRTRUS1Zsa0lLcGR3LWJYUWhGQndMby1aMnA0SWVMMkprNXdBclBla3pUWWh2a3ZvYllDejFESHdDN0IxN1ZJUHNPeVl2WG0zUGRfREUzNlYybXlfZ1VrSEtsUWJCUzBPV3ROYlZES1BTWU1xUkdVRjV4dzlYRGRBNU1zSGg5Vlk3UzgwNkJrS2szR2xhSHlMWVBMNFNCNm5EZzdN?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Polenergia",
+      "publisherUrl": "https://www.polenergia.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "57"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-1924c6b9bd3fba2f97",
+      "date": "2026-12-21",
+      "title": "ISSUER’S SUBSIDIARY ENTERS INTO CORPORATE POWER PURCHASE AGREEMENT",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "Polenergia — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSWM5eDNMbkZXMHE4ZDlScWZHaVIzZXVjMjdSWnVScWNMa2Y5YXhCd2tSazFYRFFtV2xRWjlQWDl6QXpETGc1LVo5UGVoWC1RMEQwSEpYZEcxamlyX2pTdllpSGFqTF9EQ01MdUhWdFZWQWtDWHVlaGwxemNTSDdDZ3V2Sy12NFVfVC15dGJ2dDRPSGJNTU9tVjMwU3pqUXR4SHN3N3hLTWRWQ2tvLXlzWQ?oc=5",
           "type": "official"
         }
       ],
