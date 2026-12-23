@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-23T15:43:21+00:00",
+  "updated": "2026-12-23T21:15:29+00:00",
   "signals": [
+    {
+      "id": "src-fb16490485f2ab4119",
+      "date": "2026-12-23",
+      "title": "Komunikaty ESPI dla ENEA[ENA]",
+      "title_pl": "Komunikaty ESPI dla ENEA[ENA]",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGN1Mk5qWml1ckJSdkF0T2xma0YzZ0J0Z1JzU0ptdzZJTk9ZYmFmN3l0M2V2UkYxOURlRFVpSzNMRFZiQTY5UkRMVFJ4d2w5cjFNZ3RoSTFDQkgzZ0t1TkR1R3dKU3RJanN1V1VmYTc0OEVYSUp6OExLd0lpUWktSjR2UmdIVkNq?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ENEA"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
     {
       "id": "src-fa70295a93580c00b0",
       "date": "2026-12-23",
@@ -84,6 +113,35 @@
       "reviewed": false,
       "sourceIds": [
         "26"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-f8df55fa7c08037e5f",
+      "date": "2026-12-23",
+      "title": "Kolejny cyberatak na sektor energetyczny. Skradziono dane Polaków",
+      "title_pl": "Kolejny cyberatak na sektor energetyczny. Skradziono dane Polaków",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Rzeczpospolita — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSERDWEI5ZGxjRGYweDFuWnVlUE5acENfV0tRQ3VSeWZtekMtdUo5eGRwbE1UemdqaFVRT1J6Q1B4aGE1LWhzLVNWRkQwR0R2RDJpUFAwUTZycE5MeHB1aDA5NWVjcmVnSzZBZ2ptVEFONGVMNUg4Qmx5ZDN1TU0xemdFUUxyUkhrdmxWTFkwRUFPSEtzUFktaU9yT0FxaThueFpHSWIzeTNYaVlBeG9zY2FPdktNSTg2NDZ5blBmZHVFTDl3U3c?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Rzeczpospolita",
+      "publisherUrl": "https://energia.rp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "24"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -408,6 +466,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-d875bfe212d8df24b3",
+      "date": "2026-12-23",
+      "title": "Aktualizacja dotycząca incydentu bezpieczeństwa danych w TAURON Sprzedaż i TAURON Sprzedaż GZE",
+      "title_pl": "Aktualizacja dotycząca incydentu bezpieczeństwa danych w TAURON Sprzedaż i TAURON Sprzedaż GZE",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "TAURON — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUGpIWDFzZG12OXdCbWdZTGozTEFETjE4QWdtb25NSWRNUDBLRjMzSHBJV1JwZ3hFTUZvMW5yTEZCdlZhcXRlLXBjejJndUVseTRDZUdueGkxVmdPcHpYNkhtUmRHaWQ2TUppcFRzei02T1gycjRLME1zdnY5RTNLOE5ONkliVnVhZTVRWFJIOVpOWkE0bEpxeFZXWUI3VTNhMDBMYVp3MkttbHZjbFNNMU45UXpDUDJhbDF2TEpDVkJHa1p5ejhz?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "TAURON"
+      ],
+      "publisher": "TAURON",
+      "publisherUrl": "https://media.tauron.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "54"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-d53ab7a776f792f474",
       "date": "2026-12-23",
       "title": "CPK i PGE wspólnie zbudują kompleks energetyczny dla nowego lotniska",
@@ -524,6 +611,64 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-c7a323de32b91a9f8d",
+      "date": "2026-12-23",
+      "title": "Grupa energetyczna Axpo potwierdza cyberatak. Wykradziono dane",
+      "title_pl": "Grupa energetyczna Axpo potwierdza cyberatak. Wykradziono dane",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Puls Biznesu — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTzdzaEYzcXVEM0wyY0M5a3NPUlFTS194dVMzQ3E4YjlNTkZFY0F4OWZlUXg4VkstdzBaaGZqSlBOaF9vX0tXWlF0Q0tjTzA5WERrQV91dTFFcHg4MGdoMndPejU0cG9malJIWXlmeVd2ZTYyOExmV2REcUVQWTdsZ1JiNkpHQU4yblVYa3MzQjU?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "AXPO"
+      ],
+      "publisher": "Puls Biznesu",
+      "publisherUrl": "https://www.pb.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "26"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-c6c94a926198f49c6c",
+      "date": "2026-12-23",
+      "title": "Pan Michał Łotoszyński został powołany do Zarządu ORLEN S.A.",
+      "title_pl": "Pan Michał Łotoszyński został powołany do Zarządu ORLEN S.A.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "ORLEN — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUzBMa2ZJWnRvdFphSE1hZTJxS1MwakpsX0pzSnZ2bXBBQVdGTG1TVGJKTENSY21CM1ZCUUlVaUdiMEw4LTNsa2RnSEJZQUQ5eXc0QmNCOFlyT1VHcWRhVExpRWFvd1VvQWptNjZjVHlldExGRzhzaFpHS2VVanNselBmQVl4LU9OUWRVbGNubFZodXFGUTBseTN6dHd6VGIwdlVBZkJUQ2hwVVNpa3hlSWdrcC05QQ?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "ORLEN",
+      "publisherUrl": "https://www.orlen.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "53"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-bfc2e60a5630ba3982",
       "date": "2026-12-23",
       "title": "Polskie magazyny energii zarabiają 2 razy więcej niż niemieckie. Kolejny zagraniczny inwestor wchodzi do gry",
@@ -548,6 +693,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-bf4947339c589b573a",
+      "date": "2026-12-23",
+      "title": "Raport_z_konsultacji_Planu_dzialania.xlsx - Polskie Sieci Elektroenergetyczne S.A.",
+      "title_pl": "Raport_z_konsultacji_Planu_dzialania.xlsx - Polskie Sieci Elektroenergetyczne S.A.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Polskie Sieci Elektroenergetyczne S.A. — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi-AdBVV95cUxOZ2FYZTBQUUpUSjQ0ellBWVJvMlZ6VG9PUzFfdEx6Q3dWMURJOFNzNkNUX0pOQTczb0FVTF9sWm9heU9QcVZMb3V2TmNGM3lvSnluOVBka3V2XzMtNGw5eUVNbExpVnlGRlVxdGl0Y1ZZV0ZsQ3Y4RTktOXhMT21Mc2l6RkRITXgwZ1U0N3Z3NUdzNWtmaDFXYTVORWFlaEVTNlRfVWtvd0F6RWdVYmd5V1FPc19pLUttbWxDYW5uZFg1cHFzYVJNc0I4WkQwYkJGSTY5OXZwaHRaa3MxbGxMaXdzel8zd0EyWE1VX1NqVmpBQWdwU01nUGdPRlphS3VIcFJWN3VPQ0g2cHQyTzNteFJBQ2Q2NzVUWVg3UmN3YWFwZURLcTJfZXpHVWhKU2xaeHdRMEZvWTJFbEhQZzRuRWZIYkZjTjRnWnFiTC1sNjVBOHE0dFktYWpmYjFwaEdEUEI2QkprS1piVFBJblFsa1hWcEQwY05uaUdVVHM2LTRsNTQ0VWhRY194UzFrdUpwODRtMngxVDh4c2lnYU9ldHdKNmlhc3B4cEgxY0JqLWkwQVF1X0VPMkt1MnpQVVVJbVgzTTl5dGYzeUwwUGgxZlBocS11dVBJYjlhMjFHaGhIdWhna0U4YW54VmtlLVlJUnlOTHZETnlmS3ZxZllzME1zTGJaNC1pY0trM1R5a0dKZ1ViR0N2LVFxcC0tWThfaXo0VEJSY194bU5HdHVMVHNib1BUSWllOWhIa2E1cnJ0UXUxTjdOaHBlRmd1NndNZjBaU2gyUFlGRjI3ZXUtOXhRaWRlOHpjQnJUUEgxZXRud2VwZWY2aEtJMnAwTE8zZjhFdlVZb1VQUjl6MldDbXIzYW5vd0k0RW4yYlBkanNIRWlKcGpTQ0lwV3ZwVVkxT3ZaLV9yN2tlNUJIMmJMNlNfaVVEbnp2aXVmSEhSSDdXcDBDSHB5SldsUVVCd3JaeTViUzlRNzM4c0VZX3NCYTJWM2VtTmozdktKTEYzZFZfR3B0SFF5azM0YjdCTkc4cUxhaVVxdDdsTTVDNkRxSG9rR2ZyWmJ0T0F6SHk2eDV0bVkxTnBVcldFUjE5X0dxX2s4LUFxNkwzTGFfdHRybjFfRG40MjBma1NHSWx2WG02eVJKSFNDOGlwV25ELXcwMlZJODI3VUZDWS1zWDRYRlhnZlZzcTN4SS15MnRFamNKaEtmRFZsWVBRMjdrdjV6Q1djbkQtTGo2UU9qRFAydGhBYUFIX0ZvUjl2Sm8ybzNDb1M1U091YXJuaEZscURuR19ZOFgxN0FoVUM3S0RwM3NEcURMcWNSZ3VudkVFM09KVkY0OEVjeA?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Polskie Sieci Elektroenergetyczne S.A.",
+      "publisherUrl": "https://www.pse.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "14"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -606,6 +780,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-b9655eff93eb8a31aa",
+      "date": "2026-12-23",
+      "title": "Michał Łotoszyński wiceprezesem Orlenu d. finansowych",
+      "title_pl": "Michał Łotoszyński wiceprezesem Orlenu d. finansowych",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdlV1THVkcnZFdW1OVVlLaEZSQmlGam1TY1lPWU5OV3czaXZZUEVMQVRkWXFPUUZIUVQyQWJQOGtpa0ptc2VZZklPM0tWTmpYM2xjNTcyWDVCNWdIajhSSUQ0Y1RCOG9XLXh1Sks2dEZLYmMwbmdmUEtnZlJld3l3M1J5T19LMkZWUDFRbHV6QzBYWEZKRlhsd2VHQXhSMm8?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -1146,7 +1349,7 @@
       "links": [
         {
           "label": "European Investment Bank — Google News discovery",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOEpjRVBocG9OX3YzWmJVM0k5azE2eWtqM1otNE9wYVFTazlCbkx3SnlpWXVrWGJoYUtXX1lvXzlScDdzMzBPbi1UT0JNSy03S28tV3ZDb3haWVkwb1RBT015VTVGM1JpVFNjbHA0WWZNckgyXzRLdWNCOU9pZkVHLXI3ekVnd1hNQ01qNm9tcmhieUg5WlVkMEg1LW52ZUczTWwtaHFPOG5nVy1KMkhVRUJHNmFWeG9neFFVaUhTZ1lscFQxeG5Kd1VtQUFaZ3pueHVHbWVGd09Dd0JYMGdLell6bm9nUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMlBrTmtERlRqcnlzWURsUGVJNW10d1RmNXhGdWNoNHJXcHBXWEVkblc4eUdUUlVzOGE4bl9wV3Jyb1NRckNIWS1neDJQSVVTZi1Pa3Y5ZTV6QlZPb1lNZ1ZnbzZzT1pYWVNRZlMwcDBZWG9qYk5QdG42b1BuOXl3OWlsNDdfYmhhaWpudHdDZVZrTmN5bmNSMzdzYV9fMmdwNGlya2NHREJOUlNxaXJEVkhROERaaHYyTXJ5VGZ4Ukdrb1ZyVHJNREZXOTJtVGFMTlo4eWhYdDVVMXp4aVFPZ0tMRWNidw?oc=5",
           "type": "official"
         }
       ],
@@ -1420,6 +1623,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-7431d15ee4cfcc1dbb",
+      "date": "2026-12-23",
+      "title": "Re: Wesołych Świąt dla forumowej społeczności Tauronu.",
+      "title_pl": "Re: Wesołych Świąt dla forumowej społeczności Tauronu.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT0xTME5iQ0l6MEx2ZnR0NjVmdHNzU2djSGhfUjJrRUk1eGNjcm1KZ0VxelhtLVVoejFPVl9RWlNuWnRJdGs3YnhabU1tS0JsTXJVS2JCYWxsUWVFTjJDRW05SDdTZ2ZrYVFKd0xKdlNFUDhkRlhNY1Q1a3N2anc1ZHNRYW81ZlNtTF92TlQ0bmt5R1dRemhXV2lleVp0MmlfTGE0?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "TAURON"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -1715,6 +1947,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-5e530e2f7a67c7c190",
+      "date": "2026-12-23",
+      "title": "energetyka - strona 151 - wiadomości i popularne artykuły na wnp.pl",
+      "title_pl": "energetyka - strona 151 - wiadomości i popularne artykuły na wnp.pl",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "WNP.PL — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fbk9pa2x5bnU5UUV3S0tlQy1ZUjdyWlQyeXZoWk9YbDU0TnpadFlNZmFBRm95MXljSDlmNzI2bWFwM0M1MXJKWXhCSU44cVFUNWFWVFMxUUVtOEFYZmtPRQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "WNP.PL",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-5dbbe6cd0c2c3951c6",
       "date": "2026-12-23",
       "title": "Taniej na stacjach Orlen od 24 grudnia, ale jest haczyk za 5 zł",
@@ -1802,6 +2063,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-5080df8cc18b1841e5",
+      "date": "2026-12-23",
+      "title": "Twoje dane wyciekły z Taurona? Spółka wysyła ostrzeżenia i radzi zastrzec PESEL",
+      "title_pl": "Twoje dane wyciekły z Taurona? Spółka wysyła ostrzeżenia i radzi zastrzec PESEL",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUnlhdEM3cHlON2daMWVjV3h3YVV3eTJPVkRPWmlrZVE3RFNwWG81RXU3aXBDeEtROHdYcjNReDhfbTdqcUlQUHdHUkxfMW1kZXRvWEp5bkVOcWthSXJ3Ql8zMHFVMEw2WVRLNEhiOHBIb3JoSHlvbzRkcFBqM202aENvLXAwT1JuNDhQb0F4c05UdzROdEZKWjQxTEVGUjhRVWRPOGZMU0gyQVFlQWItWVJhMjdDRHBWZkI3NGNB?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "TAURON"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-4f3017ce13485510ba",
       "date": "2026-12-23",
       "title": "Przy nowym lotnisku krajowym powstanie kompleks energetyczny Port Polska Energia",
@@ -1826,6 +2116,64 @@
       "reviewed": false,
       "sourceIds": [
         "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-4da0389fd0da96bc90",
+      "date": "2026-12-23",
+      "title": "CPK i PGE zbudują kompleks energetyczny dla nowego lotniska",
+      "title_pl": "CPK i PGE zbudują kompleks energetyczny dla nowego lotniska",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ3FrQ3lqMFctSVhtem44cnh1eXhSWjVpeW42YTdHTUpXcXItbWkxdF9MTnJETFhtODlBeTFiWUpCNS1vaGFoWkpWcXVpRElRbEFmWjJWM1NRUld2N3NZTWJGcFlqczh4Z0hXMVpBMmFKdkxQenlYWEQ3RmlyVXhFVU5WMHFDSDhQZHpKM3lwSU5tdE1BTEpXNklkb1U3THJiOXVpNldNLTc4LXFmemJPM0JzZ0RaNWdDV1d2ampJRQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-4a9d5c78af24b294e1",
+      "date": "2026-12-23",
+      "title": "Orlen energy picks consortium to build solar farm next to Plock refinery",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR25aTFRIS1ZEMVY0UXRtbUhhenc5VmdDRzFheHlqeG43MTFYbkFURGdFN3VISnN3dkw3ZFgyTEVRZlZlSkhoc1F2bUZwX0pFVDVLVzRFdnFHUXpySEJlUGZhTC1RVDhXbmx4SkFFRk9zdnhucnd1dUVra0xOd2d1SzlWUnkxTWM4eG5OOC1BY3Nsc1E2YVVjLUs2UDFKYURZYjNmTDl2TWE?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -2015,7 +2363,7 @@
       "summary": "Polish original headline; English translation is not available.",
       "links": [
         {
-          "label": "wnp.pl — Google News discovery",
+          "label": "WNP.PL — Google News discovery",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVThiM0E2alVNY1NaQ3FGRGpqS1JQWTRoRWdXY0Y5dlhSNXNlM1N3U3A0a1g4cXpTUm4tV29mRzBzcHJUSGVmakNtWm5LTXpmelZjZjJwSUVjS0tRU2l2R3RsUFRmTlV5bnBUbFZzM001S1AxOUV1V3I4bFl5VVI3bGo2a1k2aGx4Ym1rbFlCNzZENFRPX3p2bl9INmE3WDFWZGE3bFRaanZ0Q2FlaGJibnRtWVVvTDIycTVianhfazFHZmg4VkhpdUtNT0FUblA4NzVWSzFvdw?oc=5",
           "type": "press"
         }
@@ -2023,7 +2371,7 @@
       "cos": [
         "ALL"
       ],
-      "publisher": "wnp.pl",
+      "publisher": "WNP.PL",
       "publisherUrl": "https://www.wnp.pl",
       "region": "Unspecified / Poland-focused source",
       "reviewed": false,
@@ -2218,7 +2566,7 @@
       "summary": "Polish original headline; English translation is not available.",
       "links": [
         {
-          "label": "wnp.pl — Google News discovery",
+          "label": "WNP.PL — Google News discovery",
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdExsa240VjQ0eTl1LWNrQ25MX2JGS0NQVUVMNmJFUGdxSlRvdzI5UTVGcHpfMjJyX2Rvdlo3dDY1OVFKbEFCM2dEckZIaHZMNFUxWGkxSVltc1VQUFE5bUxQM0dKbnZoT3RmcjJRbmNQU050RGtlNWNtZXBEeDdZa3o0bF96ZklZOEtldWFQNVJCOG9Bblh3bUNuYjBJX3lYM2lqcVd5ZU1JbzRfQWt3SXFOanYzbjVXTEFvc3hTWnhZUzVYemw4Z0MtcS1RNXJWNFZfdWQ3RDIxVmZ1a1NyZmJmY0ViWWJBbHlBcjlnakM1QjlKV19DbDBB?oc=5",
           "type": "press"
         }
@@ -2226,7 +2574,7 @@
       "cos": [
         "ALL"
       ],
-      "publisher": "wnp.pl",
+      "publisher": "WNP.PL",
       "publisherUrl": "https://www.wnp.pl",
       "region": "Unspecified / Poland-focused source",
       "reviewed": false,
@@ -2382,6 +2730,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-17bcc4eb6256b19f37",
+      "date": "2026-12-23",
+      "title": "Prawie milion mieszkańców Kijowa bez prądu. W tle świąteczny \"rozejm\"",
+      "title_pl": "Prawie milion mieszkańców Kijowa bez prądu. W tle świąteczny \"rozejm\"",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Zmasowany rosyjski atak na Kijów, przeprowadzony ostatniej nocy i w środę rano, był wymierzony w obiekty infrastruktury krytycznej i w jego wyniku prawie milion mieszkańców Kijowa zostało bez prądu – ocenił dyrektor programów energetycznych i infrastrukturalnych think tanku Centrum Razumkowa Wołodymyr Omelczenko.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/prawie-milion-mieszkancow-kijowa-bez-pradu-w-tle-swiateczny-rozejm-9243810.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
       "id": "src-176b515e9f8c7cb86b",
       "date": "2026-12-23",
       "title": "Komunikaty ESPI dla DBENERGY[DBE]",
@@ -2406,6 +2783,35 @@
       "reviewed": false,
       "sourceIds": [
         "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-16dbd4414b432bec5c",
+      "date": "2026-12-23",
+      "title": "KA_nr_7_proj_dok_wyjasniajacy.pdf - Polskie Sieci Elektroenergetyczne S.A.",
+      "title_pl": "KA_nr_7_proj_dok_wyjasniajacy.pdf - Polskie Sieci Elektroenergetyczne S.A.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Polskie Sieci Elektroenergetyczne S.A. — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi-AdBVV95cUxQYnpyNmpDbDBHMEZwV0tfVWRRTnJSYnR5d21nXzZFRmJTWHQ3MW5EcTZvUHp6YWNtZUZlUHJidlBiS2NPaV81WV8ybTF5dXJIZ1VNeERxLWhZVGFHVHlrQ3AzTExFcUV2Mjd3UWRPNlFqeUFIMXBrRzFKNFM2Yi1XUnVSeU5acHdLX1hIeksxVnhfSGZfSnpxRWY2bEsxdDVXNDY5aEdiY19IZlA5OEtlMkpSczlaZ3BaRV8xX3htRExYNXVfeUhtdGpFN01NVGY5MTJldm5VQ3FneXhBWk9URWhneDNWZzNhMmVMdVhaOWpwMjAyeWI0OVRlN0o1N3FUMGNKNC1fbTNtaGJuaTNBUXAxYmhlWFNtSjMwQ0wzUE5YRkFnTkVBZTFtYUdfZVJZUnR6YjUtTjBDNC1DWTZQYkU0T2YzVERjTDlncE8wRE5ibEJuSUFWc3ZqRGpCS2RDQmNVblNFWDg1VDE5Z1g0VFRlMGtxNkdmLXUzWTluUjl1Tk50U0RrMEtPNHlEQk5ZWXRSZGt2VFpGTnpQT3d3dU1XeXRidEY3S2Jobk1QMGd2T1E4ZXdPQWtrb09QV1ZkSFp0N01wbGVWM3doVFE2U0RYbEZQUmVCU3ZUMUNzNnVrSTlzTDRBcENuX1FyUXVIOUYtVU9PUDhNQXRjdHZHeDdBc3R1NDlYRHNKajdfRXpqWFZReFhFTTBKQkpvUE5SQlFhX2NsYkluMnd4UUxVbWprZHE4QVcxSXlmOWxCVU1zaGNZeV9XcTZ2LXg3SEFaVWZubnZsTTZJWXV3SFc0Vk5FMU5SenljU2dLaEVaTHZndUFidXhkXzZCUFBJOC1fMXdxZHJtbnhyaFB2QmVWeER4VmJjZUJBWFpUdW9zM0tVYVRlUlJWSkxENVBFT2Q2REhuMzQzLVRwVHBZVllOTEc4ODJhejNFSlk0RTh3NkxFcTRJaWRsVmhoSDZnUGR4OFo2M0ZuUW5zaU9NOHczU1p4bng1WVhHOVhQTHZrYWpKUUFQbWxBN3JnRjd0bngzbVkxR1dFMFF4cTZXYWVzTUpHaUcyTE9SS1pxS09oVFFWMm8wd0ZmdHV2NDZrazhHRFRxOGswc0QtNVpxeWxNQkV3Y3QzX20zSHRFWmk0Uzk1WkxwM1FBMEFJM190eXJxNTVaUXNRMkFYRDgtaFZfUzBjLTJIcjFKR0wtLXE0WEZVNW5xOHZPaWcwaEtweGJQaTlSYjJEOWwxWGR0RHl2WmlHMDBuNFFsa3hubEpNVnJSRGp4ZmNDMjdGbVZwQ3VHYjdIekRZaXJOTlpWOG5VYXJTVnFsUDBfMjh6TVNBS3diWFhORkZzbQ?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Polskie Sieci Elektroenergetyczne S.A.",
+      "publisherUrl": "https://www.pse.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "14"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -2581,6 +2987,35 @@
       "reviewed": false,
       "sourceIds": [
         "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-06f85894b8038d0132",
+      "date": "2026-12-23",
+      "title": "ORLEN S.A.: Pan Michał Łotoszyński został powołany do Zarządu ORLEN S.A.",
+      "title_pl": "ORLEN S.A.: Pan Michał Łotoszyński został powołany do Zarządu ORLEN S.A.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTVI2ZE1rQnJCWmFHV3dyazFFbC1DSlFEemtubGdSaXJCWWp3T1Y5b0RRMW90cHVvWGp1U0xFTGh3UGY5eW9Wb3J2NEdJdXpBbDVwVk5Bdk5xOW5rS2VYbUwwbjVKWWNQSDFKclBlUW9PTExjNFhVRnM1SlZyUVBNQThoajF6WGUtRkZyLWxBaXlMSlVFcXIwdVJpZXM5a2dZaU80MHVKMGRBSWRFSDNmbg?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -2987,6 +3422,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-e6f2e254250a8b04aa",
+      "date": "2026-12-22",
+      "title": "Polish supercomputer Helios nearly triples computing power after upgrade",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "polskieradio.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaDRHQlFSdWxtdFNGUHhXTVRkOUUxaU1mRmFlTmMybUctaVM3S1psbThqQkNpdWhoN3hRZVFZX2VtbUI2V1dUaGVZQ2phc25yU1Z4eHgyMjBBUGJGdHZwZEFPTktHRjdCM3FPMnRQYXhtMDJJdXhTVEhaemFlTTZsYTZ0MXVBQzdVLWtscVBodmVxb2JPZmJ3NjA2NC1FV1BXMGZpblRZbkFieUZWcFo3dVVEZTBVQlpBN3NUTW4wa2dGeEU?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "polskieradio.pl",
+      "publisherUrl": "https://www.polskieradio.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "29"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -4844,6 +5308,35 @@
       "reviewed": false,
       "sourceIds": [
         "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-5166ddffea1fab701d",
+      "date": "2026-12-22",
+      "title": "Cyberatak był silnym ciosem dla Orlenu. \"Nie doszliśmy do stuprocentowej sprawności\"",
+      "title_pl": "Cyberatak był silnym ciosem dla Orlenu. \"Nie doszliśmy do stuprocentowej sprawności\"",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "WNP.PL — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUcwY1Q1RXpUUmI5RjY4NXZQTUtSVkdzSUlqZ29tWFJWN2hSRWtRb3dtT0h4OGxpcHFHUTJ4bmdfWkhzMV9ySDdlaldZTjcxQXc2NnpPX0lYNmpkQnJ3R0M4NE9zRFZQM3E3TGRSR2ZjN01oRWhiZVhpVTdlblU5X2V1S3MtaGREb3ItSEhGQ2JfQXZIVXBLRG0wSlpPVER5VGlSYTZLbHJMc2d1Vk9VSmwzbG82N2xXOHNDTjdR?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "WNP.PL",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
