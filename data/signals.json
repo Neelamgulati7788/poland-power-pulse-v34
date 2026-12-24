@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T16:23:52+00:00",
+  "updated": "2026-12-24T21:27:46+00:00",
   "signals": [
     {
       "id": "src-db5f4a1c3cb2c0947e",
@@ -54,7 +54,8 @@
       "region": "Unspecified / Poland-focused source",
       "reviewed": false,
       "sourceIds": [
-        "25"
+        "25",
+        "27"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -114,6 +115,35 @@
       "sourceIds": [
         "18",
         "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-b169fc04c4e4df5e0e",
+      "date": "2026-12-24",
+      "title": "USA: Odwołane i opóźnione loty, przerwy w dostawach prądu w związku z silnymi opadami i wiatrem",
+      "title_pl": "USA: Odwołane i opóźnione loty, przerwy w dostawach prądu w związku z silnymi opadami i wiatrem",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLUtma1daOGFoY1JXYVlCcUpJVVMwaEg3azJIT3BRUzBCejVMeTU3a21udWo2N3lwS1hpZm5uXzgtNGMxOHRncTB2dzU4cWxac1paSzZYbWtWazVkZFRlSzFEaFNPMFlpZjlidG9BWXdGa0dKTlhEdDFKUHdFR0JfU0JFcDdUbFNJT2p2N09BLVFWaU9hR2t1UWlBOVEzMzYtYUZBLXJObnpXWV9YaE5SVnFnQlN6Rzg2cFVJWmxVdDZYcGhCQ3ZTN1RZYw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -375,6 +405,35 @@
       "reviewed": false,
       "sourceIds": [
         "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-7211187646c065df95",
+      "date": "2026-12-24",
+      "title": "Magazyny energii w Polsce w 2027 r.: dlaczego o wynikach zdecyduje łączenie rynków",
+      "title_pl": "Magazyny energii w Polsce w 2027 r.: dlaczego o wynikach zdecyduje łączenie rynków",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZFdIMGJZSGRKQWRWSF9WcmJLUjBqYjBZNS1PUHBhSXlaY0c5bHVSVjBsbm9iQkxsYmtEX1lYMmVzWm5CdjJ6SnhwZDhfcWp3RGRwaTZUQlBQLU1XRnpWeFdBOFJ3ODJUbXVrRDNBOUhhTmpEMWdkcGVESm1OcTVqa0dJdElQZU9zWWZyWVpuMHQyYzhRNnBzbmRtczJpYVkyd1dWVHBNR0Z6WFVDRXRycHlfLUF1dnM?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://www.cire.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -4206,6 +4265,35 @@
       "reviewed": false,
       "sourceIds": [
         "31"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-e93c7cc5e7a8a80e70",
+      "date": "2026-12-22",
+      "title": "Poland's Orlen sells parcel delivery business to state-run postal operator",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "Polskie Radio — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcHZjaFdJbmQ3VkxGVzF5d21LUHVMTFc4RnVQNjJESG5mbC14UGNNR1QzSmlZazdKSHhXX05JM19zeEhnTkhvdXBlWlgxZVRrSzQ0WXVIeFNDWDFQSDZXTTM2V0FRekVERzh5eXUtYTlnSEd5WjBzRmN2c3pmYXUxemZsYXE5VjRyNDY4R2pILXpKR21TV0VxNEdybnQzWTJNTnoxaUIwdGRlbkRoclQ0eVh4VlRGYmRMX2N6Y2VlTHZqR0RZeXphTlln?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Polskie Radio",
+      "publisherUrl": "https://www.polskieradio.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "29"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
