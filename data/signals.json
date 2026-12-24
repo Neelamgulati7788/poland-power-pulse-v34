@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T08:43:23+00:00",
+  "updated": "2026-12-24T16:23:52+00:00",
   "signals": [
     {
       "id": "src-db5f4a1c3cb2c0947e",
@@ -26,6 +26,35 @@
       "reviewed": false,
       "sourceIds": [
         "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-d8d6531a4e92ddcc69",
+      "date": "2026-12-24",
+      "title": "Dwie spółki celowe R.Power mają umowę z Bankiem Pekao na 76,7 mln zł kredytu",
+      "title_pl": "Dwie spółki celowe R.Power mają umowę z Bankiem Pekao na 76,7 mln zł kredytu",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeFEza18zLUNtS0JKR3E4Q1RmaHB0Um1qZFBYempyQnVVcURyZDk4UHV3N3BmaUN0NWZUaWJ0S1Z6dHUwWk1xdzhMZTlTTnFZc3R4QmZFMWZiaEFKbG96VXR4QXBSU3p4eUxCWGFRd0xGekVYTmZwUVYwbHpPVTNsVmZhRU9SWl9ETnFYbDN5V01YWWdsdy16RG8wanZOeVd0YkpFdnM5SVFrQmYwalk0S2IwQQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -70,7 +99,7 @@
       "summary": "Polish original headline; English translation is not available.",
       "links": [
         {
-          "label": "WNP.PL — Google News discovery",
+          "label": "wnp.pl — Google News discovery",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMkY0c2lqbFJWMzlZTFNWUDdXdGNzcW5XdTlRak9XZlBlSkYydmp1Sk9MajFXcDZxMWYxOXYtaWtBR1g5RDRyQ0tuSEVyako1Tm1zUzhHRjZkX1VZVEUtMTA3V2ZYNm1KUWhIcnlMMDlVWXQ5dm42d1pyR0pvV25RX3djMnVMNUR3cUUzQWxDeXdGX3NPZVFEUEJXMmFqb2ZraE1jMVVQd0ZaTHI5ZFFB?oc=5",
           "type": "press"
         }
@@ -78,12 +107,13 @@
       "cos": [
         "ALL"
       ],
-      "publisher": "WNP.PL",
+      "publisher": "wnp.pl",
       "publisherUrl": "https://www.wnp.pl",
       "region": "Unspecified / Poland-focused source",
       "reviewed": false,
       "sourceIds": [
-        "18"
+        "18",
+        "25"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -234,6 +264,64 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-940d280440b84de334",
+      "date": "2026-12-24",
+      "title": "Dostawa gazu ziemnego wysokometanowego grupy E na potrzeby ogrzewania budynku Sądu Rejonowego Katowice-Zachód w Katowicach przy pl. Wolności 10",
+      "title_pl": "Dostawa gazu ziemnego wysokometanowego grupy E na potrzeby ogrzewania budynku Sądu Rejonowego Katowice-Zachód w Katowicach przy pl. Wolności 10",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "SĄD REJONOWY KATOWICE-ZACHÓD W KATOWICACH",
+      "links": [
+        {
+          "label": "e-Zamówienia / BZP — source",
+          "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df61c1-dbae-ff52-2a2b-3b0001dad315",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "e-Zamówienia / BZP",
+      "publisherUrl": "https://ezamowienia.gov.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "45"
+      ],
+      "discoveryMethod": "bzp",
+      "evidenceLevel": "official_metadata"
+    },
+    {
+      "id": "src-8343460613dab36bdf",
+      "date": "2026-12-24",
+      "title": "Gaz w Europie zaliczy najdłuższą serię tygodniowych zniżek od 2023 r.",
+      "title_pl": "Gaz w Europie zaliczy najdłuższą serię tygodniowych zniżek od 2023 r.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR284SzRKaHVMNFptTTdXVWFWTHBGSE1UbEg3N3ZWSF9NOG9jamhoendaQ01MTU4wbzM5VE41MjdXZnA1ODJRX3VKcHo4VTBhMk5sYXNDVXMydjRMdmhORzc1SEdUdUdDQktrWHpEOV9lWEJWbXl5eTY1eERqal8wUW1LT2RTS2tYYmRhVmR6amg0aFJQcGhJSWV6ajZpS1AzTHE5M2ZaS1VKbWM?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-7a9f3eee74e37fbb41",
       "date": "2026-12-24",
       "title": "Case study: jak sieć sklepów Stokrotka stosuje PV",
@@ -258,6 +346,35 @@
       "reviewed": false,
       "sourceIds": [
         "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-765c9795c5bda213cb",
+      "date": "2026-12-24",
+      "title": "Azoty porozumiały się z Orlenem w sprawie zadłużenia. Koncern zyskał czas do 2030",
+      "title_pl": "Azoty porozumiały się z Orlenem w sprawie zadłużenia. Koncern zyskał czas do 2030",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa05pemVXZzBMVXZwdU80WVMySkIzNGdWQ0Rid29EVV9vcmhUcTM3T3NBZE5tVlBRNFF5Z1JCWm1xM0ZpNmxPblF1bm1mMGRfWEdySndKZGZpTUxtUHh2VGU3a3d2ZnBnS24wd3NUNkRfaTJfMThaSW4xWGFWM09BejNwek16X1l3UzdlNkpTX1JlNTduS0M2ODdUdERySFJlWjNhcXltLTktUzBpTTNuaC0waW1WX1Z4amt0SUl3?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -321,6 +438,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-5e235de1e6eb6f6500",
+      "date": "2026-12-24",
+      "title": "USA chcą zgarnąć 45 mld dolarów po Rosji. Amerykański gaz ma zastąpić Novatek",
+      "title_pl": "USA chcą zgarnąć 45 mld dolarów po Rosji. Amerykański gaz ma zastąpić Novatek",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "USA planują sprzedać Europie w ciągu najbliższych 13 lat skroplony gaz ziemny (LNG) o wartości 45 mld dolarów, wykorzystując wchodzące w styczniu w życie unijne sankcje wobec Rosji - poinformował ambasador USA w Belgii Bill White w wywiadzie dla dziennika „Financial Times”, opublikowanym w czwartek.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/usa-chca-zgarnac-45-mld-dolarow-po-rosji-amerykanski-gaz-ma-zastapic-novatek-9243901.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
       "id": "src-4aabfd2b6e99f236dd",
       "date": "2026-12-24",
       "title": "Pożar magazynu energii w USA. Winny transformator?",
@@ -350,6 +496,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-3f113ab40023cd22d8",
+      "date": "2026-12-24",
+      "title": "Putin rozpętał wojnę, Rosjanie płacą rachunek. Gaz drożeje jak nigdy dotąd",
+      "title_pl": "Putin rozpętał wojnę, Rosjanie płacą rachunek. Gaz drożeje jak nigdy dotąd",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Rzeczpospolita — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbUdwaHZJeVhGWWFKblJZb0FmTWxxXzRkS1VxWFJOU2M2ZGRVa01Gd0dFdGRLV1pyQ0s2ZXFheXJ5NUlyVzh4ZzJpRFhfWFJoNllrd1MwWW9DdF9uQV9NWERpM3FHVUhaODVJMnFtcXIxQzQwaHF2M0UyRVAzYi05S1BHY2o5Rllwb1VaVUpmZjJYTnhhbUw3RExhOG9vVU16a0huQXQ4b3RoYzdjT3JjQTdFUUVFVC1RWHozZ25R?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Rzeczpospolita",
+      "publisherUrl": "https://energia.rp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "24"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-1c35fba0064798fc1e",
       "date": "2026-12-24",
       "title": "Czechy zbudują dwa nowe bloki jądrowe w Dukovanach. Komisja Europejska zatwierdziła pakiet wsparcia",
@@ -374,6 +549,35 @@
       "reviewed": false,
       "sourceIds": [
         "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-0e5b71f4ff8bfb7c3e",
+      "date": "2026-12-24",
+      "title": "Połączyli fotowoltaikę z hydroenergetyką. Pływające panele oszczędzają wodę",
+      "title_pl": "Połączyli fotowoltaikę z hydroenergetyką. Pływające panele oszczędzają wodę",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWlE3cl9nLURWOTBRZU9lNWEyQXlOYncxazR1QUdXZ1JaNDh4NXFycThPVkJuTzBqLUZ6a1N3dmlOc2pld3doZlp4TEVKa1Z6ZjZ0WUhael9SYUZ2OFlucW9TdVRDTV91WXVBNS1UcG5qME81cFVFS0Fnd0h4OWFMRURLYWV3bUtOSnBjTk5Yd2FzR2RSYlBia3kyX0k?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -3189,6 +3393,35 @@
       "reviewed": false,
       "sourceIds": [
         "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-2b82e4ee94e2291aed",
+      "date": "2026-12-23",
+      "title": "Kolejne miliardy na budowę polskiego atomu. PEJ dostały drugą transzę z budżetu państwa",
+      "title_pl": "Kolejne miliardy na budowę polskiego atomu. PEJ dostały drugą transzę z budżetu państwa",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRlRzNDdvc3V6aHdvLTZTZDk0eWZ1bmhOVnhKNzU0cDhnMVBGREl0b1FpWXlCRWN1dDBZV2RtcE9XdHJ5WGdIb3JOci1EZHRVWFE4SzNCdGx1Yk5VaXhDdzZDWERIc0dEdHFva01QajVWOW45TEJodmUwRWRVemdLRTNOV0k5U3I0ZF9WaXRDRFBJdDF1WjBSM2hPa0pvdktUWUZXU2tTTmZ5dm53eE92b2N1MXB0dkVtNXdhYnA3bHpaalk3?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PEJ"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
