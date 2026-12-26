@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T15:14:03+00:00",
+  "updated": "2026-12-26T19:39:58+00:00",
   "signals": [
     {
       "id": "src-f177325430488a7280",
@@ -60,6 +60,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-df0d4d011606458b80",
+      "date": "2026-12-26",
+      "title": "Polish-Norwegian venture to build cable-laying vessel for offshore wind at CRIST in Gdynia",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "ARP, TF Group and DeepOcean have set up a company to build Poland's first cable-laying vessel for offshore wind. It should be ready around the turn of 2029 and 2030. The post Polish-Norwegian venture to build cable-laying vessel for offshore wind at CRIST in Gdynia…",
+      "links": [
+        {
+          "label": "Baltic Wind — source",
+          "url": "https://balticwind.eu/polish-norwegian-venture-to-build-cable-laying-vessel-for-offshore-wind-at-crist-in-gdynia/",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Baltic Wind",
+      "publisherUrl": "https://balticwind.eu/",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "72"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
       "id": "src-d416791b17d9716426",
       "date": "2026-12-26",
       "title": "Zawaliła się turbina wiatrowa. W gondoli było trzech pracowników",
@@ -89,6 +118,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-c842c776d1224034a6",
+      "date": "2026-12-26",
+      "title": "Poland puts another PLN 8 billion into its first nuclear power plant on the Baltic coast",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Polish nuclear developer PEJ has received treasury bonds worth PLN 8 billion. The money will fund design, site preparation and orders for long-lead components. The post Poland puts another PLN 8 billion into its first nuclear power plant on the Baltic coast appeared first on…",
+      "links": [
+        {
+          "label": "Baltic Wind — source",
+          "url": "https://balticwind.eu/poland-puts-another-pln-8-billion-into-its-first-nuclear-power-plant-on-the-baltic-coast/",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "PEJ"
+      ],
+      "publisher": "Baltic Wind",
+      "publisherUrl": "https://balticwind.eu/",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "72"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
       "id": "src-be7d1636b1214cf476",
       "date": "2026-12-26",
       "title": "Zmęczenie po latach wojny największym wyzwaniem. Kijów czeka trudna zima",
@@ -113,6 +171,93 @@
       "reviewed": false,
       "sourceIds": [
         "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-a631ed886cd4538bba",
+      "date": "2026-12-26",
+      "title": "Spór o rosyjski gaz. Ambasador Ukrainy przy ONZ nazywa AfD „piątą kolumną” Kremla",
+      "title_pl": "Spór o rosyjski gaz. Ambasador Ukrainy przy ONZ nazywa AfD „piątą kolumną” Kremla",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeFJPUndlei1XU295ZWVua3dVby0yV2t1dmRXeXkwWnRzVzJjRXNqdHIwV3RFWUlwY0dJYzFIcEp4eUFPcTBJUnR6c3hHdGZOY0NUZzFZeVNXZ0duOG51WGhtdHZaZjllc2ZPcFBjNzdYWjJYci1DNklJall4dUhlcG9ISVI2MUlBUDBjeW5CZUNEZkstcGoyUkpuOGZTWDM4RTM4dXVxOVlEQTlMdFZKakd6RW9wZzIwMmc0T0hJTWlMQQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-9b67ed96b2129adc44",
+      "date": "2026-12-26",
+      "title": "Nowi prezesi, stare problemy. Co zmieniło się w energetycznych spółkach Skarbu Państwa?",
+      "title_pl": "Nowi prezesi, stare problemy. Co zmieniło się w energetycznych spółkach Skarbu Państwa?",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNFRHTV96NWlkaTlwWWNwcFZrbFNPOC1RQTVZV25zT3R3bnA2TjQwS0VVQjhwQWVFSHd4dVg5WURjLW1KYU8ydEFVQk85dXJ3YWgwb1BZWVUybjkxaWZCc2NCWUVyS0hqanFaTFF0X3N0eWt3aXJXVjNlTjMxdy1NOEJldWVYYlFqQVNlX0NQNG9mZ1lMWmtwYmVRa1lNZzAwblBEeU9NRU8zLVg4SzRyOWZyOFlRMEgzNkpFNVJkSVpxZFZiZHVQbU9qd2J0SFZKWkhFRQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-98a84b30d6d224dc49",
+      "date": "2026-12-26",
+      "title": "Polenergia names Wojciech Orzech as interim CEO ahead of first power at Bałtyk 2 and 3",
+      "title_pl": "Polenergia names Wojciech Orzech as interim CEO ahead of first power at Bałtyk 2 and 3",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Wojciech Orzech is to run Polenergia until a permanent CEO is chosen. The change comes before the company's first offshore wind farms are due to start producing power in 2027. The post Polenergia names Wojciech Orzech as interim CEO ahead of first power at Bałtyk…",
+      "links": [
+        {
+          "label": "Baltic Wind — source",
+          "url": "https://balticwind.eu/polenergia-names-wojciech-orzech-as-interim-ceo-ahead-of-first-power-at-baltyk-2-and-3/",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "POLENERGIA"
+      ],
+      "publisher": "Baltic Wind",
+      "publisherUrl": "https://balticwind.eu/",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "72"
       ],
       "discoveryMethod": "rss",
       "evidenceLevel": "publisher_feed"
@@ -145,6 +290,35 @@
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-85b43cb3684dc3992a",
+      "date": "2026-12-26",
+      "title": "Elektryczne kombi za milion złotych. Ile zasięgu straciło zimą?",
+      "title_pl": "Elektryczne kombi za milion złotych. Ile zasięgu straciło zimą?",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Porsche, kombi, o mocy 952 KM, elektryczne, za niemal milion złotych. Samo doposażenie testowanego przez nas Porsche Taycana Turbo S Cross Turismo kosztowało w zasadzie tyle co nowy samochód ze średniej półki (blisko 154 tys. zł). Zanim odpowiemy sobie na fundamentalne pytanie – kto właściwie…",
+      "links": [
+        {
+          "label": "WysokieNapięcie.pl — source",
+          "url": "https://wysokienapiecie.pl/123761-elektryczne-kombi-za-milion-zlotych-ile-zasiegu-stracilo-zima/",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "WysokieNapięcie.pl",
+      "publisherUrl": "https://wysokienapiecie.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "19"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
     },
     {
       "id": "src-7b4980395875fcaa4f",
@@ -234,6 +408,64 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-36c3b9c5fae4cfbe2b",
+      "date": "2026-12-26",
+      "title": "P - SERWIS ELEKTRYKA SAMOCHODOWA INŻ.PATRYK PLUTA, NIP 5741949415. monitorfirm.pb.pl",
+      "title_pl": "P - SERWIS ELEKTRYKA SAMOCHODOWA INŻ.PATRYK PLUTA, NIP 5741949415. monitorfirm.pb.pl",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Monitor firm — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ3lLd01QTDc5aFFqaUs0T3U1d2ZldWxaZHJyMGJKdk1YLU9WQ19qX0VIVGJxWDFxU3hGZnQ0dVNWNHdjaXI5WENYamFkWWJTSVpJbGQzUTRjN0NiNUhZaWxjRTZEcHNyTjVhMFhMQkVuOWloYUJwZ1c2ZlZETThPbkxZN0tnaUk?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Monitor firm",
+      "publisherUrl": "https://monitorfirm.pb.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "26"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-16357f6a8abc9f0b07",
+      "date": "2026-12-26",
+      "title": "EIB lends PGE PLN 650 million for battery storage in Żarnowiec and Gryfino",
+      "title_pl": "EIB lends PGE PLN 650 million for battery storage in Żarnowiec and Gryfino",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "The European Investment Bank is lending PGE PLN 650 million for two battery storage facilities in northern Poland. They are due for completion in 2027 and 2028. The post EIB lends PGE PLN 650 million for battery storage in Żarnowiec and Gryfino appeared first on…",
+      "links": [
+        {
+          "label": "Baltic Wind — source",
+          "url": "https://balticwind.eu/eib-lends-pge-pln-650-million-for-battery-storage-in-zarnowiec-and-gryfino/",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "Baltic Wind",
+      "publisherUrl": "https://balticwind.eu/",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "72"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
       "id": "src-0cd4b8649fa469ea1d",
       "date": "2026-12-26",
       "title": "Nie tracą wiary w wodorowy napęd. BMW szykuje produkcję i celuje w 750 km zasięgu",
@@ -263,6 +495,64 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-06a9899e79ba0b49ed",
+      "date": "2026-12-26",
+      "title": "Rosja celuje w logistykę i zaplecze medyczne armii. Dniepr sparaliżowany",
+      "title_pl": "Rosja celuje w logistykę i zaplecze medyczne armii. Dniepr sparaliżowany",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "W wyniku rosyjskiego ataku na obiekt energetyczny w obwodzie dniepropietrowskim bez prądu jest miasto Dniepr w środkowo-wschodniej części Ukrainy, a także częściowo Krzywy Róg w środkowej części kraju - przekazała w sobotę prywatna ukraińska firma energetyczna DTEK.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/rosja-celuje-w-logistyke-i-zaplecze-medyczne-armii-dniepr-sparalizowany-9244082.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-05e5f3c6b9f04aa4c4",
+      "date": "2026-12-26",
+      "title": "ADRIAN KOCZWARA KOVARO PROJEKTY ELEKTRYCZNE, NIP 6332199029. monitorfirm.pb.pl",
+      "title_pl": "ADRIAN KOCZWARA KOVARO PROJEKTY ELEKTRYCZNE, NIP 6332199029. monitorfirm.pb.pl",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Monitor firm — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa2padm1Ba3Q5eUxRelo0NjgxMHhJWGE5aWwtQk9QZVNhRmtFUVdrd2g2U1ZZdGVPTkZKNzRpRFcyUlZCNmRMMTRtOVFFalRjQm5hWVlQUVJRNmMtTVNLbElfclJWb28tU3lMOENjUFB1V3VlUi1LWXg4SzJMNXZ5YmJn?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Monitor firm",
+      "publisherUrl": "https://monitorfirm.pb.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "26"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-05901d6e6d51ced0e4",
       "date": "2026-12-26",
       "title": "Pompa ciepła w pokoju pod oknem? Nowy pomysł na ogrzewanie mieszkań",
@@ -287,6 +577,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-006fdc793e933750d6",
+      "date": "2026-12-26",
+      "title": "Orlen picks Polish consortium for Plock solar farm",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "CEEnergynews — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbzlGVFp1bEJ3Qk5GUDVrT0E2ek1WUjJHdkw5QWtYQWpuZmRQdTNPVlY1WWFsaHk1aEQ4LXpPRG1BRmt5UWxBQ0tORHNta2RTSGFQTWhacUo2am8zcmFSS1BldlBwR2ZEUWdKOWRlRjRJODRyU1phN1dxTnkxbEE3OVBTTmNKSnp0MFZSVFNlcTc?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "CEEnergynews",
+      "publisherUrl": "https://ceenergynews.com",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "35"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
