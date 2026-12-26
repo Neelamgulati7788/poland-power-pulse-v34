@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:32:48+00:00",
+  "updated": "2026-12-26T01:42:33+00:00",
   "signals": [
     {
       "id": "src-f86c5cfa59c5883003",
@@ -113,6 +113,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-cbc95c87d6cfba73ce",
+      "date": "2026-12-25",
+      "title": "Forum Energii - strona 12 - wiadomości i popularne artykuły na wnp.pl",
+      "title_pl": "Forum Energii - strona 12 - wiadomości i popularne artykuły na wnp.pl",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GOXlkWG1VOVZ0SmtHbmdzSXkyRmVOVHUyUTBrSXRZcEcxdWtDNWYxbnNvaG9ETzlfVng4WjdES05XbW5OVjhRMFdKUS1jOWRCT1BtdkMxRm5uQ0JsdXY3TGVSazY?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -321,6 +350,64 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-603e22d04b4974ed67",
+      "date": "2026-12-25",
+      "title": "Tauron - strona 40 - wiadomości i popularne artykuły na wnp.pl",
+      "title_pl": "Tauron - strona 40 - wiadomości i popularne artykuły na wnp.pl",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14Rlh1Yng5OHBKRFB6U3NnUGJQQWY5aG90TGs3ZEtMQXl1bGFXLU1uakFPZ1pkb2h4NUF4RWEybU5mVEVsZWVVMzczVDhXdXN0Ry1jdV8xYnAwTWc?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "TAURON"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-59410e9b3656da1d30",
+      "date": "2026-12-25",
+      "title": "Orlen Projekty",
+      "title_pl": "Orlen Projekty",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnc1NZLVJmX1pCeXNSV3hhcjhRYjVSLUhJdjdYeWtXTXBkb08wLVNYU3Jxd1hKdmhkckFvekFWcUVjVzcwNzJPWjgzX3ZXLTVmU0hEUnlSb2R1cGljSnVfakRMcnVnSWFrMHJMWjM2YXc?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-4d46e4d5cebc9448f5",
       "date": "2026-12-25",
       "title": "Europa spieszy się z ochroną sieci energetycznych przed sabotażem",
@@ -449,6 +536,35 @@
         {
           "label": "Gramwzielone.pl — Google News discovery",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zYzVtX1JfNDFsVXBMV0hVckZjeVRaOVlhNWU5eWJkTHVCNmRhejAzNjAwYS1oa25lUkpHczNjYU9kSWREbElBRkNFcmJaOUxFbk44Ry1OckRwa196Wm1ZWFlIOU1ZRzRRb1E?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-1b882b36e37780d7eb",
+      "date": "2026-12-25",
+      "title": "Strona 2622 z 2633 - Wiadomości z rynku energii odnawialnej",
+      "title_pl": "Strona 2622 z 2633 - Wiadomości z rynku energii odnawialnej",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FQXlpUnIzcG5uMEx0STdPVFd6Z0QyUUhZWlNCQ0FBbjdfaTZoSkZ5YU5LLVp6TW1meFhrNE5HMzZyZXlxZmxjbFhfU1o0ZXA5?oc=5",
           "type": "press"
         }
       ],
