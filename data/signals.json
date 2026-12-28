@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-27T21:24:11+00:00",
+  "updated": "2026-12-28T01:38:35+00:00",
   "signals": [
+    {
+      "id": "src-a5665abaa31b8a4176",
+      "date": "2026-12-28",
+      "title": "Polska – Przesył energii elektrycznej – Świadczenie usługi dystrybucji energii elektrycznej na rzecz Dzielnicowego Ośrodka Sportu i Rekreacji Dzielnicy Praga-Północ m. st. Warszawy przy ul. Jagiellońskiej 7, ul. Kawęczyńskiej 44 oraz ul. Jagiellońskiej 47 w Warszawie w okresie 01.01.2027 r. do 31.12.2029 r.",
+      "title_pl": "Polska – Przesył energii elektrycznej – Świadczenie usługi dystrybucji energii elektrycznej na rzecz Dzielnicowego Ośrodka Sportu i Rekreacji Dzielnicy Praga-Północ m. st. Warszawy przy ul. Jagiellońskiej 7, ul. Kawęczyńskiej 44 oraz ul. Jagiellońskiej 47 w Warszawie w okresie 01.01.2027 r. do 31.12.2029 r.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "DZIELNICOWY OŚRODEK SPORTU I REKREACJI DZIELNICY PRAGA-PÓŁNOC M.ST. WARSZAWY",
+      "links": [
+        {
+          "label": "e-Zamówienia / BZP — source",
+          "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df6480-1339-71b1-2a2b-3b0001dad436",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "e-Zamówienia / BZP",
+      "publisherUrl": "https://ezamowienia.gov.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "45"
+      ],
+      "discoveryMethod": "bzp",
+      "evidenceLevel": "official_metadata"
+    },
     {
       "id": "src-fd8b950c478bc16691",
       "date": "2026-12-27",
@@ -609,6 +638,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-069bba812c45a453bf",
+      "date": "2026-12-27",
+      "title": "Limit cen gazu dla Azotów i dopłaty",
+      "title_pl": "Limit cen gazu dla Azotów i dopłaty",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcGdHM1pJYldoX2RxUDdHWmF6UVh4NmZhRHY3elBqYnZIS0JCTzhEM19RQUhPTVlCUENQNU5VM3JqNUotenoyWThaelZESVRBRVIzUUN2RVZvWFNYMmFRYlVTblYtTlY4VUJad1lKNW95RG9SRHNmQldhZ2VGTU1talJDUTl4MGUzeDVvTg?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
