@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T20:45:22+00:00",
+  "updated": "2026-12-29T03:37:11+00:00",
   "signals": [
     {
       "id": "src-f993f27ff3a9f62355",
@@ -379,6 +379,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-c98fa937097e8ae60f",
+      "date": "2026-12-28",
+      "title": "Re: GAZ, umowa i efekt stycznia",
+      "title_pl": "Re: GAZ, umowa i efekt stycznia",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGZGYkkxTDFsdlptSjF5ZVQtN3o2bmJaRWV6RmZFOFVHT0VTbVhwRE1oT0hZXy1JTzBSc21yZ0UyalpDVThQMjFjbGMxbmZ3TlpVUS0wOXVtblhsX2JlQUJCeHhyMmI0ay1HbTVqUEgxMG5RbzRVSDQwX0MtOGVsT0w4Y2c?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-c89aebb25aa2fd9e35",
       "date": "2026-12-28",
       "title": "Rosjanie mają problemy z budową elektrowni jądrowej w Turcji",
@@ -493,6 +522,35 @@
       ],
       "discoveryMethod": "gdelt",
       "evidenceLevel": "official_metadata"
+    },
+    {
+      "id": "src-b1fc7b51e3d3bfc446",
+      "date": "2026-12-28",
+      "title": "Rewolucja w polskim ciepłownictwie ruszyła, ale bez tego może się nie udać",
+      "title_pl": "Rewolucja w polskim ciepłownictwie ruszyła, ale bez tego może się nie udać",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY25GMWlMdG80SEctR1JYcGxWcXdQSVRnSGVhaGw1dW51NElGN2o3WjNQOGRESVNodW1idzEybDZSOHlKODRfb3JfRW5WVFNncXZCVFN4UjlBOUlhdXh3Q192Z05HQ2Z6aU9SeFVsY3h6dmtJaG5LX2I2NG52QWhxRUVHZnhseDJSXzdoRkNpalpEemdVQjduOEtEcjl1Rk14TTFUMTBOSnRLSUNVXzBzbzRWMWRma3hlRzM3Z0R6dkw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
     },
     {
       "id": "src-b004f698b46a53b5f2",
