@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T12:20:40+00:00",
+  "updated": "2026-12-29T20:25:02+00:00",
   "signals": [
     {
       "id": "src-fea31c7c20838f3bf8",
@@ -31,6 +31,64 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-f662d8ea41a721cfcc",
+      "date": "2026-12-29",
+      "title": "Minister energii: w środę litr benzyny 95 ma kosztować nie więcej niż 5,92 zł, benzyny 98 - 6,55 zł, a diesla - 6,91 zł. (PAP)",
+      "title_pl": "Minister energii: w środę litr benzyny 95 ma kosztować nie więcej niż 5,92 zł, benzyny 98 - 6,55 zł, a diesla - 6,91 zł. (PAP)",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOFEwNjM3cnk3RlZXWlNJMUhQcHdrSlp1Zml4MHkzbS1ReGJ5VlFkNFNaem0yWG51WnVXaUJaWHZXVGREZ29FZjItTGk1cElKaEYwTWNJSzBaZjY1YlU0akdIaWFldFNNbjNhTk5yVTRuWm5yQUQ5TDBfbm9ySFJGeTVmdTZTMkxhT0pTLUk5YTRGYk5zUlIxUlVvMFUwSHdGV19OLUZJam1zSWQzSUM1bENUMHR2TjhHdVMyU2owVWZldGc0ck90MXJjY3dlNWdGZEFsZFZ2eGprVU55Yk82WUM0N1AyUXcwM2c?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-ef77353bd0cb91118b",
+      "date": "2026-12-29",
+      "title": "Z polskiego systemu gazowego znika naleśnik . Ważna zmiana od 1 stycznia 2027 roku",
+      "title_pl": "Z polskiego systemu gazowego znika naleśnik . Ważna zmiana od 1 stycznia 2027 roku",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — source",
+          "url": "https://www.wnp.pl/energia/z-polskiego-systemu-gazowego-znika-nalesnik-wazna-zmiana-od-1-stycznia-2027-roku,1129730.html",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://api.gdeltproject.org",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "40"
+      ],
+      "discoveryMethod": "gdelt",
+      "evidenceLevel": "official_metadata"
+    },
+    {
       "id": "src-ed72efbb3b258b0b65",
       "date": "2026-12-29",
       "title": "Eksperyment w polskiej energetyce. URE zwolnił trzy projekty z części przepisów",
@@ -58,6 +116,64 @@
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-ecd7abe49a29d599df",
+      "date": "2026-12-29",
+      "title": "Małopolskie: Prokuratura: zwarcie instalacji elektrycznej prawdopodobną przyczyną pożaru w Bochni",
+      "title_pl": "Małopolskie: Prokuratura: zwarcie instalacji elektrycznej prawdopodobną przyczyną pożaru w Bochni",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQVVKYmtpamFFMWhheUZEd19CV2NYYnRjR3JocmNVV0VUVHZydHVCUV9KQmZNTFlRY1ljRFdYZEFWLXlDYXpvS1hIOEZJa0FiOTJYaHVrdE1RTjFZYlcxaTNsQ2tnOFhYTm0xVUtKRlZWUGpjSDVwZGFTRjBxVXIyZ21PN2VjRnVUZklEUzVyQ2pWdUE1dk9jaE5BWElzOFVwaFJlTDZVbVRFMXZ4ejVUQ2p6SW5wUWo3REVTcDUtbWpPc1I3c1hFSWE1REFWZw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-eca0aa51529ff51dc3",
+      "date": "2026-12-29",
+      "title": "Szczegóły cyberataku na Orlen . Celem było zniszczenie krytycznej infrastruktury",
+      "title_pl": "Szczegóły cyberataku na Orlen . Celem było zniszczenie krytycznej infrastruktury",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "biznes.interia.pl — source",
+          "url": "https://biznes.interia.pl/gospodarka/news-standerski-o-cyberatakach-na-orlen-celem-bylo-zniszczenie-in,nId,23593782",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "biznes.interia.pl",
+      "publisherUrl": "https://api.gdeltproject.org",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "40"
+      ],
+      "discoveryMethod": "gdelt",
+      "evidenceLevel": "official_metadata"
     },
     {
       "id": "src-eaeaf5353e69b670e0",
@@ -147,6 +263,122 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-e709809e32631cb51e",
+      "date": "2026-12-29",
+      "title": "Tauron Dystrybucja i PSE mają zgodę URE na pilotaż Lokalnego Obszaru Bilansowania",
+      "title_pl": "Tauron Dystrybucja i PSE mają zgodę URE na pilotaż Lokalnego Obszaru Bilansowania",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "WysokieNapiecie.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVdBQms0aEhTcDBYOGlUSzExaW1EbXQ2VUo0TWFxYnpvVGtnbmJrbzJOQ1prQnFERkVLaDZ2ODJTazhod2p0SjlXRWxLUkhCMWlLMUJiVmV0TGFGaFBkV0tHSGEwakMxZUlqTXd6VmtpTFBDZEpqaGd3cFI3T21wUndrNFkweXNra24yb2cxNnFvWTVKQmJvMXJZZnUyQ1VuTUc2SllpSGlQcXZzQW9fdWU1UXJCSjktWFA4MWNSVQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "TAURON"
+      ],
+      "publisher": "WysokieNapiecie.pl",
+      "publisherUrl": "https://wysokienapiecie.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "19"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-e434497d2ebe0d6b78",
+      "date": "2026-12-29",
+      "title": "TSA Power Group Sp. z o.o.",
+      "title_pl": "TSA Power Group Sp. z o.o.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVUgwbTNGeVdBQ1JteV9mSERRSTROYl9JdUlsN1ZONzJnd0NaTkVlNjJTdVJQQ3VGc2QxenY4NW05bWpXTFJldjVMTGZyYkdPRHhFTTRTODlSZXA5RHlHci1OSmpKOUJGU2R1RGF6ZzZzWHE0aFk3TkpjYmNSbzE0bFlvdkhZVUVTM044MQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-e0e2ce669ffd0c21d1",
+      "date": "2026-12-29",
+      "title": "PAD RES Farma fotowoltaiczna Rusko",
+      "title_pl": "PAD RES Farma fotowoltaiczna Rusko",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObkM1TU52QjBXVzFzQ05CYmNNaDZ5WmxiRkktUUUxd09IOGI3Y1pRUW1xT0VoTXdKTFVvSWUxaVctUVJSTW1XbGJFTWFvdDFQS2JTNEhaZ3hLMlRDT0VfSm5zMEw5Uk45OVdFOFg5Mm55ajFUNUpGZUxiUklVLTV2TlBUVnFSRWdHeG0xdA?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-d2ad8ba2144659b4bd",
+      "date": "2026-12-29",
+      "title": "To było wyjątkowe 15 minut dla polskiej energetyki . Mamy nowy rekord",
+      "title_pl": "To było wyjątkowe 15 minut dla polskiej energetyki . Mamy nowy rekord",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — source",
+          "url": "https://www.wnp.pl/energia/to-bylo-wyjatkowe-15-minut-dla-polskiej-energetyki-mamy-nowy-rekord-energii-z-wiatru,1133965.html",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://api.gdeltproject.org",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "40"
+      ],
+      "discoveryMethod": "gdelt",
+      "evidenceLevel": "official_metadata"
+    },
+    {
       "id": "src-c97d6701664cc73360",
       "date": "2026-12-29",
       "title": "Litwa: taryfy na gaz w 2027 r. niższe, niż zatwierdzono",
@@ -171,6 +403,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-c2f08d0ce7280ce623",
+      "date": "2026-12-29",
+      "title": "plan_sieci_elektroenergetycznej_najwyzszych_napiec_min.jpg - Polskie Sieci Elektroenergetyczne S.A.",
+      "title_pl": "plan_sieci_elektroenergetycznej_najwyzszych_napiec_min.jpg - Polskie Sieci Elektroenergetyczne S.A.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Polskie Sieci Elektroenergetyczne S.A. — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi-AdBVV95cUxOdUdQRVVaaGhvU3dVck5Wc1FWQ3hJUzRwR1JYcHpoX1FjNWZoWV8wYVJwaFJXaFpERWpnMTh1QTlIWE9EcDRpTTJHMTJ2XzBhSFpNWFl2RTRRbmx1VTlPUjlxMmlYNUVNRFlTVXpicFMzRk5OU2FnQ20xRG9KNi1mNXNIeWlLMmIyZEhPR3JkRXdLMkxCTnJVbTBWSXhIdkFkNG5HQ3hNMjhwR0dVVk1tYnRlVkZYcGMwMVRtQXViaTJSN2cyR3B2NE5fcjNvTzNySWVVWnNaVU1JejJHSHExOUZaN2hTVWZDTkc4emJYY0x4R3phVUpfYmNuX1NZQ19yOV9NYzduS041aERlSzB6YjNnMVZyQWtiYmJWR19YQ09tS0V5MnlGZU1MbGpfQ0ZLUnh5WFBUcFJYRGFpb1Y2MmkyQTNCQWlDWHNoLTVGdmNkQkh5cDJqSUpHRDdFNmpKS2lodEh2ZTM1VTRfdzJHaEFKMUM4TnFaMFQtcmdIRURSWk4zTEY5T2xHSm9jUDhLSExpSHR3OW1HNVUxY3FlQXFPSkp4QzN6RzJ2VnRTWGJZREM1RVNzbktMU04xeEV2RHI0QmEzNEllWm9iQUEycWhrZ2R5TlVRM3pIaTV4ZjdKd1JHSUo4T2VTUjVKUElFWlBvcFFiVHk2dFA2eHI2RGg5ZXJ5Ym96YVczUXIzLXRNNkFJVjZHc0k1Z3M5c3U4M0pZel8zMVNqbElGdHVoZHVSR1pwQUpWd2ZaWnRMRDBwY0RDZG5tQ3o0emdUVWRXb3pGODBtZGlPVGg4MWZna3QySXNRYVVCcktfQVZZWHN3OElkb2o2SzFhemRJelV1OTZUSllxN3VTWGlGN3hBUDBNN3FmUkVHSi1XZ1Q5ZXg3NkEtbFhQU0M3aWgxX29YOENhSEx2Q0pUTzJ4RmFtMGF5TUNIMnVYM3h6alk5UVBMX1pBLWlIN2hMX3hnSGZPend6TkU0X1ZWdHZ4T1ZweDhKNDJJUVVZLWRhX0FadEE0M2NBOVd3V1dHREF2ckZuc1R3bWE4N3hvUVU5d0lxQ191ZVh2WFRQYXE0R1JZQjZfaVNIOVc1bW9xVjBVYjY2VnczNmxEZVI0YTdiVzkxTlRYMHNrcjZmMGFqUDNZNzgtaks5MXRqT194SkFGbThzQzNTYmVFQ0Q0aFVJVWhoUEY3VFkwRVNjc0FYN2dqb2xnU2V6SE5rQUJRVHFQSEpLUzM1UTdkU2ZoYkJ6UmVfeWRfMlFjTEhUZUthVVVjNm84N0lpTkVPRHJHNEtJQmlPRl9RSVgtb2g1UmUtWG5FSWQteXNMNXpjR3YxZE9WcG4tYVFVU0RrSA?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Polskie Sieci Elektroenergetyczne S.A.",
+      "publisherUrl": "https://www.pse.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "14"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -205,6 +466,93 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-c0c65c1027c9e72a72",
+      "date": "2026-12-29",
+      "title": "Niesamowita elektrownia w Chinach. Wykorzystali w niej prawie 20 tys. luster i stopioną sól",
+      "title_pl": "Niesamowita elektrownia w Chinach. Wykorzystali w niej prawie 20 tys. luster i stopioną sól",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Rzeczpospolita — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb0FlbHdxQmI4ZWpieUl6djFRMnN6Mm1NcE1FbVFhRDhvTG5SMi1HUWFHdWxCTWhzRXVOcE8xb0lDZV81MUFDMjRlMTd3Sl9nOC1zY08xdmlWMUkzSnJzcjhyZ296VHJCT09xaUVFWTNQWUtXV0JzVkxCZE96cDAxcnI3M05HN19jYXFKY1hXVlRycnZ5azBQMHZkSWhYNVNnb2w2Vm9HckFSRG1IRVB0bDJOVEpsRWphTExJTWhmVkh4SFA1aU1ObQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Rzeczpospolita",
+      "publisherUrl": "https://energia.rp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "24"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-c09222d2c520a68d31",
+      "date": "2026-12-29",
+      "title": "Raport_z_konsultacji_KA_RRM_17.pdf - Polskie Sieci Elektroenergetyczne S.A.",
+      "title_pl": "Raport_z_konsultacji_KA_RRM_17.pdf - Polskie Sieci Elektroenergetyczne S.A.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Polskie Sieci Elektroenergetyczne S.A. — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi-AdBVV95cUxNbVM4S1NKUmk3ZWF1SmdsUlFDeFJBSnhhWmp0Y3VMWG8ySlBia3p2ZmFWNlJ2Wk8xRFpVZ2NBc1RUNWV2clNWUDhobjF6a0xkNFBLbzdHQmh0SmYxRWNOMW1SUWd6VmkwZC1QcDVmeWNEbHlpZ3hKN0ZMZjZuMVk1dkdvcDA2YldGZjRjR2hGaEIzUW5wNmtnZ2p5ZXZvdGxKckg1T0xya3dCM2hlV0E2UEpvMFVyeVhFQVdrQ1hPc2huYzFYTUx1aUczZm8tZGZObVVhQ0t4OGNUZVNEaWN1UU0xTjUtN2lXOURlMmthdFpIYmZ6UWRLeC1yQ0pyV2kwWGJvekhDZkF5RTRZY21OTHRJdExGWktyMTVZVDNfVVhkb3pXN3VPQUs0LUtBSXc5NFJsMVExcjlnTFlZYlNITG1fc19GR00zeHJzXzVJcjBCTnhuMG1VU0tZVXczd2xZejBYMlYyb3pqR0R2SC1sYzNGUm1iNm5CTU1QUGQ0bm9KdXJKLWlsU1p5NFBLOUs0d05iSEhTVWpubUhMaWJDSVd0aG43dTB2bmFpX2Q3TkRoc1Y1SFRDekZqMG1EUEZxeS1aN3paaDVDVk1nTlhTamVkdjdwbUlHZlJLY2ZHeXlra2NGUlNQX0hVRlJQMi1WdDlJc2VmeVhPMjRQWnl0Q0VUZmFROGVYSDhDWDhpOEJ1VlRWVG1IcDcxOVJ6R0dPUDNzMkZwTWJoNEJkak1vM3RaYXlMRWJkdjM0UWhoZzV6bTFzWDJ5dEthYUFuLTIxVllBM3ZtR1lFYUxhSGJaeVpYdEljQnAwci00b3VlSGVPSnhfNjBGYlVDTTVUa0Z1eThJSnNUeGVlMTlrTHdKOVVoSlRSNjd6Q3dzWklBV0dLSENEY2szNk03M1lFdHVxNlloc05EQkdBTV9PeEduUGl5VmU2bFpuMXJaemduYlBIaVpWNUFtVXNnWjlBam1WdWxXYlplM21WeEpFXzZnbE96T3hLUmNvTWFnbjRNRXhwUDZkYWlmTjN3WnpRcGFYakZudUlJUmNNcmx2d2hkVlBsenZHdlgyYkJMTXA5QnBYRkI5UXh1VHFIUmpzbGlIVFhOUTdTeDRieVZDZ3BGeXNFbnhqUkQ3WkYyZy00cTBtay0tU0ZYTVIyX3l1T2FnVW5fVGNHSmtIWTVTUG1seHVTLVVSakhsd3M3UHZLbkN5LWNxM2g0aGdaUTM4alIyeEpMdHlJZ3V6U2JwS0lvdjNPYXMyOVZqamV3dmwtU3BlMGtmMWFXN3Q1d2NIUm53WkdaWlI4aTNHbUFRc0c3cENyZ2xiZWZTdlp2YlBWc1JiSDlWNzFVRw?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Polskie Sieci Elektroenergetyczne S.A.",
+      "publisherUrl": "https://www.pse.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "14"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-be9913dd4583c5fdca",
+      "date": "2026-12-29",
+      "title": "PSE_Przewodnik_GFM_MEE.pdf - Polskie Sieci Elektroenergetyczne S.A.",
+      "title_pl": "PSE_Przewodnik_GFM_MEE.pdf - Polskie Sieci Elektroenergetyczne S.A.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Polskie Sieci Elektroenergetyczne S.A. — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi-AdBVV95cUxQaFhpS1Yxa1JWNjQwd09KQzMzQlVFUnMwMkRsYXhkb0lLZW5TUW5nNG9PM3R4SkZsN3FjRG9SV3lnVlBYUi1UbVIwZEdjQWd0VW1jWlFzMDJBZXFLdDliSk45dFJtRV9ONUJzdm82aFNGZnBrUVZCSnV1RW41b0R1eXpWek10SnZKZlVDZDRlREduUnFxOXNoVHgwZlgxcU9kV2hBUjdOVnRYZkFXZFJ2Wlhla1NIZWlmZThMS3hGZGFoUmJTWjF3X1ppNU1fWkVlVGdRTjd2YXJtNlJ0SnJJb3kycmFNME1MX3g2RndJUVBnUGl4aFY5eVdqcXZpZkZ5QmFyb3Y0N2ZkV3Y5ZVhMdGliNGJlekNZSlVzS1liRndrTlBYZFpxaW1VelFkcHh6MWRXQm5ZZndjUS1uSDdWcGxrM3JLS1U0d0laWlJNWVc4MWVBbmNycmZmQVlpZ1pMR3k2dDhhUGltbXpfd1NkcHRFemNPVkptWmFvN1JzaFFoT25iWTcyMkJTUFRTZVhIUWVDV3A3T2xnTzVlUEo3YXZNWTFVTTVfWU1NRFZLVGNNaFJEMVM3TFBwR2dROHd3ODk2VUhULUdiRENkbkgzV0I3UjN3MzRTdFYxOVlxLVNGN1VxOURiT1k0NjZ4OFpmTlhTdGRxRjZoN2tUbDB5cW82ME5Cb3FzSmk0dVV2blpXTkthNFlDUTJ5eXIzOU5fRFRMaDV4TExDUHhtdzI1eXlTQTVoY1FhT2Ewc0lidzNfWml5bFBIVGFmOTlLVW1tclRQLWN6RXhxZm5BbWZudTBwOWJoc0lhc0JtWXYxeE5wdmhMX1owYVEwWmdqbDFBaEw5UW5BakIxczF4ckdadkFvRXZvSUx2NEpMdE96NU1GLUlRRTJ5SWZFV2hIbDgydkFnUjRrclRYWENjelVjT21NYnlaUjJmSm9XTFVKYnhaZE5LbHVMcTFIZ2ZvTG9lSEgzNnNaMllwUFZyX3hjWG00TXpibEtLNV9sUVFvMEVQQ1lDYUY3UFVHRG9ZZ1UyV1NPekd1empoYzdrdXFyX2lPSXgxczBQSS0wb2FSVzVNZXBfZkVIa0hYUGJBOUc2RFl4UC12ZGlmUFc5NzFuejFfRFJxWFFNa0Z0UlJyemFydjI2UlpXcnJpREJxaTZqTVY0aFFqY2lzcU5wLS1XbkFOQ1g3NV9EdnY0VHRJNlJFOHBfZlozOEF4Qi1WN0QxTUZ1TnZlbWtVU1M0b0dYQTNoVDhsQjNsVG9vdWQ5dTl4ZE1vUTFEUkd2RjJ1VnEtTWF6YkxPLVRvVDhjQzUzWV9hRXZlRXFENWl1T3JJbVFPYkRMa1A3dw?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Polskie Sieci Elektroenergetyczne S.A.",
+      "publisherUrl": "https://www.pse.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "14"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-be1bd746c1e36bcbda",
       "date": "2026-12-29",
       "title": "Akcje spółki Trumpa runęły na historyczne dno. W tym roku kurs spadł o prawie 90 proc.",
@@ -232,6 +580,35 @@
       ],
       "discoveryMethod": "rss",
       "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-b716dbc6d0c594625b",
+      "date": "2026-12-29",
+      "title": "PSE kupiły dławiki dla projektu Harmony Link - Polskie Sieci Elektroenergetyczne S.A. - PSE",
+      "title_pl": "PSE kupiły dławiki dla projektu Harmony Link - Polskie Sieci Elektroenergetyczne S.A. - PSE",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Polskie Sieci Elektroenergetyczne S.A. — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMikwlBVV95cUxOVl9zck9lNVVTbnpjc3J5M1RSV3ZwZUdtZ09WdWZrNGZCdG50a2tQMFZveWs4UWs3dnFJdzgwT041eUlsbld3c0licHNvV2ZSNi15QUJ0cF9wNUNaQXU0aGZZZDhIeFNDZGszMG9VcVNMT29odUlPUXpVVlZ2cC03bnJrOEFYd0JKMVRTdGVvMGtKd0psMmdpbjBMa19zUFI2TklnVk55TW1sdkg2S1l0cGFUZ1dlMWFHcm8wMmFRUUdDU1AxYzZRQ1ZBQlF4YWNVUEVfUEVtRFB2VFRpazNTQl8ybzFLaGJmT09WazlTRkxtSmNzSGNsTWRCWFV3aktCQVo3Mzh6MGpvSy1OcXY3S0ExRmVlOFZFdVA1VzB0RzNQb1VSZjdESERkZXMwRnZpVEVJMGpYX3ItaHdLdFpjeEVPeGlmdDczWnJjTVo5ZC1yTHp6Sl84dFZaNG9maWRFY1NUbW4tMktRcGxPbUJlZlR6ek90dzZIdHQ2RHN5WjVHbTh0Mlh3cm1pZTR3V1pKMXZPUkRjRTdVM0NqN1ZkQldEcHd6U3ppZjhDa1o5RjZrc3dWWXh2QndlRGFpam1jYXRfODF1YUJXYnpsWlVDV19RTXVXRVYzdkZHdnFETklWc0VBM1l6T2NtaHZ2MEpHdWg4eUtISzRmdUpvTi1rdC01LUFKNHgyOGR1ak9PNzh5c0VNVnhFeThZeGstUnExajUtTUp6SWxhVGNaaVRfQXFyNmt1THBiemNjV0FYcXdISC1XaWt5N0FMUXh1STBFMjJwUDdOMkxmS09NTkgxenVwQkxuaE81X2dZVkhjWmtzMUdFYkVHN1E5clVXX3pYS0tqR1RUVHBYSWl0Zmx5WWIxektneFJXTWk4LTBYUDIzWFZHSTAyaFhrOFhPZzBCMDJnT2FpTjZWb3B3VWVjbW16S0JQVEh1UHl3Y0FxZGtBdEdqU1lvNjZlbllNeGtTS1ZURUUtaFVJRDVBSFNfTDk2VVl5LVhlUmRlOGZoUE9yQmk4UGhrS3R5S2ZaQ0ZoOHUwa09OZEVyM0RReEpBd0c3NVJyRU9xOVFSdkFmZ0lKMGJZeXNwNjNMVk8zRWxpQ1NJNzJsSXhSWlV1QklIZXpiYnRqYjRZRm9ROG5ERElJSGxfeThGdF82Mi1ISXdjb3hmaEhRaUJ6TW9xWXhQVGJXdklkb0J0ZEJWWmlkbnNWRUtQR25QcVdFcm9lMXFIU0RydGRSMlZEbGQxM1FCXzBBbU1iTHlMLW5VQ09vVUpRRHRhdDFUcXZkRl9PUjA4T2R6TV81VTJqOUxDa1otSGdUNm5MTm5KYVNKQlJGcF90UTRuU1pVQXNfWEtJeU1LVUVobnFPbm5CdEFjOC1nbXA4QnZIenE2dmQ1MGJWUWZ4QmtaU0o1cnZzMnY5dU9JMXA3OGhGdUlpeHhMdi1jV1hxRWVlQmpMM1kyVnpqS0xTR0I5VkNQQzdZOHJwSThMcVV6bUhwaC1xRXNabkxGSDhQa042VlpQdXMwY1FseEo2N3J6UG5ENkEtT3FIQUJzeHdn?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Polskie Sieci Elektroenergetyczne S.A.",
+      "publisherUrl": "https://www.pse.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "14"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
     },
     {
       "id": "src-b4d931928a1395d91d",
@@ -292,6 +669,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-ad14f562c639665003",
+      "date": "2026-12-29",
+      "title": "KA_nr_7_proj_Komunikat_OSP_23122026.pdf - Polskie Sieci Elektroenergetyczne S.A.",
+      "title_pl": "KA_nr_7_proj_Komunikat_OSP_23122026.pdf - Polskie Sieci Elektroenergetyczne S.A.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Polskie Sieci Elektroenergetyczne S.A. — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi-AdBVV95cUxPZWRvN2JaQVMzaW80VE9QUkdrb3BGQ193UjJZMlFLMXNGa09rZ3MyRTlZRmE5cGwyV1VxYi1oMjRlWUs2M3RtT2Z4a3BpTkV3QmVLaEtzZlJpeHBRYjA5RlNHTGoyYUxjM3ZHcGhTWUx6RUQxQUZrRXRRNmotMjg1WG9XVlVmWE4xYThmc0RVclpNM2lSc2QxWERNeUFDMXpFYnZHcW5ybzhVREF3dmJoaFVpM1l3YUJYck1WT3FSZ1piSGFGVWpJWFgtUXljLXEzQmNjMjVCdVpWazVfU3o2NVZqenJRS2ZCLWJmWERaeDRLV0x5ZEs2QXhUU0k3bjE1STNTQ0VxaDRYT0M4TEpEdnU0TF85cHRYYzVnVVpZREpHakNFazlnOGI4dnRmVXhXNkp1T1FhRWZoRjg0V2Z6dFowa2QwN1hrbmFjMUl5VmN5NFFxbWtHckFUSVpFNGgxNkMwMXBSNGUtQlcyX0VOVWdkUWJkQU14ODN2bjRyaUlEcXpLcEw0UzhQZXJua0ZUQy1aYXdkZFNwdkgtRWVxYXNQUFc1Tl9fajIwWTFuSl9UbVQ2SVdFamxHSEdwLWRURVBoNFNXY1ZQVUMzQWRYOHJmYzZib0t5YjVFbms1V3QzZ0FwS25iYS1SN1c3bGp6eUtPNmZLTWRYZVNzeXViM19pendKU0VsRFF3bDVKOTkybzRwRXFZUXdqOHpiWWsyWXVVd21NWlFxb3M3dDctVnNSbXZHbHBDbFFaOUlDcUNnLTRCN0otdXFDVzZzYkJrY2l1VHJHMTdaazlmS3h5ZFNrZTRpemlRRE9vaWwtalRBQWYxTDNJOC1xVFo2VXpzN2QxVTltWkZUUV9ySko2NW8zUDQxbjUxN3lvZ05POERYMEVDN2lvQ1VOZjJCN0FrSzI1YURGaTZ0Q0ZxaTYycnZuWFFCOWU4OVB3T0FoaW5LYjhvem1qOHlHZmdOVW9YZzUwMVB3WDBuZlptNzBwR3I2aXl2S0hRSV8yeU45eHpvVVByNVVlQTRMaE9YMzNfaExhRmxrQmoxMERSZ2FlczF1WUliRWtmMEl4WjZDZlRYVU1LX29Qa2ZMZTd4SlZ0U0xwUUU3c1FCY0E4cnZzalBGdnNWWGNtdTJoNWdRTFRubThpdWdTbEpveFYtVTdKNEp0bHNjRW13dlpoRkRCVnFEVXBOaVdZUmFXU0tReFFGS0xkbGlQN0IxR1RSMDNZMlJkcVFoaEdrYzd5Mlg4aVJWUnpjSGs1Tkp1VlBycjk0TnRaMzREN0ppV1dIc2s1S2tNZHcxOE1MNHNOdkt0T3duVHlYSzQ1dG55WFNudW9HY0k4YUJDdA?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Polskie Sieci Elektroenergetyczne S.A.",
+      "publisherUrl": "https://www.pse.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "14"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-abb141d8a60f38502b",
       "date": "2026-12-29",
       "title": "Ile Google zapłaci polskim wydawcom? Rozstrzygnięcie coraz bliżej",
@@ -319,6 +725,64 @@
       ],
       "discoveryMethod": "rss",
       "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-aac912f6a4ffc053e3",
+      "date": "2026-12-29",
+      "title": "Od 1 stycznia 2027 średnie ceny usług dystrybucji energii elektrycznej Energa-Operator spadną o 1,3 proc",
+      "title_pl": "Od 1 stycznia 2027 średnie ceny usług dystrybucji energii elektrycznej Energa-Operator spadną o 1,3 proc",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdTBjUXZGZk90amRCN2ltc0xZaHpSRWwwV0hxcUVKSUlhOUhUa2E0eDRKM2xPaW9JUUFuRFAtdW1rV1pSMDNxQnR6cV9FZEdLY042SHhVTXpGRFJjSWRQVlZJV0psNVJtWVZzbXJDOUctNU1hd0NpSXRqT2Z6NGxrVUJGYmFGOW5TaWZaRzlaZURzYkJjTGNqSWxsUHFPbElZcV9YWUxqMGpCc0RZMUJyZHh0RFd0Wi1uQlBkc2prM1NORjJGNlhQLWxSQVBSSjZvZ3dETmIySGIxTGtyTlRtUV92T1VJZk53U0ZlVWJPdlQyUQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ENERGA"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://www.cire.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-a989a6c97693b731a3",
+      "date": "2026-12-29",
+      "title": "Młodsza Specjalistka/Młodszy Specjalista w Sekcji Zasilania Elektroenergetycznego - umowa na zastępstwo",
+      "title_pl": "Młodsza Specjalistka/Młodszy Specjalista w Sekcji Zasilania Elektroenergetycznego - umowa na zastępstwo",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "GK PGE — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUlVrY2ZadXpKeGZNMmlRN1RpNGtlSGxHUk41bWk0YU5XR3luSlZZUUdaSVJ2N01nLVp1VXhCcEhJM2pZVDV2TlJTdHhpMEU2UlRfckpKTFEtempwaEFnVDhuTENzaE1nNXNjTEUxTGRLUUx5RWt3QXFZNEJOLWNiSTdWYl9sTjhPa0pWT01QR1U5N2FWWTNhVFZPblFqVzFUNWhLNjZLNmpISkJqeGE3eHNySTBxVG9TVW9ua0xWUGFyRmduRVZwZHFHSHZkNGZEdG1yaGFLSHlLOXBxRFRGWQ?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "GK PGE",
+      "publisherUrl": "https://www.gkpge.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "50"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
     },
     {
       "id": "src-a80d1dba1dd7ad0f80",
@@ -350,6 +814,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-a5f9a2daca6650c782",
+      "date": "2026-12-29",
+      "title": "Minister energii: pakiet CPN będzie przedłużony do końca stycznia. (PAP)",
+      "title_pl": "Minister energii: pakiet CPN będzie przedłużony do końca stycznia. (PAP)",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWnlVMV93amplN3c1UFViQ2J6VG52UlZ1MEFkbzhmNFZObEEtVWV4WWF2Ql9BSzMwT3paWFMwS3lKNGpSX3NDSGRtZERMNTBNT1FBTWdxczV6ZUpfazZXSF93Y1hoQmRybXJHZjFNeUVtS0FHMElNaWFDQk1xWEdxVVFaTTNhT3RxWXJYbHBxRVhsd20wZzhtdURZUk1ucU5xbnVSX2VIM241Zw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-a4427b2a8f3f71706d",
       "date": "2026-12-29",
       "title": "We wtorek PSE odnotowały rekord generacji wiatrowej",
@@ -361,7 +854,7 @@
       "links": [
         {
           "label": "wnp.pl — Google News discovery",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMUVadHVfSU5RdVNmSGI4NEtTWlFIb0EzX294akV1ZXM3MXpNaUhTUWtyeEJiZ2NBLXhBSzNCcURqR3UyX0l3SHEzMDl3VXU4T0NBQ3N5bHo5OGhhY2ZVMHdZaFRIR2hxZE1vRmZybjRmZHNpaFNwRUVPcVpLbllKTm5PeGEwWV9NUHdYVXBOZTFHcnRWQjItNHJZSjdxM3BmM3JMdw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcVRlYW5ibXQwWkxmcXl2N3p5aVk3bU1pOExGbUVQby1UTElzWnc0NURYcXAtT2poX1FkSWhPS3JiYm9UZWZ5Z3VHNTFvOUlUYW4yTkUxa2kzd3lGNjctejYyd3pTazJYZUVxRVdQdHJWS2paa05xalFYNWJHYkJ3WThOdmdFNzhJX2RWTnhjMHo0cmc?oc=5",
           "type": "press"
         }
       ],
@@ -404,6 +897,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-a124762f47b8bd3dc8",
+      "date": "2026-12-29",
+      "title": "Komunikaty ESPI dla PGE[PGE]",
+      "title_pl": "Komunikaty ESPI dla PGE[PGE]",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUFhQTjNiaV9rbFdrWkRtSG1ZNVRPcEk3NjlUZVhQNWt1c1JyZTc2X2w2bTZPcDhBTW9VSndrakJ3UVFERE11VVl0ZmNLX0NaZk1yQ2ZoZW01bkJlU3B0cDhYSnhVRnVaeDQzZVd0Y0M3ZE9uZ2QyTGtBdGt2S29VTDRseFFvVC03?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -462,6 +984,64 @@
       "reviewed": false,
       "sourceIds": [
         "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-9334a42840eaba0dae",
+      "date": "2026-12-29",
+      "title": "Pompy ciepła, turbiny wiatrowe o pionowej osi obrotu i wodór. Takiego osiedla jeszcze nie było",
+      "title_pl": "Pompy ciepła, turbiny wiatrowe o pionowej osi obrotu i wodór. Takiego osiedla jeszcze nie było",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUEhzZldxNWs0WnNUb0hEYzhER0RadVdXb1l4RUJTaWNiblFkYVJ3SC0xdUZkMUhSV1paV2NrZUxWNHRoM1B4Nm5GTEEwN0QyRUlPUGt0dTZwMEVJOG53Ukx5dVdQTGxDdUZPeFVGUEU4TFdKeF9FRkFoY1NGbmg3TGJVQVdoOXlTRmdQWENPRTNqR1l3c3Q3WHJCQndELWt2VUUySjR0dDZiV0d3TG1BZkE1MkxhajdhcjdNb0pjLXRBUjZiNlVaNTMtMGZsemVyTXc?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-8cbba587bc84c80d72",
+      "date": "2026-12-29",
+      "title": "TARYFA Nr 1/2027 W ZAKRESIE OBROTU GAZEM ZIEMNYM WYSOKOMETANOWYM GRUPY E",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "GK PGE — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNOHM1T3o4OTBHM2djbmJWdlZMNFJ1M3NvZDA1Sk9UM0dKQnFhYVpBTFJxNk9rT2JjNDRHYjdncVZMWTQzZXhnUm1oWURHWDBxV0Y4TG5IdEJienRxQm1BQy1FUlRWQ282LWhPcmJSUmYtSEU2YmhxWkVFRVVLOEpMeVJNbWFGbGYxQ2I5N3AyeDRoeXRwZG94Z0N1U1k4eExDdUhsWFBHbmZKQnk4V0FKTS1fa1ZRUDd2eUxvZmxUNW5aQU5QN05tZmIzWjItUkpOTnBQLXdfLVR1SDIzOGU2RWQ5YTczVVEtaVhCaXZQcDNzV3JJNzlub1JXZXN0YS0yR1U3by1kYlhJejZHZXpvNDlkSlk3dkhKUzFUWjRfMy0yMVRydzRQb2M4aEZfN3B2YUl5a0FvNTh6UTV2ZFpJQWRxQQ?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "GK PGE",
+      "publisherUrl": "https://www.gkpge.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "50"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -583,6 +1163,122 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-789e5629463abd3026",
+      "date": "2026-12-29",
+      "title": "PSE i TAURON testują lokalne bilansowanie energii. Pilotaż ruszy w gminie Kamienna Góra",
+      "title_pl": "PSE i TAURON testują lokalne bilansowanie energii. Pilotaż ruszy w gminie Kamienna Góra",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWUYxZ0c1Z2U1VUN1ZjEzWENZQi1ZT3dGZEsxVDJ6ODE5c3c4bGp3Sms3bjc0dmw3QWxMOFFPd29WVEZVLXJXUTkzZmgwSTlDMnZmZU04X2lreGpCZ1owSGlGZXRYOXdhZkhYZmVCcDBib0ZUTkZaNEFzS3dyU2hpdnhHd1VXMm1kMGx1cEgwQ0R3WFNVMzIzTGpWNEhoX0NkeEpDdnFtc3VxczBOT2NEMnRDQkY5SXk3YlhBLXVHUlpoVW1mcTB6U2Vob1psNDBvRXgyd0ItOGpsQnM?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "TAURON"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://www.cire.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-72efd7f81f2ec7b574",
+      "date": "2026-12-29",
+      "title": "Prąd, ciepło i chłód dla Portu Polska. Wielkie lotnisko będzie miało własny kompleks energetyczny",
+      "title_pl": "Prąd, ciepło i chłód dla Portu Polska. Wielkie lotnisko będzie miało własny kompleks energetyczny",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNTFKMklmalc3RV85QlMyZzdTX0hvX0xGaVNfTS1rWXJTd0RPb1FoWDNPVUJVV0xhVlZXTUZOay1acDJJeFBkcUFvcXdrUk5Sdk9jLWdXN0tSY1FlbGJCc2J3MWVIeE9Fb2x4QzFLd3ZUSVMxX2dkYWxzSmZlQy1vNXpJVTV5LUZZeHF0VVBn?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-721a3cb5e039047464",
+      "date": "2026-12-29",
+      "title": "Nie tylko odejście od węgla . PGE Energia Ciepła buduje nowy model ciepłownictwa",
+      "title_pl": "Nie tylko odejście od węgla . PGE Energia Ciepła buduje nowy model ciepłownictwa",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "pb.pl — source",
+          "url": "https://www.pb.pl/nie-tylko-odejscie-od-wegla-pge-energia-ciepla-buduje-nowy-model-cieplownictwa-1272625",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "pb.pl",
+      "publisherUrl": "https://api.gdeltproject.org",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "40"
+      ],
+      "discoveryMethod": "gdelt",
+      "evidenceLevel": "official_metadata"
+    },
+    {
+      "id": "src-715866e539cb8e2475",
+      "date": "2026-12-29",
+      "title": "DW-WIND Dawid Wysocki",
+      "title_pl": "DW-WIND Dawid Wysocki",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ3lLYlBnZl8zVEp0Y0VLTDgxNmRMcnFMRzgzdDVBZ0FqbG9TbExiWGd6OWcxUnR1TlR5bTd5dkdhMXBLalM3SGtaZ0lOeGpYYWNuSEtDYncwenF4UDJ2bklSR0lNajBudXFBQ3JrOEUtRnJkalNsZGQxclF2OVdhcEgxdUx4dS13?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-70dc89351d4dac6870",
       "date": "2026-12-29",
       "title": "Grupa PAD RES zaczęła budowę farmy fotowoltaicznej o mocy 45 MW w gminie Strzegom",
@@ -610,6 +1306,122 @@
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-6f7c6a3cad301033a0",
+      "date": "2026-12-29",
+      "title": "To było wyjątkowe 15 minut dla polskiej energetyki. Mamy nowy rekord energii z wiatru",
+      "title_pl": "To było wyjątkowe 15 minut dla polskiej energetyki. Mamy nowy rekord energii z wiatru",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVhZVUZhVUJSWXhzUEpIRUhaM2hqSnE0cDFRR1VfbG9STjJMS0d2enEyVFdmUkxDMjI3cXlfNWhuRW5ZMlFxNGhZZGhITVVERW9NdFJKYjRtQlpZNGZWcEFXUG12MWktVEtrcEtyV0czbEVHRXNGVk5id2dSbVphRDZmMGdsbzFDUzg0enlPcGlRdEpGSkpjQUhTZGd3NUlDdDViVmo0YnBoeFVjR0ZDaXNQRWZ1cmtMd09WX3ZCd1BlUQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-6f29c0429fba21f0db",
+      "date": "2026-12-29",
+      "title": "Record set for energy generated by wind farms in Poland",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "wbj.pl — source",
+          "url": "https://wbj.pl/business/record-set-for-energy-generated-by-wind-farms-in-poland-1035032",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wbj.pl",
+      "publisherUrl": "https://api.gdeltproject.org",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "40"
+      ],
+      "discoveryMethod": "gdelt",
+      "evidenceLevel": "official_metadata"
+    },
+    {
+      "id": "src-689a5fb7a64bc05951",
+      "date": "2026-12-29",
+      "title": "Energetyka i górnictwo",
+      "title_pl": "Energetyka i górnictwo",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Puls Biznesu — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SRUlsYU5rRXRscjgtNG91NGNwT0EyUHoyWEJiVEgwTlFJWnpJcjhyWS15VkZCYU9fd0FpM2pnV2hUVGx5S2ZuQUFfYnA2c2IxWUlQcndOOV9LWXNldDhaTkdXcFFCQQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Puls Biznesu",
+      "publisherUrl": "https://www.pb.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "26"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-66ae0c268652d589cf",
+      "date": "2026-12-29",
+      "title": "Polskie wiatraki biją rekord . Hennig - Kloska : Prąd w …",
+      "title_pl": "Polskie wiatraki biją rekord . Hennig - Kloska : Prąd w …",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "nettg.pl — source",
+          "url": "https://nettg.pl/polskie-wiatraki-bija-rekord-hennig-kloska-prad-w-przyszlym-roku-nie-zdrozeje",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "nettg.pl",
+      "publisherUrl": "https://api.gdeltproject.org",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "40"
+      ],
+      "discoveryMethod": "gdelt",
+      "evidenceLevel": "official_metadata"
     },
     {
       "id": "src-662fbfef3d6ef21c3d",
@@ -641,6 +1453,35 @@
       "evidenceLevel": "publisher_feed"
     },
     {
+      "id": "src-5d21818a9828523fd3",
+      "date": "2026-12-29",
+      "title": "Poland extends CPN fuel price scheme until end-Jan at cost of nearly PLN 1 bln - energy min.",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQnV2d2VHNFk5UTRnNmh0akNNdUlscFZjYTZReFBCZ29FTUFMbVluZmdxNUt2SFc1Vm9pVWxJZGh3VHd0aTFkekJiYzVLZ3JaY3R3Y3Y3WENrQWdWUmhmYXg2VEpNLTY0M012YmlrTmZWVzhFc19JNTV4VHBoY2FNNGJva1ZkV1RDVUdWSkRrcXk3Z3N2S1k4c183RmhjQTRVNDNuYUo4Z3JmdGVNaXotUExzcWx5c2s?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-503c488860a9d9e252",
       "date": "2026-12-29",
       "title": "Decyzja ws. przyszłości CPN we wtorek, uwzględni finanse państwa - minister energii",
@@ -665,6 +1506,64 @@
       "reviewed": false,
       "sourceIds": [
         "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-4e32a500a5c4a8a741",
+      "date": "2026-12-29",
+      "title": "Państwo zabierze większość zysków kopalni. Górniczy potentat wprowadza drakońską stawkę podatku",
+      "title_pl": "Państwo zabierze większość zysków kopalni. Górniczy potentat wprowadza drakońską stawkę podatku",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Indonezyjskie Ministerstwo Finansów wydało w poniedziałek wieczorem dekret nakładający na wybrane spółki górnicze nowy podatek. Co jest o tyle istotne, że Indonezja jest największym na świecie eksporterem węgla energetycznego, niklu i cyny oraz istotnym producentem miedzi. Państwo chce aż 60 proc. całkowitych zysków generowanych przez…",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/panstwo-zabierze-wiekszosc-zyskow-kopalni-gorniczy-potentat-wprowadza-drakonska-stawke-podatku-9244432.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-4c1b098f2219acfe37",
+      "date": "2026-12-29",
+      "title": "Ørsted sells its stake in the Baltica 3 offshore wind project",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "CEEnergynews — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0clhuMmJYVUlvNlUySk1DZVdmM3pZb2lwRVNsM2hNVzdvQ0c4b05lUVFjRzViOThEdmUzZ1ZwNkhwZXZubXpzeEk3UFpoZG5ORS05UzY1ZjJKSWdPSXMxRjZJRFFreFdHaWlaY2NNWVhSM2NhcUE?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORSTED"
+      ],
+      "publisher": "CEEnergynews",
+      "publisherUrl": "https://ceenergynews.com",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "35"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -728,6 +1627,35 @@
       "evidenceLevel": "publisher_feed"
     },
     {
+      "id": "src-42d9ec9122cbd959c7",
+      "date": "2026-12-29",
+      "title": "Tabela cen dla Gazu Ziemnego Wysokometanowego Grupy E dla Klientów rozliczanych w grupach taryfowych W0 – W5 w 2027 roku.",
+      "title_pl": "Tabela cen dla Gazu Ziemnego Wysokometanowego Grupy E dla Klientów rozliczanych w grupach taryfowych W0 – W5 w 2027 roku.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "GK PGE — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNU1R1TUNpYS0tRWdtYWhJOHBvZk5CeWNrb3V3ZHgtTWF4ck5fN1Jrb2ZpdUhzLUpmQ1JlM09FRGFZYW5EWjZhcVdWa19tTmhsaTczUm5DblJkU08yMG1seTdFbl8tZkdESVdTMnBVTk9JaG5PaE0zWEFEc0Z1R2xkSXAxYzFXVHh4YWltUEFHOUxhYXZXOXpuMFUwUzhkSXBpUi1CYkJITUdRTlZET05TZG90OG1OeHhPV3FlSnFuc3NTUmNEcFR2ejI3eXpLSmxGUDRwN3JYM2VtNUVvd1lQelQxMGRHRzlGQmZISlIwb3JGdG4wQnlzWmQ5RVhWUXVOZW14OURR?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "GK PGE",
+      "publisherUrl": "https://www.gkpge.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "50"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-4276679b0fdb9a4fb5",
       "date": "2026-12-29",
       "title": "Zmiana w zarządzie Taurona. Zrezygnował wiceprezes",
@@ -769,6 +1697,64 @@
         {
           "label": "Gramwzielone.pl — Google News discovery",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVHJ1dC1MaDFhQ0x3UXUtZlBQTkE2Ym54YlpWczhFME1oelBOdV9JR3IzM3Q5dUV0RzlWaEtIYlNqQnkxLTM0dEQ2NkxZdFlfd0h3QWVZM20wcDlUMFRYY3B0NVJoWldaQXRCc2lIZ0kwQ3FZTVFaeHNuYUZFZ1pYaFFWZFFhWnN2OFhWTGF4dFVDVjVaeDQ4c3F2TDNmenE5Q216TkxaWmVGaC05SlRISzloNENnd1U?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-3ed122727b647beb5d",
+      "date": "2026-12-29",
+      "title": "Średnia cena sprzedaży energii elekt. na rynku konkurencyjnym w III kw. wyniosła 507,57 zł/MWh - URE",
+      "title_pl": "Średnia cena sprzedaży energii elekt. na rynku konkurencyjnym w III kw. wyniosła 507,57 zł/MWh - URE",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbVBEVHNIU1RSUUdPdThsMjBNdFNtbDNydkpFSUhKLXV5ZXptZTdiRkFHNmFhMFR4U2dIVGk3Uk5TZ2xzVHN6RmQ5R1I2Z2sxampHMHFROTlfb0NmTHRGM0pWb2tIN1V0Mlk5NkpSTE1GVFlfSG1acWZMaVNIS2dPZEQwRjlLenQ2aHJGS3VjcjVSMHlRbVpFOW9DSU9uNzFDVEZfWnlnR256OUFPcHpIeHhSOG9WRWk1d2NZ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-36896ac57d667447cc",
+      "date": "2026-12-29",
+      "title": "Strona 2634 z 2635 - Wiadomości z rynku energii odnawialnej",
+      "title_pl": "Strona 2634 z 2635 - Wiadomości z rynku energii odnawialnej",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fdHZpc3ZGT2c2ZEctSERZLXpyMnU3Q2J2TnBtS0FURDRKLXV1QzE3clBYTjlzR3NWbThzTGxZeTY3QVdCdHQxNnBhTWFGeFZjTjlBbGRuY1hhYmVSZ05QSw?oc=5",
           "type": "press"
         }
       ],
@@ -844,6 +1830,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-2e668b82dc6032c2e5",
+      "date": "2026-12-29",
+      "title": "Innowacyjny projekt z udziałem Taurona i PSE",
+      "title_pl": "Innowacyjny projekt z udziałem Taurona i PSE",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — source",
+          "url": "https://www.wnp.pl/energia/innowacyjny-projekt-z-udzialem-taurona-i-pse,1134101.html",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "TAURON"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://api.gdeltproject.org",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "40"
+      ],
+      "discoveryMethod": "gdelt",
+      "evidenceLevel": "official_metadata"
+    },
+    {
       "id": "src-2c7bc01c7b39cce5a0",
       "date": "2026-12-29",
       "title": "Rekord w polskiej energetyce. Wiatr dostarczał 9,37 GW mocy, pokrywając 62 proc. zapotrzebowania KSE",
@@ -900,6 +1915,64 @@
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-225bf05c935d81f27f",
+      "date": "2026-12-29",
+      "title": "Ropa i gaz drożeją po atakach na tankowce. Co planują USA?",
+      "title_pl": "Ropa i gaz drożeją po atakach na tankowce. Co planują USA?",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNekhkd1BlQWwtZU85a2tmNjJ2ZXlQUnpkd2hSd3RGM3pUY3F4UDQ5cE1NdlFWNEdMOWxTWmxVbWdhc0gxV0VubVcyV1RuOXNYRjV4SnViRHZLMWJBcFBncHdiZHp0ZERjVk9saGF5VklTLUk0QzZYRU9pY1c0ZlVoWm4zVUd2d0xEblM3cGc5ZS1IV084RUh2QTFR?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-20fd4552d8134699d7",
+      "date": "2026-12-29",
+      "title": "Pakiet „Ceny Paliwa Niżej” przedłużony o miesiąc. Ale z ważnymi zmianami",
+      "title_pl": "Pakiet „Ceny Paliwa Niżej” przedłużony o miesiąc. Ale z ważnymi zmianami",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Rząd zdecydował o częściowym przedłużeniu pakietu \"Ceny Paliwa Niżej\" do końca stycznia 2027 r.; w styczniu na stacjach obowiązywać będzie obniżony VAT i cena maksymalna - poinformował minister energii Miłosz Motyka. Akcyza zaś wróci do poprzednich stawek.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/pakiet-ceny-paliwa-nizej-przedluzony-o-miesiac-ale-z-waznymi-zmianami-9244397.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
     },
     {
       "id": "src-17778cae2a2cf8eadc",
@@ -961,6 +2034,93 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-112c6b52afcc07c096",
+      "date": "2026-12-29",
+      "title": "Wzrosty po 30 i 70 procent na koniec roku. Sezonowe rajdy na polskiej giełdzie i kolejny rekord „40”",
+      "title_pl": "Wzrosty po 30 i 70 procent na koniec roku. Sezonowe rajdy na polskiej giełdzie i kolejny rekord „40”",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Wtorkowa sesja na GPW przyniosła kontynuację świąteczno-noworocznego rajdu. Podczas gdy główne giełdy w Europie stały w miejscu, a Wall Street osuwała się pod kreskę, inwestorzy w Warszawie bez wahania kupowali akcje. mWIG40 pobił swój historyczny rekord, a reszta uparcie do tego dąży. Orlen dostały świeże…",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/wzrosty-po-30-i-70-procent-na-koniec-roku-sezonowe-rajdy-na-polskiej-i-kolejny-rekord-40-9244469.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-0fe36a57ae85aa73be",
+      "date": "2026-12-29",
+      "title": "Uzasadnienie_KA17_przedlozone.pdf - Polskie Sieci Elektroenergetyczne S.A.",
+      "title_pl": "Uzasadnienie_KA17_przedlozone.pdf - Polskie Sieci Elektroenergetyczne S.A.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Polskie Sieci Elektroenergetyczne S.A. — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi-AdBVV95cUxPa01TdllXSXdpUFpNZm5URlZYTnlISjVlVnN5RGtyMTg1RllfZ2Vrc042Sm5vcHpnNjdiWTl0dHY5c1BVQ0R3ZVZUQnhDS2taaTI0aTg1LTVacXIySHJTdmxVZ1hBbjJPaFM0NlVSck13NHY4Tl9ZMXRpVlVUMlNZWHJydFBpU2c0NDFlNnM1cURMRnZvRWxmTzN4ZktQNW5mVUROR0czQ08wN0hkUmRUTlU4SXZWcEZxZXdjN2NLMUpfQkkyMzRjTUJOSDJnbjU1YVpNcnRjVmFsN2RTLUtvTFMtYjliSDljMVVfUEpmT2hGdmswb291bWVvZzZWNVZVSGxYYk1NampQMmdBTEJYczRpbzl5UlNpWFZXYTFZSzdzX3lvckJQc1ptbWFlQjZ4SWZocHAwUTRuQzBvWDh1WWZ3dHJXNjFDc1A3LWVEeWxLMkpQUGQ5TG1xanhTbXAxb2pFMlRIUzB4Njk4eHVkVWJzaHplVE1FZDZIS2lwMjZJVk9hczhYdXpHenZDU1dOS1VMX2ZobDIwNHdYVEhRdExtc0JoUE9VRzZxdXl6S1Jxc0FwZGl1RzU5TWl5MjVDa0taNC1RcE1xcDRJTFJVVXV6QlFtUmJLZE0wdDlsVm9qcmVTYUwxT1hhcU01d05wcnM3QkNYR0FWakM4TU9RYTR5cHBKcFA0MmVFLTdjcFY1cUlmM2lIeGZqZEcwR0Jub1FQVklsS2QwSUFrUXBLMWp5UzFGMUlfMHJrcUdsaGQ1a2d5aHNvRDIwRlF2NjJ4UW0yTWpEZzJ4eThmd2FUVXB3MmJpU1JRUEpTWmlEaVJYZERhVGNTcTFqcUxKeVktc2dWRGFTc3gyRVYyYjJsNERiS3ZjcXRPSDZlY0xONmpDZDJMcVNNczAyandUVkV4QnU2WVRVMU1qZEhIU0pEZHA4YVdGNzlzeTZHN1NFeVFoY3hEM214OGRESWJPZGZVTl9BQlh5SFFST2dfUTZaUGFuNUNCZ1FHYm5zd1B3UXM3X1VEaVNna3VUQk16TDdwRTNCMy1YeHVaU1pmeE45WmVDSUhHVzRiM25CM1NhNmZPWkk5MnhqSUtHQUxhTUlUczNWdVgwMHRqYklaU3RrdUZNME5Na3BIRjlEd3FUQUE2anREMVBpR3Y5NU4zV3l6cDJ1V3Z4SDRuLU5rQVdXRzVma09hd2VfNW81Uy1vZ0R2VmxyTU5QY2RnVHJrdkhPdUs2QWFOMkVKZ1BvYzdsd0hiUWpIYnk5cVJqYnVzXzJ6NjRNVVFkNVltZ2JPc3ZOTUhPNHowLWtHVHB6SHEwY1R0LTFvLVNaT1piUkNkMTY4YlVaaFRkSQ?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Polskie Sieci Elektroenergetyczne S.A.",
+      "publisherUrl": "https://www.pse.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "14"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-0fe11488f48c0f22cd",
+      "date": "2026-12-29",
+      "title": "Zal_7.11.pdf - Polskie Sieci Elektroenergetyczne S.A.",
+      "title_pl": "Zal_7.11.pdf - Polskie Sieci Elektroenergetyczne S.A.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Polskie Sieci Elektroenergetyczne S.A. — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi-AdBVV95cUxONnZxd1hSeDBwRTRHMFVCSjVNbm5iQVFoU1d6RVl3YmV5MWF3SEFqblZKaWVLUWhHOENxSjg2MUVyNXh5a3c0YVBqd0RaZzB0NVhCeG9IMjRUckJJMV9SWU52UXNGbEN1MXlmUDZxV0ViQ2VKNFNMZGo0dEVvRGFvdWRHeWdTNFZxcjJibGhWcVUxVk1jRTgySnVOZnJrNjZmYWFyQVJJS3VYWmI3XzJ1R2d4NDFHMjBZTFNVcElxSFVvalBNc2ZzdjdJZ2hmZFhnS2tjNllYc0F0R0hfSTB6VnJkTm1SMTRhRXVCeHBsUTJ1Z2lXZUNBSDd4Qk1kN25scGVONUYxdU8wcDY0eDBEZ0RkMlF5QTRoeHdqX19hRTZWeUF0Q1drajBORnJldU5uLUdPZVlSQmo4UWk2NDFxLVdZRjhMSVp1OTNITDhiUUFYN1BYSmFTYmMtbl9TaldqUTlndTZxRGwyM0NJbDcydTdYYU1URENvb0hqTU56M01nYkVyTDE2aHlFeGJOWXJPandVbTcyY2tPSmd0WGZBY1hWX1kyT3V2VXliTGdCbjFVZkNFZGhpdC1lYktSMDR5VXMtMl9lZFhqd0VhMFVISmItLTVfYm5RUV9ZRDF6dzlkeFYyQ3pMQzU0dm16SlhTdjdNaC1GRlVlZGhRZ1NGSWdSam9xZDZfTFRJaW1lelpCTHpaeFkzWjRkYWNyT2VCdUl4ZDFsT2hqNkk3ODg4aGhwb1JQaXpja3A4MGxqYWRkeDUxRmxnWGt0bGdxSTNUbXFybkg1c0c4a09uNGZDQXNHT09FSThydjJ4dDRfV2w5ZzNVSGJ1S0wwM2luTnlObG1CWmdzTHBlaExELXEzd3pQVmQ3NGhMa0hVSXBDVXNnV1lXUkdvYmtlNGJxMVYxTXFKcHgyOHF1VlRkUWtzMnZobWNINUVONlhueGdDNWc1cHh2eHdnaHV6dzQ3UkdlajVCZmZBZDUwaFFhaEJmM0lMZV96S3ljcjRGLTdsRnJ0Uy02N0R1UXBDMDZ4cXJYbEw0RU9xUnpkd3p0NzQySkk4OGV6dm9hSDFsb2RSeWhLSER0WEh0SS1ScDRWbV9BOWdXeTh0Ry1oUER5MUhQMk55NTRIc1lOTkxsdlhreTRWajBCczJERHRibWJxWGFJcVFqVm9id3pJUzZURUZxbGEwM2hvN2Q3VmVKSGhIU3RNM1ZfdjhQWG9pYkhlWUFHaE9LUGhtcEFUQUF2WDFOVklSRXA1WWdFRXhfY3B6LXRkaEFjUk1CeU0yTzFIMVlmSGhULUNJV3BBQ1JJX1ZFb0dIdmVDMW9zelh2OWp1VDlDbHV0QUFDRQ?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Polskie Sieci Elektroenergetyczne S.A.",
+      "publisherUrl": "https://www.pse.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "14"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-06d1fe0eb57da9eba8",
       "date": "2026-12-29",
       "title": "Nie są monitorowani i umierają. Rośnie liczba ofiar elektrowni atomowej",
@@ -988,6 +2148,35 @@
       ],
       "discoveryMethod": "rss",
       "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-059473478dadb73ba5",
+      "date": "2026-12-29",
+      "title": "Co się dzieje z OZE, gdy przestaje wiać wiatr i nie świeci słońce?",
+      "title_pl": "Co się dzieje z OZE, gdy przestaje wiać wiatr i nie świeci słońce?",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTkYwUUdiY2dJVDFTdnpuYXh6dnNaTFYyaG9RMUU3UFVHSnZYakx5c2E2Vkt6b3RzTm93TXgtSS1kMW1fT2g0Q2Y4d3RtV0djTmZ3YWtoa25NWE05UHNJQkdQU2txR1pJRTVSX3VuTXI5TWRrNDZDalppNnlrRkluUHZWMHEybU5FWUozU0JSbnJxNHA1Z1dQQkV2T191LXBvdjhibFFDa0p6and2YkFIWEp5STZBSnNNV1k3NC1fYw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://oze.cire.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
     },
     {
       "id": "src-0131894eb2952d72e1",
@@ -2068,6 +3257,35 @@
       "evidenceLevel": "publisher_feed"
     },
     {
+      "id": "src-72213e028d8196bf85",
+      "date": "2026-12-28",
+      "title": "Zmiana w zarządzie Taurona. Wiceprezes zrezygnował",
+      "title_pl": "Zmiana w zarządzie Taurona. Wiceprezes zrezygnował",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSVBmQUUxakpKZXNKcmZsME1ObU0xMjY2MUNHaWhwYzJyYml3SE82UVVxMmE0bll2VXJPSHU1Mk85VVhmU3pVS3dXWXZfMTR1Q1FNMEJiSjM1NUktRGNRTVVOM1lBUVRCbWdEdHJ2MG0yOC1qdzh5WHJPcUpSWkRDd2FLOHNha2ZUTmtHamFpSF8wUDQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "TAURON"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-6db48fbeb412b2c0ff",
       "date": "2026-12-28",
       "title": "Jak ograniczyć koszty energii w przedsiębiorstwie w 2027 roku?",
@@ -2394,11 +3612,11 @@
       "lang": "en",
       "translated": false,
       "translationStatus": "not_required",
-      "summary": "Indexed headline; open the publisher article for full details.",
+      "summary": "Tauron is contacting customers whose personal data was affected by a cybersecurity incident at its two sales companies. Online account passwords and customers' bank account numbers were not affected, it says. The post Tauron begins notifying customers after data breach at two electricity sales companies…",
       "links": [
         {
-          "label": "Baltic Wind — Google News discovery",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRGdWVmlKaHd4ZnNvaExqT3V0YlhHWnNNWS1QY0ZzTkhDU182S1ExT2pVeHh6ZTFwa2lhZWlSQUZPQnk5WDZfQ3pEa01hSHR5MGJDcFF1NmFTZXFtY3lVZHd3engtNUR5RnJwNDlrTzdOdjNvSlA4WFJ4d3o5X2piUU9oVFh4RVpyVEJZdDJOTTNXeUVEWG50Y2VZcUJmY1A1R1pJN01lUjZqVXAzYVE?oc=5",
+          "label": "Baltic Wind — source",
+          "url": "https://balticwind.eu/tauron-begins-notifying-customers-after-data-breach-at-two-electricity-sales-companies/",
           "type": "official"
         }
       ],
@@ -2406,14 +3624,14 @@
         "TAURON"
       ],
       "publisher": "Baltic Wind",
-      "publisherUrl": "https://balticwind.eu",
+      "publisherUrl": "https://balticwind.eu/",
       "region": "National",
       "reviewed": false,
       "sourceIds": [
         "72"
       ],
-      "discoveryMethod": "google",
-      "evidenceLevel": "indexed_headline"
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
     },
     {
       "id": "src-2f2cf717885645b1ee",
