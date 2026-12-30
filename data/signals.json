@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:25:02+00:00",
+  "updated": "2026-12-30T01:32:55+00:00",
   "signals": [
     {
       "id": "src-fea31c7c20838f3bf8",
@@ -26,6 +26,93 @@
       "reviewed": false,
       "sourceIds": [
         "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-fe24744571548a2fe4",
+      "date": "2026-12-29",
+      "title": "Od 18 stycznia 2027 ruszają dotacje na ciepłownie geotermalne",
+      "title_pl": "Od 18 stycznia 2027 ruszają dotacje na ciepłownie geotermalne",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWHJtS0U2dFlyUmJYenRqZ1d5Wm0wZUhRek1lSGMxYlRJSmlvMm5MRm53dzNaaWtTQlVvS29ORDZSZi1pZlhMdnBIYVhKd1RNZ1dXTkw5eHJpTDZrODZPWmV3eHFMTndOeTRoQ1R5dlpDQjdNOGxiS0Jva2MwdEdSMEtyM0xmVDVIa3NLdUg2TXBTYXNqZFNUNmFyQ0ppdlJuY2RqZzIwcUN1VTdldG1va1o1UDhPUTN3aWdmbHlfYkpDLWVfMWc?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://rynek-ciepla.cire.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-fe1c1b35cba6c830b0",
+      "date": "2026-12-29",
+      "title": "Wyciąg z Taryfy dla usług dystrybucji energii elektrycznej obowiązujący od dnia 01.01.2027r.indd",
+      "title_pl": "Wyciąg z Taryfy dla usług dystrybucji energii elektrycznej obowiązujący od dnia 01.01.2027r.indd",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "GK PGE — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNdUZKT3dfNjY3QjUycDJNWmYyLWEtV3FLTWtYRnVRSVFfT25jajlueUtEZHhSaS1OS29QcnZkNG1SenNQQkJfeHRMaXM3Z2RlQmFWNEN0SmgyUUw5bnIwS2RoUm0yUXo1RjA3bE0xeEJWdjByaGcxRThpTXZ1R2p1NHB2Y2lsdzNkXzFMcENnR1hsUDJXcVpXZUhxYWxYb3RpQUtrUzd0N09RaVZ6ejEzc2ZNcUQ2MFVrMTJOSzM4ZWRJWk9KbGtYN2tQSDFDWWhteEtCanp0RDFQTjlrUjZZNi01SzhKQXJTUjRPUEw0bjJzM0p4YmVPNk9ISFNGbnNxdXAzR2lpUWloTERpUHF5ZlVzbzl0b3d2aWxHa2tZd1VTSnRjZE02ZnR3?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "GK PGE",
+      "publisherUrl": "https://www.gkpge.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "50"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-fa9bda538e097cba14",
+      "date": "2026-12-29",
+      "title": "Magazyny energi",
+      "title_pl": "Magazyny energi",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mMXFmMURMTlMydGF4MHo5dlRTeVlXaS1vR0kzbHZnX0F4MFJZWU9ST3BjdTJvZmt4SWVkdmNldU05SDQ4Z3hSQ0kzUC1fM19acFl6S1d4SXFVdzVZR0NRd0Fob1RjYlhkRTQ2Q2ZtaVJfQQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -174,6 +261,35 @@
       ],
       "discoveryMethod": "gdelt",
       "evidenceLevel": "official_metadata"
+    },
+    {
+      "id": "src-ec242464323fefce81",
+      "date": "2026-12-29",
+      "title": "W Bydgoszczy pojawiły się Elektro-Paki, to urządzenia do segregacji elektrośmieci",
+      "title_pl": "W Bydgoszczy pojawiły się Elektro-Paki, to urządzenia do segregacji elektrośmieci",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOLUxONWdkcXRNSU1IWXB4aHp6ZzJIM1FhR0EtYXNnX1FRSlFtYTNDaWZTZVJub2pkUGNVaHM2WGczN2NuTDNmSDBtcTB5c3g0Q2k3QlZBZzIzNzU5a25ld1ZfM3BXc3h5QUZlZTdZa2FiTGtkWlBnbjcxeE1TOF9LbVNycTd5enYwMktoMEY3MFVtRUNnWW9yMzZUZG5wTlZSeldUV2ctNVVnNEprMjBaNEVWeEw2dC1jUmYwWFpyemM5dFMwelM0VUt3TjcyanJ4TGVXQjBKZFpULXRIMXBHMVVjUQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://zielona-energia.cire.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
     },
     {
       "id": "src-eaeaf5353e69b670e0",
@@ -524,6 +640,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-bfdc89e16fe0a19b84",
+      "date": "2026-12-29",
+      "title": "Po wydobyciu gliny powstaje farma fotowoltaiczna. PAD RES buduje instalację 45 MW w Rusku",
+      "title_pl": "Po wydobyciu gliny powstaje farma fotowoltaiczna. PAD RES buduje instalację 45 MW w Rusku",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNXpGb0tzdFZNQjVnaDdHYTVfRV83cy13N2dLeGE4eHRoTHh6cHBzaFlWTlpueWZ2SlJEM1ZuQ183ZUNFOWxkNS16cEV2dWZqYjNnenVPSFI1Mms3dEp2YTNFUFZrY2pIc0d5QWVOQ3plaXEzRlhwcG5BcUo5MkFtN2pKbWF0Y1ZST0F1dU5kY2lyNjVjSG8zVEwyNkdGYzVUdTlaZmpZWEZCbTAzS1M0d1RlMFJtcl9Qc05iYVNCY2ZsemdoUU5IM3JXY0FTREE1SnQ1dThqSVFrcjRkenc?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://oze.cire.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-be9913dd4583c5fdca",
       "date": "2026-12-29",
       "title": "PSE_Przewodnik_GFM_MEE.pdf - Polskie Sieci Elektroenergetyczne S.A.",
@@ -565,6 +710,64 @@
         {
           "label": "Bankier.pl — source",
           "url": "https://www.bankier.pl/wiadomosc/akcje-spolki-trumpa-runely-na-historyczne-dno-w-tym-roku-kurs-spadl-o-prawie-90-proc-9244352.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-bb3aab22de26049859",
+      "date": "2026-12-29",
+      "title": "Ceny ze energię elektryczną dla Taryfy dla energii elektrycznej dla odbiorców z grup taryfowych G, zatwierdzone przez Preze",
+      "title_pl": "Ceny ze energię elektryczną dla Taryfy dla energii elektrycznej dla odbiorców z grup taryfowych G, zatwierdzone przez Preze",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "GK PGE — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOY0wtVWdUTDNkZzhraV9paWFmWTlhOWl2MHc2aFNzNUVuYjdfYm9McU8xV3ZjOXZPUkRyd3Rnc1VFMFJGckRINDlkOXh6U0Fha0ZtREdOeHVPXzRLMWU5MEY4SG9xZjZISlh0V095YUpEbnJ4d3lrVDdadkg3TXhQR3RRRlVzNjJQaHQyMnRKVDhFU19OTWFMWFl6bTY0aHZJUWpPNjczN29mV1BKVW1KeXZRbks2MVJYUGFMRE5XU0k4OWl2UnpsYnFBWTB6SC0zUEhKM184bDVKZjBvU1ZtSEZJRUtFdnpKZVhFV0tiLTNUNnpPVnk1RGljZ1VtTTZPdG9sRmtOLXg4TDBTbF9vek96SW10WTM5cFh0QlhCWmxNOHlxYXpSNFI5RVRVd2FNT0JUd0lBcElPckItenY4TGVKNnZsLTJNZ0pOX09nemR3eDJ2QmIyUUl3UnNIWEt4Nm1nNEVweXZ0OEc1Vnc?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "GK PGE",
+      "publisherUrl": "https://www.gkpge.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "50"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-b9937252b6a803dac5",
+      "date": "2026-12-29",
+      "title": "Pakiet „CPN” przedłużony o miesiąc. Motyka: Nic nie jest wykluczone",
+      "title_pl": "Pakiet „CPN” przedłużony o miesiąc. Motyka: Nic nie jest wykluczone",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Rząd zdecydował o częściowym przedłużeniu pakietu \"Ceny Paliwa Niżej\" do końca stycznia 2027 r.; w styczniu na stacjach obowiązywać będzie obniżony VAT i cena maksymalna - poinformował minister energii Miłosz Motyka. Akcyza zaś wróci do poprzednich stawek. Kolejne przedłużanie CPN będzie zależało od sytuacji na…",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/pakiet-ceny-paliwa-nizej-przedluzony-o-miesiac-ale-z-waznymi-zmianami-9244397.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
           "type": "press"
         }
       ],
@@ -1076,6 +1279,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-8489d4b0d6c6a0d0a1",
+      "date": "2026-12-29",
+      "title": "Uzupełnienie składu Zarządu Polskiego Towarzystwa Energetyki Cieplnej",
+      "title_pl": "Uzupełnienie składu Zarządu Polskiego Towarzystwa Energetyki Cieplnej",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRVF1TURiSjk3MHZINTVMeXp1QnBhVEQtM2RncUZtaDd1aW1xWmRRVWtIaFpkT21FOXJsRmdtYnJDcXVFR1dwNTZGbVMyRzFFSnBmaWM5d3FaaC01TDZLSVlHdGx1WDBUQ1RCN3Rzbno3bWlXdWFqZGY4Q3lUQjBPSjRSLTlCcGlVVjd3dFlRaFhHZlpucnBYTlp0cXVvZmxNemdEZUNqR0JZMEtGUDhoUjlVZE1xQUxBSXdSNzVIdDMyLWNnTHBCX3F6MThyUFNfQ2JHOEtYUjRMZw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://zmiany-kadrowe-na-rynku.cire.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-83ecc1ff79295e8595",
       "date": "2026-12-29",
       "title": "We wtorek PSE odnotowały rekord generacji wiatrowej (PAP)",
@@ -1303,6 +1535,35 @@
       "reviewed": false,
       "sourceIds": [
         "19"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-6fa7b80c556fb6bcef",
+      "date": "2026-12-29",
+      "title": "Trwają rozmowy płacowe w Enea Operator",
+      "title_pl": "Trwają rozmowy płacowe w Enea Operator",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaXVGeXZudmtfV05vVjFjbFhpMlFTRktVemlKZzg4NzBvS0JsLTZoNTRJT01rcnhYWTk0ZXpORTd6ZnFXQm5qLVZWX0QxdURtT05Fd19wRUhQdGdNaTBCeG9TUUQyZEFMbVZCUFJ2SGoxN1FxS3NubmZqZS1IZmNFcy14aXlaWmM1S0ZZYWdCMUtWRU9YSnA1ZkkzUUFBRm8xOFQw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ENEA"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://www.cire.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -1888,6 +2149,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-295fa68c4263f98167",
+      "date": "2026-12-29",
+      "title": "Niższe opłaty za dystrybucję energii w Energa-Operator i nowe strefy czasowe",
+      "title_pl": "Niższe opłaty za dystrybucję energii w Energa-Operator i nowe strefy czasowe",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energa Operator — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMFhMbTJUV25ZaTRqQWlwVGJNMEYyUVNLem9LeXJNS3ozaHZId0E3M2tKLWY2dFBZZHlYMGlOR0FvMDAzNnZZa29wbHI2dnM5aDN3V1Nwb1poOU1JVE9weFY4bW9TMndxNUdWMHhobENacm1SZElFT2dzeVVZZFhUMXBDYXo3Mms0VTF3TkRFMUdBcmVmRmJUcFJoSFZiai05dk4zeTJPdFhqbHlkeGpuTTNrRk50T01rNWpSMEN5UQ?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ENERGA"
+      ],
+      "publisher": "Energa Operator",
+      "publisherUrl": "https://energa-operator.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "17"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-277cbaa966b9de0c50",
       "date": "2026-12-29",
       "title": "Jeden atak i gaz gwałtownie drożeje. A magazyny w Europie dalekie od wypełnienia",
@@ -1958,6 +2248,35 @@
         {
           "label": "Bankier.pl — source",
           "url": "https://www.bankier.pl/wiadomosc/pakiet-ceny-paliwa-nizej-przedluzony-o-miesiac-ale-z-waznymi-zmianami-9244397.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-1ac62962218f2014aa",
+      "date": "2026-12-29",
+      "title": "Hakerzy okradli kody modeli AI Goggle'a. Akcje Alphabetu poszły w dół",
+      "title_pl": "Hakerzy okradli kody modeli AI Goggle'a. Akcje Alphabetu poszły w dół",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Firma Google poinformowała we wtorek o włamaniu, w wyniku którego skradziono kod dwóch niedawno wydanych przez tę firmę modeli AI: Gemini 4 Hydrogen i Gemini 4 Carbon. Według „Financial Timesa” sprawę bada Federalne Biuro Śledcze (FBI).",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/hakerzy-okradli-kody-modeli-ai-gogglea-akcje-alphabetu-poszly-w-dol-9244488.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
           "type": "press"
         }
       ],
