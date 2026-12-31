@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:37:33+00:00",
+  "updated": "2026-12-31T18:37:35+00:00",
   "signals": [
     {
       "id": "src-e6e2eb9be8015ee67e",
@@ -60,6 +60,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-d52e31bb5167925f87",
+      "date": "2026-12-31",
+      "title": "PKP Cargo ma umowę z PGE Energetyka Kolejowa o wartości 1,06 mld zł netto",
+      "title_pl": "PKP Cargo ma umowę z PGE Energetyka Kolejowa o wartości 1,06 mld zł netto",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcThsRFVqQm1fdXBUNFdSQjdiVnBQZTBQbklDMXl4d1pOeGxhX3pnR01rbnpRMENFbjVwYWkwMDgtbG1OenpUeHBaemFpMmN3UmZ5dm1pVTdjeWU1aWZTWTFvNm5WWkZIZGxNc3lhU0FWbVVxWHZmcWRQeHdGNFRVd2xnY3ZHcjVPckRCcUZzTktGTEZvM2xpRDI0LWZTVHBKR3J2eUc1dzVXWDJDT3FVcw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-c8e29918dcf34495df",
       "date": "2026-12-31",
       "title": "PGE może kupić Energę po przecenie",
@@ -84,6 +113,151 @@
       "reviewed": false,
       "sourceIds": [
         "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-c41b352812919e49d4",
+      "date": "2026-12-31",
+      "title": "bon energetyczny - strona 3 - wiadomości i popularne artykuły na wnp.pl",
+      "title_pl": "bon energetyczny - strona 3 - wiadomości i popularne artykuły na wnp.pl",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GQ0dTVGdIalRVTTROdmE4TWVmLXhoM2tvQ1hrNzk4R2pPaThvTG5rOVJwV3ZyT09OTnROektPdGlMWldjSk9CZkxCVVhaN01qWGdyMjRPdkFNS3ZuV2pvdklZamduRFE?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-c3fa5153a824f2a8cc",
+      "date": "2026-12-31",
+      "title": "Takich dotacji z NFOŚiGW jeszcze nie było. Pieniądze na wychwytywanie dwutlenku węgla",
+      "title_pl": "Takich dotacji z NFOŚiGW jeszcze nie było. Pieniądze na wychwytywanie dwutlenku węgla",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONGYxaEFUUWtoYjB2cWFOMENtbDlxN2lrM19HcEEyUElBME50TGdtb2NJTFBCZl9nb0FoTmNKcmtlYXFzUzJiY081bHVyUlRMUXFhQXktZEZDbVB2SE5nNmtscjVlaXJOam1qbXJsakpEOGk2V3lRTnRfcnktX21IMnpsaWIxUmszUmplTFlOaTBpXzV4T25FNA?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-c1c145e2f05cc68103",
+      "date": "2026-12-31",
+      "title": "Po co nam magazyny gazu?",
+      "title_pl": "Po co nam magazyny gazu?",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Gaz produktem sezonowym Huta szkła, zakłady chemiczne czy jakaś inna fabryka potrzebuje do swoich celów mniej więcej tyle samo gazu przez cały czas. Jednak w energetyce i do ogrzewania zapotrzebowanie mocno zależy od pory roku i od aktualnej pogody. Gdy jest chłodniej, zużywamy więcej gazu…",
+      "links": [
+        {
+          "label": "WysokieNapięcie.pl — source",
+          "url": "https://wysokienapiecie.pl/123836-po-co-nam-magazyny-gazu/",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "WysokieNapięcie.pl",
+      "publisherUrl": "https://wysokienapiecie.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "19"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-b6735edfe68ff50fed",
+      "date": "2026-12-31",
+      "title": "Nowe normy dla paneli fotowoltaicznych od 1 stycznia. Chińczycy przykręcają śrubę przemysłowi PV",
+      "title_pl": "Nowe normy dla paneli fotowoltaicznych od 1 stycznia. Chińczycy przykręcają śrubę przemysłowi PV",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaVNvWWtIVXdlamJZU0VjeGpianllbHpMWU9jV1pLVHJfQks1RDk5SlBTb1BYUEtHSzJCS0RDUTFjT0g3RS0zUkl6bTNCY3ZMSjRtOTNVWXRvZGt6QVlOLUpXWWREOGJtMXVrRDAwQWRGakU5R2l4eWlrT2dmSXpKbHViaEE0LWxsTDFwbDVMM0RtV2trNDhlLXUwRHVuckJucElvTEtkQUgtUTB5UXpvZzRTWTdYRXhodFpQTHFxUF9kMHVCdy1Kb2FudFQxZWdqLWdJMl9JMHduWXA3TWRqa1R4eGI?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-b4262b7ba661fb1e69",
+      "date": "2026-12-31",
+      "title": "Azoty chemicals extends gas contracts with Orlen until 2030",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOWhUajVqblZQS2lrQ3NjU3lxdklDeW1sNWd5Ym9kQkxfakloRGNZZEtEU0NDUTNmc1VyWVVxbllaejY1XzRIRE5wNXE1Sjd5RFRRWVN1QlZuQTdpck5IRERQQTZIdGRRZUo2OW5HMXVYOWRiQUFGQUowN1Z1VG9TNzFfcGczTWM1OEpJaDBwOTFNNmlnTFUzUA?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -142,6 +316,64 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-97e19f7fac330d7218",
+      "date": "2026-12-31",
+      "title": "Kopalnię złota zamienią w elektrownię szczytowo-pompową",
+      "title_pl": "Kopalnię złota zamienią w elektrownię szczytowo-pompową",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQekppeGhrbzdzcmtFSmlvQ2NlU0RjOHd6V3B1am80Qkg0ZlBxVFh2ZFd2b3VlOC1UWjJtQldrM0NLenFyeWpybFRocjIzNGhoaXpCRENSZkVWZ3ZIdHNqS3ZhOGVIMkkzR2xucGdBdmlOeWlCZHNpQkJaSExSMWNrTHM2TFdpeTY2dDlDUXMxbnBmSURqM1Y3dDQtT0xIWlAyY29WTF9n?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-976f47047b14c4e6c9",
+      "date": "2026-12-31",
+      "title": "Zapasy gazu w magazynach UE poniżej 55 proc., w Polsce równo 81 proc.",
+      "title_pl": "Zapasy gazu w magazynach UE poniżej 55 proc., w Polsce równo 81 proc.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQanQ5dU1ydjVzelhMYVpnU0lJbG8yNTByZlZCOXJvVUFjV3ZnVXhfRlpENDFsNWtvajFTWG1sNVl6Umd5bzFnUGZiYnZfdHE5U3lKX2F0b0tjZmdtbTNQNF9iZ1lseEV2LXFXbFl1WXJ4LVNnOFlxOVIyQmg2d3NFbzRsak0xc1RxMURhMFYyZWFTamdCMWxQVE80T1ZLQzlzSFduZXY2eFc?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -321,6 +553,64 @@
       "evidenceLevel": "publisher_feed"
     },
     {
+      "id": "src-7ede9a6a52f5bf8a38",
+      "date": "2026-12-31",
+      "title": "Nikiel zamiast litu. Nowe magazyny energii dla sztucznej inteligencji",
+      "title_pl": "Nikiel zamiast litu. Nowe magazyny energii dla sztucznej inteligencji",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYkxzQ2wtZ0tPMnIxd2Y5NHhiUUZfc3NubWFFY2VWT3lIN1R4MXE2eDhTa0xERXRrWTdmMzJ5aVp1MGdmcXJWdHh3ZnlYWkw2WUFzbERad0d0LUlUU2RLZ3pYbFJsNGtwcGFLMmQ1TG8yOFBMb2NWN19RcjcwWWNscjY4bjhneng2LUFHeTlBUlQ4VC12Xzl0YkpB?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-72ec6d8ddaf68e7d63",
+      "date": "2026-12-31",
+      "title": "Re: PSE Rekord generacji wiatrowej we wtorek",
+      "title_pl": "Re: PSE Rekord generacji wiatrowej we wtorek",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRU81eWUzMkhLbmw2eG5HU3dQNGFqSWU3NTlpUXU0cGhyOS16VW5tUDMyTmF1OTlNUXpVOWR4dGVKa1FsMDZmN1BOSkVuVWRrUlBwVnJvUExnRmR4bUZKQWNCc1licWFNTERQWWI2cngtYUF3bmkwNy1LaVdJM2czVFBId1kwUS1Sdm9TcVFJaU5TVkx4WnA4?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-6c6aaa2b21505ab356",
       "date": "2026-12-31",
       "title": "Gaz - strona 126",
@@ -348,6 +638,93 @@
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-68a98b56c619bb7cfd",
+      "date": "2026-12-31",
+      "title": "Prezes PSE: Dzięki wiatrakom w dobę zaoszczędziliśmy na węglu 73 mln zł",
+      "title_pl": "Prezes PSE: Dzięki wiatrakom w dobę zaoszczędziliśmy na węglu 73 mln zł",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0JCU0pwVklaZ21GTnB5XzgtMEpYVGJuODd6VGdGR1NpUWI5aHYxVXB2eDVILU1ILXE3cjlSY1ZWQmlXbVZ0UU45WUFIQkVaazc1Qk9NSVh4OU9VSjZEYTBlQkFDV2J4eWx4Q3Y0N05hd3MydHVzMGxCWmFRWnNpVVBLQ2Z5WFFPcDk3TzY3VFZPd3M4SGtHR2ItRm1LTUJyZVQzTlRQR25Hd2RucW5jdVdDb2w?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-66497accc0cc2af525",
+      "date": "2026-12-31",
+      "title": "Sukcesywny zakup materiałów sanitarnych, materiałów budowlanych oraz materiałów elektrycznych dla potrzeb Przedsiębiorstwa Gospodarki Komunalnej i Mieszkaniowej Sp. z o.o. w Krotoszynie",
+      "title_pl": "Sukcesywny zakup materiałów sanitarnych, materiałów budowlanych oraz materiałów elektrycznych dla potrzeb Przedsiębiorstwa Gospodarki Komunalnej i Mieszkaniowej Sp. z o.o. w Krotoszynie",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "PRZEDSIĘBIORSTWO GOSPODARKI KOMUNALNEJ I MIESZKANIOWEJ SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+      "links": [
+        {
+          "label": "e-Zamówienia / BZP — source",
+          "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df6764-54fc-62a8-2a2b-3b0001db1bc7",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "e-Zamówienia / BZP",
+      "publisherUrl": "https://ezamowienia.gov.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "45"
+      ],
+      "discoveryMethod": "bzp",
+      "evidenceLevel": "official_metadata"
+    },
+    {
+      "id": "src-653c2b3ac8d425cf8f",
+      "date": "2026-12-31",
+      "title": "Paliwa drożeją od Nowego Roku. Minister podał nowe limity cen",
+      "title_pl": "Paliwa drożeją od Nowego Roku. Minister podał nowe limity cen",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Od piątku do poniedziałku włącznie (1-4 stycznia 2027 r.) maksymalna cena dla benzyny Pb95 wynosić będzie 5,96 zł/l, dla benzyny Pb98 6,59 zł/l, a dla oleju napędowego 6,85 zł/l - poinformował minister energii w obwieszczeniu ws. maksymalnych cen paliw.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/paliwa-drozeja-od-nowego-roku-minister-podal-nowe-limity-cen-9244837.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
     },
     {
       "id": "src-606ec263e178dabcff",
@@ -408,6 +785,35 @@
       "evidenceLevel": "publisher_feed"
     },
     {
+      "id": "src-3db721c962690d5055",
+      "date": "2026-12-31",
+      "title": "Grupa Azoty przedłużyła kontrakty gazowe z Orlenem do 2030 r.",
+      "title_pl": "Grupa Azoty przedłużyła kontrakty gazowe z Orlenem do 2030 r.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPREV3TGFuZGpTeU5Pb2h4WWhjYVAtZ0tzcFFTOXp5eU1iX1lYdU1HZlJfbzNnYk0zNVB1OXoxb0w4S0JSM19aTFk4TTAxSUJGMGw2VW5meU44Sy05NmQzY0ltSWZMejRlWjU5c1dFcWdDeU05WkM5MXhVTW56SFlaN0drVm9fRkVSdzA2dDlWMFdvMlJuNG1ZZ25FZmttbHU2?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-3a24bf839da2537316",
       "date": "2026-12-31",
       "title": "Brawo zarząd Enea",
@@ -432,6 +838,35 @@
       "reviewed": false,
       "sourceIds": [
         "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-39a21a6fa2cf5d60fe",
+      "date": "2026-12-31",
+      "title": "PKP Cargo ma nową umowę z PGE Energetyka Kolejowa. Jej wartość to ponad 1 mld zł",
+      "title_pl": "PKP Cargo ma nową umowę z PGE Energetyka Kolejowa. Jej wartość to ponad 1 mld zł",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Puls Biznesu — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObk8yYUJ5Yng2TVpLd1FaejVsS1NfUTR2UHBXSUdsRk9nN2xSZ2t1YVNKTEZrZVhWclk3a0dCT0RBTmFKeXdrRFJWcUVvV215c0hzSV9qb3RsSXI3RVlNYS1OTHEwb0RpQkpYVlBBc0U4cmM5YVVITGFka2tVMEI3UlB0SmVPT0Z6amFQMk5qZzNsX0tzWWp0ZUhEcXEyWmszckxJbFREUTY?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "Puls Biznesu",
+      "publisherUrl": "https://www.pb.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "26"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -612,6 +1047,64 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-218dd3b66723a22cda",
+      "date": "2026-12-31",
+      "title": "samochody elektryczne - strona 187 - wiadomości i popularne artykuły na wnp.pl",
+      "title_pl": "samochody elektryczne - strona 187 - wiadomości i popularne artykuły na wnp.pl",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UWkRpeVFHNTVYSnQzLXQ0SkRXTm0yMWVVenpEeHd5eDRBX2Y0T2pGTTRGWWhLaW1DR3R0R1lUbzhzV0tNZnNvd3NPRlIzelNQMDVFWll1amVMZ2V5YWZnOVUwTjhTaEdfdXNBVF9jdw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-1b76b72c4dd61c38db",
+      "date": "2026-12-31",
+      "title": "Transformacja przyspiesza, zagrożenia rosną. Podsumowanie 2026 roku w energetyce",
+      "title_pl": "Transformacja przyspiesza, zagrożenia rosną. Podsumowanie 2026 roku w energetyce",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOendTMFU0S2hxNGxlYW9YTUUzSzF2NmFvclJNel9UX3BYZjlrMWkzdzVwWEQ3Slk2TkJVUlVfeXNZdnFHWjljdWJwOWxmelpScUl0eXRJaWd0Qzlwc1pHWG5ISlM1NUVReFRJemlDR1FldDhuVGpnOXN2aHNTNnE3a1RFdmpnaTlOcWtuNmRGQUl6M09mVUt2QTU0aG5xRkpaNElUZDBlT2JYbVkzanRpOGZNTmNEa2xFcVNPQmZMYlN6dExNQWQ1MFQxQWs?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-1abeffbdb63ef1295d",
       "date": "2026-12-31",
       "title": "TAURON buys half of three ONDE wind projects with up to 260 MW in Poland",
@@ -619,11 +1112,11 @@
       "lang": "en",
       "translated": false,
       "translationStatus": "not_required",
-      "summary": "TAURON Zielona Energia has acquired 50% of three ONDE companies developing onshore wind farms with up to 260 MW. It can buy the remaining stakes once the projects are ready to build. The post TAURON buys half of three ONDE wind projects with up to…",
+      "summary": "Indexed headline; open the publisher article for full details.",
       "links": [
         {
-          "label": "Baltic Wind — source",
-          "url": "https://balticwind.eu/tauron-buys-half-of-three-onde-wind-projects-with-up-to-260-mw-in-poland/",
+          "label": "Baltic Wind — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSjVwckFtWHVfSzhEVUk2c0pKTmd5ekRGaFQ0UHAyWnlPOXRvWlZtN3BUa0dLc0xRYnhxNU1ZQXlLWFVkSHM0QXFGT2RsSkJDR3E2V09nLTdoXzM0bV9DcjkzRjlRa2Frb3dSaHFram5hT0NveUhBeWNUZkJFd2ptS2k5QUNCS05XVk40NllmUWdMVE5OWi1kMmYxUQ?oc=5",
           "type": "official"
         }
       ],
@@ -631,14 +1124,43 @@
         "TAURON"
       ],
       "publisher": "Baltic Wind",
-      "publisherUrl": "https://balticwind.eu/",
+      "publisherUrl": "https://balticwind.eu",
       "region": "National",
       "reviewed": false,
       "sourceIds": [
         "72"
       ],
-      "discoveryMethod": "rss",
-      "evidenceLevel": "publisher_feed"
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-09c3efb1ee7a20437e",
+      "date": "2026-12-31",
+      "title": "Minister Energii: od piątku do poniedziałku litr benzyny 95 ma kosztować nie więcej niż 5,96 zł, benzyny 98 - 6,59 zł, a diesla - 6,85 zł. (",
+      "title_pl": "Minister Energii: od piątku do poniedziałku litr benzyny 95 ma kosztować nie więcej niż 5,96 zł, benzyny 98 - 6,59 zł, a diesla - 6,85 zł. (",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZWNVTTRPTEhCNjctM0lUWnRTX3kzY2VEOFdTYzZSRVhuNm9fZkFsOVYzMDQySGpHMmNhellBZXZKdUNUaDdZOXU1eHU2Vm45TGtjU3Uzdk5peVk5QmNEYkh6YkhRbU0yS09HZ0dKamR6MXBqbGU3bUxKWXJUV0gzQ092emNBdlNzNG4yWnZxZ0hSOXNEMkl5X19IVU1VS0M0NldUNmQ3V0hvR0xZN3JMcElOQjFTUUUzUElRbkN5VE9zUllUUmZ1Sm9rOTV4b3UwOGZSbHVHQnpJc2ttd1RabFI3T3lMZ0o1aGZRajItUFhsOW1rbjE5bW9n?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
     },
     {
       "id": "src-06a85bd88250149ab5",
@@ -677,11 +1199,11 @@
       "lang": "pl",
       "translated": false,
       "translationStatus": "original_polish",
-      "summary": "Polish original headline; English translation is not available.",
+      "summary": "Ponad 800 tys. nowych aut elektrycznych, najwięcej w historii, zarejestrowano w tym roku w Niemczech i stanowiły one ponad jedną czwartą wszystkich nowo zarejestrowanych pojazdów - podał w czwartek niemiecki minister transportu Steffen Bilger.",
       "links": [
         {
-          "label": "Bankier.pl — Google News discovery",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQajdDc01ENVZySkxpQm1xZ2NHeFhaSWRXbTI1UG5jVkNNZTBMMVdldFhHUHVYb05GdHY4ZWhOMnVqWlp5Zlg5OFBXSzRmM2E1YmZMWW8xakRnd3Y4S3hKbVotRXRDWWRRSWs0Qm9HbTE2amZJV2ttZkZuaUxSam5LT19CdUtnTmRkZWdkc2VPSkY1dFZQbmZla0w1MTFneGNyMUE0N3AtenRjenFBOEJmQzRKSEQ3X1FpcW5R?oc=5",
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/niemcy-doplacaja-do-aut-elektrycznych-nawet-6-tys-euro-dla-kierowcow-9244788.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
           "type": "press"
         }
       ],
@@ -695,8 +1217,8 @@
       "sourceIds": [
         "27"
       ],
-      "discoveryMethod": "google",
-      "evidenceLevel": "indexed_headline"
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
     },
     {
       "id": "src-feccdeac6bd96fba91",
@@ -868,6 +1390,35 @@
       "reviewed": false,
       "sourceIds": [
         "14"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-f3946262998f958343",
+      "date": "2026-12-30",
+      "title": "PKN Orlen - strona 87 - Puls Biznesu - pb.pl",
+      "title_pl": "PKN Orlen - strona 87 - Puls Biznesu - pb.pl",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Puls Biznesu — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByT2lVOFlONWNTSWtxbkZVM0VDNUdUR2EtWVhfMTF3eWNhSmNZcTlzZWM4S3J1cEFaYXU5TkQ2bVBITEIyZ0ZYdzE2LVhmNmxGRW1wYw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Puls Biznesu",
+      "publisherUrl": "https://www.pb.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "26"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -1576,11 +2127,11 @@
       "lang": "pl",
       "translated": false,
       "translationStatus": "original_polish",
-      "summary": "Polish original headline; English translation is not available.",
+      "summary": "Poland's energy regulator has approved a pilot Local Balancing Area in Kamienna Góra. PSE and TAURON Dystrybucja will test whether local coordination can ease pressure on the grid. The post PSE and TAURON to test local energy balancing in Kamienna Góra under regulatory sandbox appeared…",
       "links": [
         {
-          "label": "Baltic Wind — Google News discovery",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOVBKU1FGaERpcEdjYzJrLTQ1NmVfQXBsYUJUc2VBcE5ubVFjdkEwWXpoSmtUbU90WDQ5dmRoQm9OS3FsLWpkVk9KSXZubFQ5YVYzdHlwT0prQVM4NVVSYXNXS0xPajNleHBLQnN1REstZUFjY00wZW5DLVpici01ZWViYWJmVjBjOVA1MVNNYXZRMXJmbG9JMFVWTFFtRDJhemhhSEJGTHNfdm9qcWM0?oc=5",
+          "label": "Baltic Wind — source",
+          "url": "https://balticwind.eu/pse-and-tauron-to-test-local-energy-balancing-in-kamienna-gora-under-regulatory-sandbox/",
           "type": "official"
         }
       ],
@@ -1588,14 +2139,14 @@
         "TAURON"
       ],
       "publisher": "Baltic Wind",
-      "publisherUrl": "https://balticwind.eu",
+      "publisherUrl": "https://balticwind.eu/",
       "region": "National",
       "reviewed": false,
       "sourceIds": [
         "72"
       ],
-      "discoveryMethod": "google",
-      "evidenceLevel": "indexed_headline"
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
     },
     {
       "id": "src-b07a4fa31ae1eaf164",
@@ -2121,6 +2672,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-72274c0236054422ff",
+      "date": "2026-12-30",
+      "title": "WYKAZ AKCJONARIUSZY, KTÓRZY POSIADALI CO NAJMNIEJ 5% LICZBY GŁOSÓW NA NADZWYCZAJNYM WALNYM ZGROMADZENIU SPÓŁKI POLENERGIA",
+      "title_pl": "WYKAZ AKCJONARIUSZY, KTÓRZY POSIADALI CO NAJMNIEJ 5% LICZBY GŁOSÓW NA NADZWYCZAJNYM WALNYM ZGROMADZENIU SPÓŁKI POLENERGIA",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Polenergia — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRVY5UlZNdUNJeXgtZEEyN1NWWndxVWlTZXEyRDVMbkpSNkFCSnBGTEVHbkpXaHpDZ2RsSWtPQUhUc2hTMGVWUW00YmdzVHBXYkg3QzJHRzljbGMyekZRbGNEeVhjbW41bi1hLVRxeDQ3UUItR2FBWUtzNTB3WE9VdVNsdw?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "POLENERGIA"
+      ],
+      "publisher": "Polenergia",
+      "publisherUrl": "https://www.polenergia.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "57"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-6f5320553e28cb8a96",
       "date": "2026-12-30",
       "title": "ORLEN completed acquisition of Grupa Azoty Polyolefins",
@@ -2435,6 +3015,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-54e9aec7f81dd666cd",
+      "date": "2026-12-30",
+      "title": "WYKAZ AKCJONARIUSZY POSIADAJĄCYCH CO NAJMNIEJ 5% LICZBY GŁOSÓW NA NADZWYCZAJNYM WALNYM ZGROMADZENIU SPÓŁKI POLENERGIA S.A. W DNIU 30 GRUDNIA 2026 R. - Energia z przyszłości",
+      "title_pl": "WYKAZ AKCJONARIUSZY POSIADAJĄCYCH CO NAJMNIEJ 5% LICZBY GŁOSÓW NA NADZWYCZAJNYM WALNYM ZGROMADZENIU SPÓŁKI POLENERGIA S.A. W DNIU 30 GRUDNIA 2026 R. - Energia z przyszłości",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Polenergia — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPTjZvSGpIdVlsTnZyTk4yVktqemJaSG8xTEd5N3ROQXp6eEhEVEdzdDBpMkZZUEhJbDVVQy1EVm8xdXVDaFkwell3T3h2M3NXV0xKeVVlREUyU0tZWV90aFRtMy1ENUNfLVJsYXh6OGtjd0g3R1BuMnlwOXNoS09RSWVTQ3liRlFoSUFmSHg4X3d6cFM0cFN5NzV2cTNjWHJXSXJDNnYzUzZDRjE2SHhJODF1cTcxbTRmY2k5NkFmeHdLWUJrQnFBNDFpLWp1VDhyRW5XVHF5VjdyUUlCMl9iYXI4LTdxRjVjRFBhSWM2WFQ4elFVM3c0UUQwdTU1cXU4YWM5a21vN3FSYlNKdVkxcGZraU12cWM?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "POLENERGIA"
+      ],
+      "publisher": "Polenergia",
+      "publisherUrl": "https://www.polenergia.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "57"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -4555,6 +5164,35 @@
       "reviewed": false,
       "sourceIds": [
         "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-94b91f06a139d6ee14",
+      "date": "2026-12-29",
+      "title": "Tauron skorzysta z odstępstw w przepisach. Rozwinie lokalne obszary bilansowania",
+      "title_pl": "Tauron skorzysta z odstępstw w przepisach. Rozwinie lokalne obszary bilansowania",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWEtQkdSRmJYVjU1SW5BNEpmSW1BVk9URW5QRV9YTHY4aDEyaTY5Mmd1UUZuOEpEbjN0eUs5WVVJR1NGNWZKUEh4WnR0ZUxxUWJvYTUzQkpUVjhUWVczemhYc3JJaUt5RWtqT2RjSlY2UF9wVS0zcDgwNXM3V0tIVnJHYmV6OGdRVWxacjYwTGVZMTZzd3BMRDJFM2Y0clBNN2w3OTlnY3RSbzdTTklRaXVNQUtjNjZqVDZPUE1HNl8?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "TAURON"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
