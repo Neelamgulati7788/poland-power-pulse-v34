@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-31T18:37:35+00:00",
+  "updated": "2027-01-01T00:19:47+00:00",
   "signals": [
+    {
+      "id": "src-f7f53bc0b05fea0f1b",
+      "date": "2026-12-31",
+      "title": "Sprzedaż samochodów elektrycznych w Europie w 2026 r . Polska na końcu",
+      "title_pl": "Sprzedaż samochodów elektrycznych w Europie w 2026 r . Polska na końcu",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "motoryzacja.interia.pl — source",
+          "url": "https://motoryzacja.interia.pl/auta-elektryczne/news-niemcy-kupili-rekordowa-liczbe-aut-elektrycznych-polska-wcia,nId,23594813",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "motoryzacja.interia.pl",
+      "publisherUrl": "https://api.gdeltproject.org",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "40"
+      ],
+      "discoveryMethod": "gdelt",
+      "evidenceLevel": "official_metadata"
+    },
     {
       "id": "src-e6e2eb9be8015ee67e",
       "date": "2026-12-31",
@@ -234,6 +263,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-b637030eb14c58120a",
+      "date": "2026-12-31",
+      "title": "Ile można było zarobić na magazynie energii w 2026 roku? Policzyliśmy",
+      "title_pl": "Ile można było zarobić na magazynie energii w 2026 roku? Policzyliśmy",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Na czym można było w 2026 roku zarobić więcej niż na produkcji prądu? Na jego kupowaniu. W słoneczne weekendy właściciele elektrowni czy spółki obrotu energią byli gotowi dopłacać nawet ponad tysiąc złotych za każdą megawatogodzinę odebranego od nich prądu. Zaledwie kilka godzin później tę samą…",
+      "links": [
+        {
+          "label": "WysokieNapięcie.pl — source",
+          "url": "https://wysokienapiecie.pl/123841-ile-mozna-bylo-zarobic-na-magazynie-energii-w-2026-roku-policzylismy/",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ENERGA"
+      ],
+      "publisher": "WysokieNapięcie.pl",
+      "publisherUrl": "https://wysokienapiecie.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "19"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
       "id": "src-b4262b7ba661fb1e69",
       "date": "2026-12-31",
       "title": "Azoty chemicals extends gas contracts with Orlen until 2030",
@@ -437,6 +495,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-8bd7407b72096c9065",
+      "date": "2026-12-31",
+      "title": "Polski robot inteligentny zamiast samochodu elektrycznego ? Dylemat za 5 , 3 mld zł",
+      "title_pl": "Polski robot inteligentny zamiast samochodu elektrycznego ? Dylemat za 5 , 3 mld zł",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — source",
+          "url": "https://www.wnp.pl/przemysl/polski-robot-inteligentny-zamiast-samochodu-elektrycznego-dylemat-za-5-3-mld-zl,1134770.html",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://api.gdeltproject.org",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "40"
+      ],
+      "discoveryMethod": "gdelt",
+      "evidenceLevel": "official_metadata"
+    },
+    {
       "id": "src-8aaa88843a69d11a7c",
       "date": "2026-12-31",
       "title": "Niemcy: Więcej niż co czwarty nowo zarejestrowany samochód w 2026 r. był elektryczny",
@@ -490,6 +577,35 @@
       "reviewed": false,
       "sourceIds": [
         "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-8738f9a75eb5878eb2",
+      "date": "2026-12-31",
+      "title": "Re: PKN Orlen w Polsce tylko dwóch ludzie może nas(...) - Forum",
+      "title_pl": "Re: PKN Orlen w Polsce tylko dwóch ludzie może nas(...) - Forum",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWlPMmhsbDJyZjVCWWlIb2xNeXRLWDJhUWUyOGF6Q1RaRVVjWV9GbWg2UGVVbDIwaExTUTFmNWd1Q0g5OEw3dUwxb3lFNWRhd19DMF9LRnNtM190dFlfandJVlpkVkNWMmZyajJCeVd1RnF0dTJEaXlFbkl3emdxbElMVFI0aHoyLXRRLUFmczhPbzBmT2ZBNEZBX0ZtZHJiUG9UaTZ6Y2hSa3NrcU1GZkFjc2M?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -580,6 +696,35 @@
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-7b78e9ec906930b9ac",
+      "date": "2026-12-31",
+      "title": "Dwa koncerny zamiast czterech . Jest pomysł na rewolucję w polskiej energetyce",
+      "title_pl": "Dwa koncerny zamiast czterech . Jest pomysł na rewolucję w polskiej energetyce",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — source",
+          "url": "https://www.wnp.pl/energia/dwa-koncerny-zamiast-czterech-jest-pomysl-na-kolejna-rewolucje-w-polskiej-energetyce,1129084.html",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://api.gdeltproject.org",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "40"
+      ],
+      "discoveryMethod": "gdelt",
+      "evidenceLevel": "official_metadata"
     },
     {
       "id": "src-72ec6d8ddaf68e7d63",
@@ -763,11 +908,11 @@
       "lang": "pl",
       "translated": false,
       "translationStatus": "original_polish",
-      "summary": "Zapasy gazu ziemnego w magazynach UE wynoszą 54,6 proc. wobec średniej 5-letniej na tę porę wynoszącej 71,9 proc. W magazynach znajduje się obecnie 617,71 TWh gazu - wynika z wyliczeń firmy Gas Infrastructure Europe.",
+      "summary": "Polish original headline; English translation is not available.",
       "links": [
         {
-          "label": "Bankier.pl — source",
-          "url": "https://www.bankier.pl/wiadomosc/polska-wyprzedza-europe-w-zapasach-gazu-ale-wyniki-sa-ponizej-sredniej-9244777.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRFpPUzRBV3h4a3FTa1BNTnpwel9VRlNlQWloYkwtZEk3cFhvSVBoZmlzWk9QTXhpVmlCTm1kZnRTMXpyT3ZlZ3pVLTRITHdkRjRvUDZGelBZX0p0MUpramJOVjlCT2FTZWhZenoxeFQ0S2VnMlVnQjdOcERrY1RCVDk4eDBJM1VPM0JJMmVVTlB0WFRGUFIwd0pIWlpydTdYeHM1WFpXVWFIbXQ3cUVKdHVLaksxTmM?oc=5",
           "type": "press"
         }
       ],
@@ -781,8 +926,66 @@
       "sourceIds": [
         "27"
       ],
-      "discoveryMethod": "rss",
-      "evidenceLevel": "publisher_feed"
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-59cb869dc1c6b4e79f",
+      "date": "2026-12-31",
+      "title": "Europa zmaga się z najdroższą energią od kryzysu z 2022 roku. Gaz znów winduje ceny prądu",
+      "title_pl": "Europa zmaga się z najdroższą energią od kryzysu z 2022 roku. Gaz znów winduje ceny prądu",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Puls Biznesu — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR2NhbHFQYUdRWHdzMXF2MDh0OEU2OWxjZVZxWHlrNVg1YmtGZ2tFdThvNXY1UHhVNUF1eUNFYjB0eDFTdmlWREFfeG91aElmTElDMFM3NjZiamFhQktPSjl4b1l3UWlaY05FZlRtQ2ROUDEyY1o3WmN4QWRTbDNJY2FDNHZ4TmFHWWxISVB3ZTdIZ2J5dUMtNmhsWTl4dnVzeU1OSHQtMlNsUk5KWVN1OC1aQVU?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Puls Biznesu",
+      "publisherUrl": "https://www.pb.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "26"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-4eff67e340d7c2924e",
+      "date": "2026-12-31",
+      "title": "Nowy rozdział we współpracy gigantów. Azoty i Orlen przedłużają kluczowe kontrakty gazowe",
+      "title_pl": "Nowy rozdział we współpracy gigantów. Azoty i Orlen przedłużają kluczowe kontrakty gazowe",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNGN3X0JXWmRTMjZ6ZHByd2EzcHpwLWNzS1BCTDloYlBhM2NvaEJlSmRJTkFKdzFCOUV1NUdsYkZnTVBVaEFFQ2JQRVByWW91VG9qTWVBMWpESkJGdXp3OVpLUFl6VEhxNnNpYlZRVGFTbk10d2ctZVRBUzRjMzdHY2d6eVNQTnVkQ0RUeFprRUhwbUtBLXV6eWZiellFcS1MWUE?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
     },
     {
       "id": "src-3db721c962690d5055",
@@ -3107,6 +3310,35 @@
       "evidenceLevel": "publisher_feed"
     },
     {
+      "id": "src-4a498ca42e862fb3b7",
+      "date": "2026-12-30",
+      "title": "Strona 2636 z 2636 - Wiadomości z rynku energii odnawialnej",
+      "title_pl": "Strona 2636 z 2636 - Wiadomości z rynku energii odnawialnej",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IWUd3TWhQYlRnVXBLX2JjZmZJOExzSGNsa3g0VUd6ZUVYU0sxVE1fQ0pxdTdFRTJkVzhYSzN3NHR4Sk55OE81VTlVd00wbFlOS2VldHhtOUlVakdPejVpbA?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-3aa2573359f681cb91",
       "date": "2026-12-30",
       "title": "Rząd przyjął projekt ustawy o mrożeniu cen gaz od 1 stycznia 2027",
@@ -3219,6 +3451,35 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-334235cde57dd608ef",
+      "date": "2026-12-30",
+      "title": "RESOLUTIONS ADOPTED BY THE EXTRAORDINARY GENERAL MEETING OF POLENERGIA S.A.",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "Polenergia — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN3I2TldCTzVEbF9uYXIwVGpKQm1ybzY4QVlTTTQ4MDREYUI1bkJka3V2UmtQUlV4TW9ZZ21CdUJqWm80SnBlREREdlk1bWZKU195bnlNangwbUZTRndCcDNUUmJzS0J2Ti04cEY0ckxqQ3lPazNPNGtFRjFsNXloMVFrWFdFX3poTnYyRm4xNm14TXE0UmN0RHViOUhVcHJwRWkzQW5mTkJiR3RfQm1yWWdHU1ZlektsUTJBWlJxcw?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "POLENERGIA"
+      ],
+      "publisher": "Polenergia",
+      "publisherUrl": "https://www.polenergia.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "57"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
