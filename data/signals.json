@@ -1,6 +1,151 @@
 {
-  "updated": "2027-01-01T00:19:47+00:00",
+  "updated": "2027-01-01T07:34:17+00:00",
   "signals": [
+    {
+      "id": "src-e8401ac1b931093f43",
+      "date": "2027-01-01",
+      "title": "Polscy naukowcy tworzą AI do prognozowania cen prądu. Cel to rynek UE",
+      "title_pl": "Polscy naukowcy tworzą AI do prognozowania cen prądu. Cel to rynek UE",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "W 2027 r. Instytut IDEAS chce udostępnić modele AI dla wszystkich rynków europejskich, przeznaczone do prognozowania cen energii rynku dnia następnego - poinformował w poniedziałek prof. Tomasz Trzciński, dyrektor Centrum Badań i Rozwoju w IDEAS Instytucie Badawczym.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/polscy-naukowcy-tworza-ai-do-prognozowania-cen-pradu-cel-to-rynek-ue-9244896.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-ca7abe746b3fc66e63",
+      "date": "2027-01-01",
+      "title": "Grupa Enea",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "ENEA — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObTlQd1hZWFdSR2tRQm04RzE3eUZGMFdTWC1yRlJjd1RjQ2swX0FWbUI0bWdXMnFGMVRyN2hkWHpXUUYzN0NEQjFMdi05Rmk2QjdLaWExU18zVGI0N2NISGl6WUpOSWZpZnEwUmtqdWtqekd2aVN2MzRFOENFc0gtOHhHRUZVQkpIa0JlOVQxTHVwOHJmM1NoREdSbmxlQzEweG9YT0I5eXI5dmhJ?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ENEA"
+      ],
+      "publisher": "ENEA",
+      "publisherUrl": "https://media.enea.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "51"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-807aa907b4f5c212bd",
+      "date": "2027-01-01",
+      "title": "W 2027 przy stacjach ładowania Ionity staną magazyny energii",
+      "title_pl": "W 2027 przy stacjach ładowania Ionity staną magazyny energii",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX0VWVW1wOWpMNUZEcDZWZFYyR2Z0dHgtbVE1d19mRlZ1OUQxb0VYRzl2cTFyZnNrWnMxNkg4ei1hRjdCTVVDc1JXMjN1MDd6S3NnVElUS1p5SWhjSzR6OGZjU1p0MjJtdXFkYjlXWE1RMVlTVWJwRGMzX3FzMFE3WXJDMHl3anpOYkh2Y1M5WTVQWTQ2U1c4WWVnWU1GVWkyd0tSLW1YSTJ5X1hzczJZTnlzNncyN2MzTkJj?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-80416bda4922dfefa7",
+      "date": "2027-01-01",
+      "title": "Nowe normy dla paneli fotowoltaicznych od 1 stycznia. Chińczycy przykręcają śrubę przemysłowi PV",
+      "title_pl": "Nowe normy dla paneli fotowoltaicznych od 1 stycznia. Chińczycy przykręcają śrubę przemysłowi PV",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaVNvWWtIVXdlamJZU0VjeGpianllbHpMWU9jV1pLVHJfQks1RDk5SlBTb1BYUEtHSzJCS0RDUTFjT0g3RS0zUkl6bTNCY3ZMSjRtOTNVWXRvZGt6QVlOLUpXWWREOGJtMXVrRDAwQWRGakU5R2l4eWlrT2dmSXpKbHViaEE0LWxsTDFwbDVMM0RtV2trNDhlLXUwRHVuckJucElvTEtkQUgtUTB5UXpvZzRTWTdYRXhodFpQTHFxUF9kMHVCdy1Kb2FudFQxZWdqLWdJMl9JMHduWXA3TWRqa1R4eGI?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-00ed7b66403f3fe59a",
+      "date": "2027-01-01",
+      "title": "Ceny Energii RCE",
+      "title_pl": "Ceny Energii RCE",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TaEFIYUpQaUI3MjlhRGJwWm9odEk4dkF2VGpCd293N1hYNWduZW14NFVwTU9TS3F1SWlZcE9Bcms4em1pSU01SkNhQnpCSVJxVzRWNDBTVQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
     {
       "id": "src-f7f53bc0b05fea0f1b",
       "date": "2026-12-31",
@@ -29,6 +174,64 @@
       ],
       "discoveryMethod": "gdelt",
       "evidenceLevel": "official_metadata"
+    },
+    {
+      "id": "src-eb90e752d6c42ef4f1",
+      "date": "2026-12-31",
+      "title": "Polski robot inteligentny zamiast samochodu elektrycznego? Dylemat za 5,3 mld",
+      "title_pl": "Polski robot inteligentny zamiast samochodu elektrycznego? Dylemat za 5,3 mld",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUM4eHEtc1BMT1RUQ1JWM1YyY2ZKdkdPV2xSWWczcVhBOWFOd25OUlpkMzAzaVFiV0pPOV96UGMzN1hnMUViMkM5eTBiNGhpY1FTOUVUMEFwQlRCTlU5dERYekMwTEQ4akVDcVMyY2dMMThpTnl5Y25KN1NkY0ZKMUIyVE9SdWdULWxSWFJCalRibFlxQ0ZzMkR1Q3llSVF4dzNRS0VpTEpRZUpRdE40Ylc3SHZ3Z09L?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-ea6784cd14e93a754c",
+      "date": "2026-12-31",
+      "title": "Niepokojąco niskie zapasy gazu w europejskich krajach. W Polsce lepiej",
+      "title_pl": "Niepokojąco niskie zapasy gazu w europejskich krajach. W Polsce lepiej",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPenJVdXdqTW9sTDhhaERCeUVuNkJpZjNGNWJ0UkVmZEtzdHBSRDQxZlRvUXRTbHhnOGVRVks4eWlDejNEa3IycFRkeUprWUNuaDZIcERGRDVScThpTzNWby1UbjRDMjBJZi1XOHFiTTBfVkFCaTR1dzVtN29oQl9IbzZpdnY2Z284eVdyVVpuMF9BOWthaW80Y3dXSW9HY1NaREo4SDhPTUJ4a0I3V2c?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
     },
     {
       "id": "src-e6e2eb9be8015ee67e",
@@ -1395,6 +1598,35 @@
       "evidenceLevel": "official_metadata"
     },
     {
+      "id": "src-043bd287c4893ecdf1",
+      "date": "2026-12-31",
+      "title": "Notowania metali bazowych, węgla i paliw",
+      "title_pl": "Notowania metali bazowych, węgla i paliw",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVm81cUhVUU42Sy1LZ3hZNnRCNV9tREZoSEE4TzRUS0g0bXVGcEc2NlREOGV2eHFhYUcxemFNdDNCVFY3Tmc4TV9ETkxpNFlHZDlZM3Z4UEVFOU01QlpFOTI1bGZGSUY3U01YX2I3aTFCbjRaSDM1S1lBa1FCanB4Y0xQWQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-03fe9e36c0815c59b7",
       "date": "2026-12-31",
       "title": "Niemcy dopłacają do aut elektrycznych. Nawet 6 tys. euro dla kierowców",
@@ -2330,11 +2562,11 @@
       "lang": "pl",
       "translated": false,
       "translationStatus": "original_polish",
-      "summary": "Poland's energy regulator has approved a pilot Local Balancing Area in Kamienna Góra. PSE and TAURON Dystrybucja will test whether local coordination can ease pressure on the grid. The post PSE and TAURON to test local energy balancing in Kamienna Góra under regulatory sandbox appeared…",
+      "summary": "Polish original headline; English translation is not available.",
       "links": [
         {
-          "label": "Baltic Wind — source",
-          "url": "https://balticwind.eu/pse-and-tauron-to-test-local-energy-balancing-in-kamienna-gora-under-regulatory-sandbox/",
+          "label": "Baltic Wind — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOVBKU1FGaERpcEdjYzJrLTQ1NmVfQXBsYUJUc2VBcE5ubVFjdkEwWXpoSmtUbU90WDQ5dmRoQm9OS3FsLWpkVk9KSXZubFQ5YVYzdHlwT0prQVM4NVVSYXNXS0xPajNleHBLQnN1REstZUFjY00wZW5DLVpici01ZWViYWJmVjBjOVA1MVNNYXZRMXJmbG9JMFVWTFFtRDJhemhhSEJGTHNfdm9qcWM0?oc=5",
           "type": "official"
         }
       ],
@@ -2342,14 +2574,14 @@
         "TAURON"
       ],
       "publisher": "Baltic Wind",
-      "publisherUrl": "https://balticwind.eu/",
+      "publisherUrl": "https://balticwind.eu",
       "region": "National",
       "reviewed": false,
       "sourceIds": [
         "72"
       ],
-      "discoveryMethod": "rss",
-      "evidenceLevel": "publisher_feed"
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
     },
     {
       "id": "src-b07a4fa31ae1eaf164",
