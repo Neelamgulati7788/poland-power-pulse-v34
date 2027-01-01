@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:34:17+00:00",
+  "updated": "2027-01-01T16:01:30+00:00",
   "signals": [
     {
       "id": "src-e8401ac1b931093f43",
@@ -23,6 +23,35 @@
       "publisher": "Bankier.pl",
       "publisherUrl": "https://www.bankier.pl",
       "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-d94ef855536c8344a9",
+      "date": "2027-01-01",
+      "title": "Rok rekordów w energetyce. W 2027 r. ruszą nowe elektrownie",
+      "title_pl": "Rok rekordów w energetyce. W 2027 r. ruszą nowe elektrownie",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "W 2026 r. odnotowano rekordy zapotrzebowania na moc, do sieci dołączyły się pierwsze morskie turbiny wiatrowe - powiedział PAP wiceprezes Polskich Sieci Elektroenergetycznych Konrad Purchała. W 2027 r. system wzmocnią elektrownie gazowe, magazyny energii i kolejne bałtyckie farmy wiatrowe - dodał.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/rok-rekordow-w-energetyce-w-2027-r-rusza-nowe-elektrownie-9244939.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
       "reviewed": false,
       "sourceIds": [
         "27"
@@ -58,6 +87,122 @@
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-c4b176c32f81e206c1",
+      "date": "2027-01-01",
+      "title": "Trump ogłasza 35 proc. cła na auta z Kanady. To element presji na Ottawę",
+      "title_pl": "Trump ogłasza 35 proc. cła na auta z Kanady. To element presji na Ottawę",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Prezydent USA Donald Trump podpisał w czwartek proklamację o podwyższeniu ceł na samochody z Kanady z 25 do 35 proc. To mniejsza taryfa od pierwotnie zapowiadanych 50 proc. Jednocześnie o niższe cła będą mogli się ubiegać producenci budujący fabryki w USA.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/trump-oglasza-35-proc-cla-na-auta-z-kanady-to-element-presji-na-ottawe-9244932.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-b7d0a9593bf6b99c42",
+      "date": "2027-01-01",
+      "title": "W kilka dni wydobywają tyle węgla , co Polska w cały rok . Tak wygląda potęga",
+      "title_pl": "W kilka dni wydobywają tyle węgla , co Polska w cały rok . Tak wygląda potęga",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — source",
+          "url": "https://www.wnp.pl/energia/polska-nie-moze-jeszcze-odlozyc-wegla-na-bok-powod-jest-konkretny,1132425.html",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://api.gdeltproject.org",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "40"
+      ],
+      "discoveryMethod": "gdelt",
+      "evidenceLevel": "official_metadata"
+    },
+    {
+      "id": "src-9d88db63a58a0ff1ce",
+      "date": "2027-01-01",
+      "title": "Pompa ciepła zasilana wodą spod prysznica. Najwyższy COP osiągnięto zimą",
+      "title_pl": "Pompa ciepła zasilana wodą spod prysznica. Najwyższy COP osiągnięto zimą",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Gramwzielone.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTWFsb3JzeGlFMnRySEdNSXVLNFQ2bmhqcklPZFUzSy1abmNzMGZ6Z003V0JpMGJVUUMxX2VUZUU3RjNJZlFNWkpUUmc4TWRoQ1BIaWc2aGN5UzBOMHFtMkdCNUdLR1dFSVJtclBGTTMteXcycXcwcWJJWEkxTDZzTmN6UExka1UwVmpXalRCV1BNZHM5dWw1bGdWS3Nma0QtcHdfcG95RWFjWjBBM2V0eW9LeE1vVmRHQUZVeE9RMFFRR1ZBcnpYNnd2LU9IUQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Gramwzielone.pl",
+      "publisherUrl": "https://www.gramwzielone.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-945a4a3a48b4510cc3",
+      "date": "2027-01-01",
+      "title": "Koniec z płaceniem Moskwie. Europejskie firmy zrywają wieloletnie umowy na gaz",
+      "title_pl": "Koniec z płaceniem Moskwie. Europejskie firmy zrywają wieloletnie umowy na gaz",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "1 stycznia wejdzie w życie zakaz sprowadzania do Unii Europejskiej gazu skroplonego z Rosji. Kraj ten pozostaje drugim największym dostawcą LNG w Europie w tym roku. W ocenie wiceministra energii Wojciecha Wrochny zakaz stanowi istotny krok w kierunku uniezależniania się Europy od rosyjskich surowców.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/koniec-z-placeniem-moskwie-europejskie-firmy-zrywaja-wieloletnie-umowy-na-gaz-9244923.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
     },
     {
       "id": "src-807aa907b4f5c212bd",
@@ -113,6 +258,93 @@
       "reviewed": false,
       "sourceIds": [
         "22"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-594317ab32474c7c31",
+      "date": "2027-01-01",
+      "title": "Former Polish government minister to stand trial over alleged abuse of power",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "Notes From Poland — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON0U5UVNLbGFhTWFrSE9nUm5GNFplcXNqeV92MW9pX0Q4RjdFck9nbFQtZTJjRlJaeVhlYTRUTF9hWmNEb2IyZklJS1FsZWVTRmlHUjVQM3YxSXkzYlhzeU9RajRGX1M1cXE2alA4YzhtR3paNWJPWnJCd2JrWTlIYVNBY0p2N3lrZzU1aXJuWkF0Rko5dllaeDZwWXU2UzJTZzJXS1lCQmFwWWQ5Q0RyNW11MkRVNHM?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Notes From Poland",
+      "publisherUrl": "https://notesfrompoland.com",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "30"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-1d9d0f944f04e85054",
+      "date": "2027-01-01",
+      "title": "Sprzedaż energii",
+      "title_pl": "Sprzedaż energii",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "ENEA — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR0xxYWUwbGJGR1lJRTBCdFBwM04yeVkwaWFvYi1JWmFvdmpaaE5sWGhIQ2hSZ190T245d0NIMlppVHVGZ1YyNl9hMTRtSmdFV1ZRSmRZM3hWd1RtNzNFcWhacVcxZ3VBLVVSQmd2YkZJMlJLZy0tcUVPNU5CdnNzUExLeUYtSExOekxwUG92Y2Z1em0wY2owZEdoekhiRzV2akctRkFuRHJxQUV1anI5M0VuVQ?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "ENEA",
+      "publisherUrl": "https://media.enea.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "51"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-03f39848383c822c3b",
+      "date": "2027-01-01",
+      "title": "Offshore, magazyny i nowe rekordy. Najważniejsze wydarzenia w polskiej energetyce odnawialnej 2026 roku",
+      "title_pl": "Offshore, magazyny i nowe rekordy. Najważniejsze wydarzenia w polskiej energetyce odnawialnej 2026 roku",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUlFraUJTcXJtNlNaNDZ1THAxcklyVzhMRTZVaGxndlU5VWdCYzlDZ0c1Q0FoMkJmRktqSnprOTFKdkJLRDR5eTRncGVWSC1hZXFmQm5rV0s1b2trRjZ1el9ZR0UwdVhVdTc1VG9CUHlCNEQ0ZHZudFJtTjh5QVpVTXZCY0NSV1dNcy1lSE9OWjhFdURFM0J5cU1taXg3SGgwTjh3aUhCOXVPc0FOLUJlTUx6TmZyZmFfTzRmVzVZOHVKZXVPYWo0aFg2ZnpUcC1FWHBqUzdXY2w?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -304,6 +536,35 @@
         {
           "label": "PAP Biznes — Google News discovery",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcThsRFVqQm1fdXBUNFdSQjdiVnBQZTBQbklDMXl4d1pOeGxhX3pnR01rbnpRMENFbjVwYWkwMDgtbG1OenpUeHBaemFpMmN3UmZ5dm1pVTdjeWU1aWZTWTFvNm5WWkZIZGxNc3lhU0FWbVVxWHZmcWRQeHdGNFRVd2xnY3ZHcjVPckRCcUZzTktGTEZvM2xpRDI0LWZTVHBKR3J2eUc1dzVXWDJDT3FVcw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "PGE"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-cb358d4d13d21aadfb",
+      "date": "2026-12-31",
+      "title": "PKP CARGO SA W RESTRUKTURYZACJI (101/2026) Zawarcie umowy z PGE Energetyka Kolejowa S.A.",
+      "title_pl": "PKP CARGO SA W RESTRUKTURYZACJI (101/2026) Zawarcie umowy z PGE Energetyka Kolejowa S.A.",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX1JfRVJVOUI2N0E1dm9NWHdISzBzUlRMV2JuSzd4OURjeFZhN0pwVEotV29UaldoUHhEME1JeDF2dml4YmZ0bVhEaTBzWS1vRWl0SUdZNTRYVUNuQVZCdE1VdXByQXBTMzJxSFNGZ05FWnFRMDhOS2xtbDE0a0podFdwS3E1ZDMzUDRSbGVUUzFrZm9wNnY4U2JVdERXcEVkMU9TQmFuXzFQSm1DV1AydHZwX3AtZXl0XzN3?oc=5",
           "type": "press"
         }
       ],
@@ -1186,6 +1447,35 @@
       "reviewed": false,
       "sourceIds": [
         "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-45073eee0e61590b91",
+      "date": "2026-12-31",
+      "title": "FARMY FOTOWOLTAIKI POLSKA SA (15/2026) Zawarcie umowy sprzedaży energii elektrycznej [PPA] przez spółkę pośrednio zależną",
+      "title_pl": "FARMY FOTOWOLTAIKI POLSKA SA (15/2026) Zawarcie umowy sprzedaży energii elektrycznej [PPA] przez spółkę pośrednio zależną",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "PAP Biznes — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN05rSjhCSVZUUHBRUlFEZVJmWUVySDNZY1d0bVo3OVZoLU8yRVkzQUJQcFNIQVV2cDZ4aW9RTjRJRFlrLUk5cUdjdkdndXFxNWs2UldjcEw3by1iRmpNSTU4WllmbGVkQWE0eE1SV25TLXpOVnladDVyejFqQ1NMOGZibmptb0d5eE9xNjktMmp1Q0N5UUFZMnc4b1hfeXhZWm1XdWpabXlHazlUNWdIc1NCNzNQRFBrSml1aA?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "PAP Biznes",
+      "publisherUrl": "https://biznes.pap.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "25"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
