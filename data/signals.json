@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T16:01:30+00:00",
+  "updated": "2027-01-01T22:11:06+00:00",
   "signals": [
     {
       "id": "src-e8401ac1b931093f43",
@@ -60,6 +60,35 @@
       "evidenceLevel": "publisher_feed"
     },
     {
+      "id": "src-d8e92d2b2e1531d6a2",
+      "date": "2027-01-01",
+      "title": "Dzięki wiatrowi tyle węgla na chałde pójdzie",
+      "title_pl": "Dzięki wiatrowi tyle węgla na chałde pójdzie",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRmVTd0NVd04zRENtTkRPb1Zja1hlQWRRZnRMejVFNjRtb0VFSlIycTZhV2JMcWowSGJUMEs3SmV2Wkg1LU9kX21GX3c3V2J0NGM0VEZZNlhYeWpJWjBqUFU1U213ZGItSE9IWnBjanItemhfXzRJcHBiVjFRUjJ2YWp1X2VXZnU0ZTV6bzVpSVRvN1JlRThILQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-ca7abe746b3fc66e63",
       "date": "2027-01-01",
       "title": "Grupa Enea",
@@ -116,6 +145,35 @@
       ],
       "discoveryMethod": "rss",
       "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-c2af241e2c0ee5dda3",
+      "date": "2027-01-01",
+      "title": "Gaz tanieje pellet tanieje kończy sie hossa pompowa",
+      "title_pl": "Gaz tanieje pellet tanieje kończy sie hossa pompowa",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdnBpRVdONkZlWFlyNldEaHpiRmN4aWRKSm5GUU5qRmlGZFZHWEZDNWlQMHFjNlNPSV9feFdkQm5rcVhha1MwQjNzZlF0S0NXc2dYRFJMMGZSaXZndjZFWVZUSW1DNzBXaWVvZ2FfLUpnYl9lZk5GdG53N1liWmo1WVlzbkZMYnVPZ1Z5OVNrVExLZGZLRjJlM05jMzI4eURERlE?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
     },
     {
       "id": "src-b7d0a9593bf6b99c42",
@@ -290,6 +348,93 @@
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-4d649c68f25761b89c",
+      "date": "2027-01-01",
+      "title": "Poznaj kluczowe pojęcia, które pomogą Ci lepiej zrozumieć działanie instalacji fotowoltaicznej i Twoje rozliczenie",
+      "title_pl": "Poznaj kluczowe pojęcia, które pomogą Ci lepiej zrozumieć działanie instalacji fotowoltaicznej i Twoje rozliczenie",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "GK PGE — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZVVPOWJvNEdrNUt2Y0kyQURTMjExeUtsUENJOF8xSjFUNy1FQXJIVEl6eVdYLVZ5cnU0dTBNMkxPY1NWWDhidW5oVHp5VUtCbmRqUmVXVDFUeGU1eWhybTQ1SmJqODVPd3duc2NiaXB0UkVhem5pMTRIbUd3ZlNjRHBNRS1mTDFSYy1KVXAwdi1UU3FrMktRQmZFT3F3X0VDdjJBTlpBTVNQUUFWNzc4?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "GK PGE",
+      "publisherUrl": "https://www.gkpge.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "50"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-4b109c6954ab6ad90f",
+      "date": "2027-01-01",
+      "title": "Zakup i wdrożenie systemu do elektronicznej ewidencji i zarządzania zbiorami wraz z zaprojektowaniem, budową i wdrożeniem portalu internetowego do prezentacji zbiorów",
+      "title_pl": "Zakup i wdrożenie systemu do elektronicznej ewidencji i zarządzania zbiorami wraz z zaprojektowaniem, budową i wdrożeniem portalu internetowego do prezentacji zbiorów",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "MUZEUM ARCHITEKTURY WE WROCŁAWIU",
+      "links": [
+        {
+          "label": "e-Zamówienia / BZP — source",
+          "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df6846-47dc-ba27-2a2b-3b0001db1c20",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "e-Zamówienia / BZP",
+      "publisherUrl": "https://ezamowienia.gov.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "45"
+      ],
+      "discoveryMethod": "bzp",
+      "evidenceLevel": "official_metadata"
+    },
+    {
+      "id": "src-2c61fd77f27f112282",
+      "date": "2027-01-01",
+      "title": "4,6 terabajta danych w rękach hakerki przebranej za Power Ranger. Uderzyła w nielegalny biznes",
+      "title_pl": "4,6 terabajta danych w rękach hakerki przebranej za Power Ranger. Uderzyła w nielegalny biznes",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Hakerka posługująca się pseudonimem Martha Root poinformowała o przejęciu serwisu internetowego, który zarabiał na sprzedaży nagrań kobiet filmowanych ukrytą kamerą bez ich wiedzy i zgody. Jak twierdzi, usunęła z serwerów 4,6 terabajta materiałów, a w ich miejsce umieściła nagrania przedstawiające ją samą w stroju Różowego…",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/46-terabajta-danych-w-rekach-hakerki-przebranej-za-power-ranger-uderzyla-w-nielegalny-biznes-9245001.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
     },
     {
       "id": "src-1d9d0f944f04e85054",
@@ -1423,6 +1568,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-539cf37ee7d3b103c9",
+      "date": "2026-12-31",
+      "title": "Prezes PSE: dzięki wysokiej generacji z wiatraków we wtorek nie spaliliśmy węgla za 26,5 mln zł",
+      "title_pl": "Prezes PSE: dzięki wysokiej generacji z wiatraków we wtorek nie spaliliśmy węgla za 26,5 mln zł",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQT3g5SG8xaEpNQWFhTU4xcWtNN3RoOE10d0ZkREJqWWNSREJ4NXF2ZDB1OU5HTXYtTFg3elc3Y29nNnU3YkJMX2FuZmgyZlJsMHZCd2N6VEl5LTlfS2IyTEhSLWd6WXg5VVFKdzI5d3VGNVFUMFkxcEw1TXM1NVdyMmhOdHRhWXhZX3JBdWZQODNoazFtTVcyOWlCaXd6X1YzNjdrbTU1ak50a08tLW1NX0ZwOHNlSHVBdnR6dE83QzRyYTNCQ2hsdW96X1l4S3d3ekVzR1h1cDRxcnRLdEE?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-4eff67e340d7c2924e",
       "date": "2026-12-31",
       "title": "Nowy rozdział we współpracy gigantów. Azoty i Orlen przedłużają kluczowe kontrakty gazowe",
@@ -1755,6 +1929,35 @@
         {
           "label": "wnp.pl — Google News discovery",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UWkRpeVFHNTVYSnQzLXQ0SkRXTm0yMWVVenpEeHd5eDRBX2Y0T2pGTTRGWWhLaW1DR3R0R1lUbzhzV0tNZnNvd3NPRlIzelNQMDVFWll1amVMZ2V5YWZnOVUwTjhTaEdfdXNBVF9jdw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "wnp.pl",
+      "publisherUrl": "https://www.wnp.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "18"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-1bd32a395a4a884d11",
+      "date": "2026-12-31",
+      "title": "Energia - strona 6802 - energetyka, paliwa, gaz, OZE, atom, transformacja",
+      "title_pl": "Energia - strona 6802 - energetyka, paliwa, gaz, OZE, atom, transformacja",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "wnp.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5BVldrTWYwQk9EYUdlSzU3V2NyUTNvQWhIelZueS1LU0psRGNNR3ZFX0NEdDRQYXhZQmFyTHZtOFlISW9ZZWhMYWRR?oc=5",
           "type": "press"
         }
       ],
