@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:11:06+00:00",
+  "updated": "2027-01-02T02:53:53+00:00",
   "signals": [
     {
       "id": "src-e8401ac1b931093f43",
@@ -168,6 +168,35 @@
       "publisher": "Bankier.pl",
       "publisherUrl": "https://www.bankier.pl",
       "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-bcf1454150c5f4fe3e",
+      "date": "2027-01-01",
+      "title": "PKN Orlen pisałem 6 lat i w końcu belkę skręcili(...) - Forum",
+      "title_pl": "PKN Orlen pisałem 6 lat i w końcu belkę skręcili(...) - Forum",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Bankier.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeHVoYTRfWTlBc0tEMXduMlBQYXFEYlQyc3FtWlhtVDRtOFBfM1pweGQwa2JnS3B2MVZNbEQ0OTFpS3hKSWhxQkdQMXN4V2VTMjBKOHlqeEszd0ZDRXQ5LTN3QndEWUNzcThTQVBGYUx6bWpub2plTnZsS3pMLXl4b0FBR08yM1lkaXhoSlRiZmg1czBWa1N5R1ZnSWN3enpwMTJ4Z3ZoYkJBNzBVVXI1NXF0Uk8zcDF6Rk9EWnVB?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "National",
       "reviewed": false,
       "sourceIds": [
         "27"
@@ -374,6 +403,35 @@
       "reviewed": false,
       "sourceIds": [
         "50"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-4cb653762d9b6c6b60",
+      "date": "2027-01-01",
+      "title": "ORLEN Termika Silesia SA",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "ORLEN Termika Silesia SA — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUkV2bTlrT1otQ0VQNWZveTJabzljZnVKcExNZjRZVHhuWTZCam1jcy1lMURXaGEyYlh0MktZTGs2LUNkNHl2VWhHYXRyd1RTTjNoMVE2Sk9FemprYmphdWd0RkwwbjFzMmhVVFlDZ0taU1Fkbmt2V1FJaFZNa2FDSEc5TldLdm9ubXQzVm9zcHRoX0U4blN3SjFLZzd6Y2JoY3pINHZnS1ZYYjJvdV9yRDZKWVZxa3FHOVNqWk5ydnFVZlRlTjh4MlRFR0NKOFlyVENINTNDOA?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ORLEN"
+      ],
+      "publisher": "ORLEN Termika Silesia SA",
+      "publisherUrl": "https://termikasilesia.orlen.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "53"
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
@@ -3194,6 +3252,35 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-ac841bc5cedb203234",
+      "date": "2026-12-30",
+      "title": "KRAJOWY SYSTEM ELEKTROENERGETYCZNY - Najnowsze wiadomości – strona 3",
+      "title_pl": "KRAJOWY SYSTEM ELEKTROENERGETYCZNY - Najnowsze wiadomości – strona 3",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR3lncVloMXBidkpEcnNZdWlmQmhBSVlRSHB4bkFibjJ5eWQyQ2F1bTZldURtUGpkWXN4N18wMUEzS2djMmxGTkNMa1FQemRZQmdKSWxJd25MaG4zNGJkYkNfM2JUb2p6RVk2TWEyOHBaSjJ4eEM5SmVqMXZqSnR4VkZ4R2FUZw?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
       "id": "src-a6249e71781659d6b4",
       "date": "2026-12-30",
       "title": "Orlen acquires remaining shares in Grupa Azoty Polyolefins for PLN 1.35 bln",
@@ -4033,6 +4120,35 @@
       ],
       "discoveryMethod": "rss",
       "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-5009befcfd32b210c6",
+      "date": "2026-12-30",
+      "title": "LIST OF SHAREHOLDERS HOLDING AT LEAST 5% OF THE VOTES AT THE EXTRAORDINARY GENERAL MEETING OF POLENERGIA S.A. ON DECEMBER 30, 2026",
+      "title_pl": "",
+      "lang": "en",
+      "translated": false,
+      "translationStatus": "not_required",
+      "summary": "Indexed headline; open the publisher article for full details.",
+      "links": [
+        {
+          "label": "Polenergia — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQeEJNNndtb25NR2hrMmhYX3RPdi1xb2dxMnJsNm8wQmZDdURyeUxBMHNhLWc3LUFDWWRKYVhuNG9vWkt2TEY0blBmU3ltb29UbzU1aF9DZXlfd0t3eUVoTzFyVFN5dGVTdElNalM4MVNwejZmS040VWxlbklkV09aRmkwVEVGVEVkV09UZ0t6VUtxQWxVWVN5cnJhUUZReExBZlVVWmRWaVFjRUJoMTBoZlViT1dTaTJ4ZUJibFZ1VW5ocmJjeVIzN2RZREduSHN6c09uaFRXb1ZtaTZxTmFtVVVZZFNxWHVGVzB1ZmRNamY4QV82Nk1hOGRRd05CYVBobllV?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "POLENERGIA"
+      ],
+      "publisher": "Polenergia",
+      "publisherUrl": "https://www.polenergia.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "57"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
     },
     {
       "id": "src-4a498ca42e862fb3b7",
