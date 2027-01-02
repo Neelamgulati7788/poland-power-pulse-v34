@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T10:11:14+00:00",
+  "updated": "2027-01-02T17:03:13+00:00",
   "signals": [
     {
       "id": "src-ed055e266db4549f2c",
@@ -87,6 +87,35 @@
       ],
       "discoveryMethod": "rss",
       "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-c15fc2aa9ae3ce2884",
+      "date": "2027-01-02",
+      "title": "Dostawa i przesył/dystrybucja energii cieplnej w 2027 roku do siedziby Centrum Promocji Kultury, przy ul. Podskarbińskiej 2 orazFilii – Terminal Kultury Gocław, przy ul. Jana Nowaka-Jeziorańskiego 24",
+      "title_pl": "Dostawa i przesył/dystrybucja energii cieplnej w 2027 roku do siedziby Centrum Promocji Kultury, przy ul. Podskarbińskiej 2 orazFilii – Terminal Kultury Gocław, przy ul. Jana Nowaka-Jeziorańskiego 24",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "CENTRUM PROMOCJI KULTURY W DZIELNICY PRAGA-POŁUDNIE M.ST. WARSZAWY",
+      "links": [
+        {
+          "label": "e-Zamówienia / BZP — source",
+          "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df68e5-502f-6e29-2a2b-3b0001db1c58",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "e-Zamówienia / BZP",
+      "publisherUrl": "https://ezamowienia.gov.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "45"
+      ],
+      "discoveryMethod": "bzp",
+      "evidenceLevel": "official_metadata"
     },
     {
       "id": "src-b315a942ae55000da4",
@@ -205,6 +234,64 @@
       "evidenceLevel": "indexed_headline"
     },
     {
+      "id": "src-82c11295adbc55facc",
+      "date": "2027-01-02",
+      "title": "Warszawa tworzy wyspy energetyczne z magazynami energii",
+      "title_pl": "Warszawa tworzy wyspy energetyczne z magazynami energii",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "CIRE.pl — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMUFnVVh4WlU5N3BIeDlPOHVqS040X3lVQm0tWm5VdG5xSlNTNWZOUk5MYVVKVi1ZSmJuWW9iSkdUcTBTQ2tzWWJTVGpDM1hHTkdJWDNtOTlLTXdjOGNhTkZXT0ozeGNwaENxNWN5NWlaMkE1aHNsRDNwc0Rpa2hTNFZKRXd4QW5lblNQYnQyNnR1OXFRbzJqUktVRUs2aVQ3T3p2alJ5X0lvVWpJdG1fTW5nQm5ESVVGSTM2aUVXejdwc09NQlE?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "CIRE.pl",
+      "publisherUrl": "https://zielone-samorzady.cire.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "23"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-80101f38004baa0e45",
+      "date": "2027-01-02",
+      "title": "Wyciekły dane niemal całej populacji Litwy. Cyberatak trwał 30 minut",
+      "title_pl": "Wyciekły dane niemal całej populacji Litwy. Cyberatak trwał 30 minut",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Na Litwie w wyniku cyberataku na Elektroniczną Bramę Rządową (Electronic Government Gateway), do którego doszło 31 grudnia, skradziono dane z 2,7 mln kont osób fizycznych oraz 200 tys. podmiotów prawnych – poinformowano w sobotę po posiedzeniu rządowej Komisji Bezpieczeństwa Narodowego.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/wyciekly-dane-niemal-calej-populacji-litwy-cyberatak-trwal-30-minut-9245022.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
       "id": "src-5a0a52bec566750912",
       "date": "2027-01-02",
       "title": "USA i Izrael uderzyły w podziemny zakład w Fordo. Jest komunikat MAEA",
@@ -212,7 +299,7 @@
       "lang": "pl",
       "translated": false,
       "translationStatus": "original_polish",
-      "summary": "Międzynarodowa Agencja Energii Atomowej (MAEA) poinformowała w sobotę, że poprosiła władze Iranu o szczegółowe informacje na temat bezpieczeństwa jądrowego tego kraju. Wcześniej władze w Teheranie przekazał, że wśród celów wznowionych w nocy amerykańsko-izraelskich bombardowań był kompleks nuklearny Fordo.",
+      "summary": "Międzynarodowa Agencja Energii Atomowej (MAEA) podała w sobotę, że władze Iranu poinformowały ją o ataku na kompleks nuklearny w Isfahanie w środkowej części kraju. Minionej nocy Izrael i USA wznowiły bombardowania Iranu. Wcześniej Teheran przekazał, że ich celem był też kompleks w Fordo.",
       "links": [
         {
           "label": "Bankier.pl — source",
@@ -261,6 +348,93 @@
       ],
       "discoveryMethod": "google",
       "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-51533ff25efa003476",
+      "date": "2027-01-02",
+      "title": "Koniec głośnego śledztwa ws. fotowoltaiki. W tle 39 mln zł i przesłuchanie w szpitalu",
+      "title_pl": "Koniec głośnego śledztwa ws. fotowoltaiki. W tle 39 mln zł i przesłuchanie w szpitalu",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "Energetyka24 — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTm9TUmFVTW9qMjZhR2E2eEt5d05jdFhOSGduakVhc0NKUkF5Qjh3Ni1RekFicF9mMnQwZzd3S0wxejdpT1N6NTZSal9nTGlHT3lmY051Rk9kWjh5S3B1dkRzazZocnRUWTBkR0VydC0zYVlPdmVoOU4xdFNucEJWMkZBT1VXYU9TNmwzcUlQR2VReXYxMm1WNVF0Skx0d0luaHZKZXhvTGlSZkxPMGN5RFhOenozWVc0dGIyYUMwVXA?oc=5",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Energetyka24",
+      "publisherUrl": "https://energetyka24.com",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "20"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
+    },
+    {
+      "id": "src-38491011d88b21ffff",
+      "date": "2027-01-02",
+      "title": "Trump zapowiada całkowite zwycięstwo nad Iranem. Hegseth: Obecny rozdział wojny dopiero się rozpoczął",
+      "title_pl": "Trump zapowiada całkowite zwycięstwo nad Iranem. Hegseth: Obecny rozdział wojny dopiero się rozpoczął",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Stany Zjednoczone przeprowadziły zmasowany atak na Iran z użyciem podwójnej siły ognia. Donald Trump zapowiada walkę do całkowitego zniszczenia wojennej machiny Teheranu, a CIA ostrzega przed przyspieszeniem prac rządu w Iranie nad bronią chemiczną i jądrową.",
+      "links": [
+        {
+          "label": "Bankier.pl — source",
+          "url": "https://www.bankier.pl/wiadomosc/trump-zapowiada-calkowite-zwyciestwo-nad-iranem-hegseth-obecny-rozdzial-wojny-dopiero-sie-rozpoczal-9245039.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+          "type": "press"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "Bankier.pl",
+      "publisherUrl": "https://www.bankier.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "27"
+      ],
+      "discoveryMethod": "rss",
+      "evidenceLevel": "publisher_feed"
+    },
+    {
+      "id": "src-35ec92bbd9e2f56b62",
+      "date": "2027-01-02",
+      "title": "„Zwiększenie efektywności energetycznej poprzez kompleksową termomodernizację budynków użyteczności publicznej na terenie Boguszowa-Gorc - etap II elewacja oraz inst. fotowoltaiczna dla Ratusza”",
+      "title_pl": "„Zwiększenie efektywności energetycznej poprzez kompleksową termomodernizację budynków użyteczności publicznej na terenie Boguszowa-Gorc - etap II elewacja oraz inst. fotowoltaiczna dla Ratusza”",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "GMINA MIASTO BOGUSZÓW-GORCE",
+      "links": [
+        {
+          "label": "e-Zamówienia / BZP — source",
+          "url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df68dc-65cf-f58f-2a2b-3b0001db1c53",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "e-Zamówienia / BZP",
+      "publisherUrl": "https://ezamowienia.gov.pl",
+      "region": "Unspecified / Poland-focused source",
+      "reviewed": false,
+      "sourceIds": [
+        "45"
+      ],
+      "discoveryMethod": "bzp",
+      "evidenceLevel": "official_metadata"
     },
     {
       "id": "src-27c7f47a0ab1673b39",
@@ -477,7 +651,7 @@
       "links": [
         {
           "label": "Bankier.pl — Google News discovery",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdnBpRVdONkZlWFlyNldEaHpiRmN4aWRKSm5GUU5qRmlGZFZHWEZDNWlQMHFjNlNPSV9feFdkQm5rcVhha1MwQjNzZlF0S0NXc2dYRFJMMGZSaXZndjZFWVZUSW1DNzBXaWVvZ2FfLUpnYl9lZk5GdG53N1liWmo1WVlzbkZMYnVPZ1Z5OVNrVExLZGZLRjJlM05jMzI4eURERlE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JbWhfRC13STRubkJpZlUxYWF0dTV3SmVsNlFXbk94akhWaldubWlGaUduRzlVaG82WkhZTDVJeld6MGdnVWoyUk1hRzBDT1RUTjFuN0YzRlNhY0tIUnNhS1N4eklzV2xocGV4T1BrdF9zQmhkb3JB?oc=5",
           "type": "press"
         }
       ],
@@ -812,6 +986,35 @@
       ],
       "discoveryMethod": "bzp",
       "evidenceLevel": "official_metadata"
+    },
+    {
+      "id": "src-46eb65d92e626a6e63",
+      "date": "2027-01-01",
+      "title": "Wyłączenie turbozespołu nr 3 o mocy 81.000 MW w Zakładzie Jastrzębie-Zdrój",
+      "title_pl": "Wyłączenie turbozespołu nr 3 o mocy 81.000 MW w Zakładzie Jastrzębie-Zdrój",
+      "lang": "pl",
+      "translated": false,
+      "translationStatus": "original_polish",
+      "summary": "Polish original headline; English translation is not available.",
+      "links": [
+        {
+          "label": "ORLEN Termika Silesia SA — Google News discovery",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsRzVtNjZpdHR6NVBNdE5JRWpkdEpvdVg3XzJ5SkdGbDlQSkRNN0RtS2tjZlRFSkxwM0VMOERJSnJreC1abjVKNmtBemFyWmZrWUE?oc=5",
+          "type": "official"
+        }
+      ],
+      "cos": [
+        "ALL"
+      ],
+      "publisher": "ORLEN Termika Silesia SA",
+      "publisherUrl": "https://termikasilesia.orlen.pl",
+      "region": "National",
+      "reviewed": false,
+      "sourceIds": [
+        "53"
+      ],
+      "discoveryMethod": "google",
+      "evidenceLevel": "indexed_headline"
     },
     {
       "id": "src-2c61fd77f27f112282",
